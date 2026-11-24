@@ -195,7 +195,7 @@
     return '<h2 tabindex="-1">Booked, <strong>' + esc(state.name.split(/\s+/)[0]) + ".</strong></h2>" +
       '<div class="bk-chosen"><div><b>' + esc(longDate(state.date)) + "</b><span>" + esc(state.time) + " ET · 45-min video call</span></div></div>" +
       '<p class="bk-sub">' + (LIVE
-        ? "Your Teams link and invoice " + esc(b.invoiceNumber || "") + " are on their way to " + esc(state.email) + ". Reply to that email with photos of your space."
+        ? (b.invoiceNumber ? "Your Teams link and invoice " + esc(b.invoiceNumber) + " are on their way to " : "Your Teams link is on its way to ") + esc(state.email) + ". Reply to that email with photos of your space."
         : "Richard confirms by email.") + "</p>" +
       '<button class="bk-go" type="button" data-close>Done</button>';
   }
