@@ -1,0 +1,99 @@
+{
+ "hub": {"title": "Das Gesamtkonzept", "path": ""},
+ "sections": [
+  {"key": "philosophie", "path": "philosophie", "name": "Philosophie", "hero": "homepage-hero.jpg",
+   "h1": "Die Philosophie: <strong>Der Mensch zuerst. Der Raum folgt.</strong>",
+   "intro": "Human-Centered Living Design ist keine Stilrichtung, sondern eine Haltung. Zehn Gedanken, aus denen jedes Gesamtkonzept von Richard Atelier entsteht.",
+   "pages": [
+    ["human-centered-living-design", "Human-Centered Living Design", "Der Name unserer Haltung: Was es heißt, den Menschen und nicht das Objekt in den Mittelpunkt zu stellen."],
+    ["wie-moechten-sie-leben", "Wie möchten Sie leben?", "Die Leitfrage am Anfang jedes Projekts, warum sie wichtiger ist als 'Wie soll es aussehen?' und was ihre Antwort auslöst."],
+    ["kuratieren-statt-verkaufen", "Kuratieren statt verkaufen", "Richard als Kurator, nicht als Verkäufer: auswählen, weglassen, zusammenfügen. Unabhängig von Sortimenten."],
+    ["ein-ansprechpartner", "Ein Projekt. Ein Ansprechpartner.", "Warum Verantwortung nicht zwischen Gewerken verloren gehen darf und was es für Bauherren bedeutet, eine Stimme zu haben."],
+    ["zeitlos-statt-trend", "Zeitlos statt Trend", "Räume, die in zwanzig Jahren noch stimmen: Proportion, Material, Zurückhaltung statt Saisonmode."],
+    ["handwerk-als-haltung", "Handwerk als Haltung", "Die Wiener Tischlerfamilie seit 1935 (gegründet von Leopold Dobrohruschka, heute dritte Generation): was Handwerk über das Denken in Räumen lehrt."],
+    ["ruhe-als-luxus", "Ruhe als Luxus", "Der eigentliche Luxus ist Ruhe: visuelle, akustische, organisatorische. Wie Räume entlasten statt fordern."],
+    ["weniger-aber-besser", "Weniger, aber besser", "Reduktion als Entscheidung: weniger Dinge, bessere Dinge, mehr Raum für das Leben."],
+    ["raum-folgt-dem-alltag", "Der Raum folgt dem Alltag", "Routinen, Wege und Gewohnheiten als Grundlage der Planung: Morgen, Kochen, Ankommen, Ausruhen."],
+    ["langlebigkeit-verantwortung", "Langlebigkeit als Verantwortung", "Nachhaltigkeit verstanden als Dauer: reparierbar, alterungsfähig, einmal richtig statt oft neu."]
+   ]},
+  {"key": "bausteine", "path": "bausteine", "name": "Die Bausteine", "hero": "richard-atelier-02.jpg",
+   "h1": "Die Bausteine: <strong>Was ein Gesamtkonzept zusammenhält.</strong>",
+   "intro": "Grundriss, Licht, Material, Farbe, Möbel, Einbauten, Textil, Akustik, Technik und Kunst. Jeder Baustein für sich ist ein Fachgebiet. Erst zusammen werden sie ein Zuhause.",
+   "pages": [
+    ["raumplanung", "Raumplanung und Grundriss", "Zonen statt Zimmer, Wege, Blickachsen, Proportion. Der Grundriss als Choreografie des Alltags."],
+    ["lichtplanung", "Lichtplanung", "Tageslicht, drei Lichtebenen (Grund-, Akzent-, Stimmungslicht), Lichtfarbe, Steuerung. Licht als Baumaterial."],
+    ["materialkonzept", "Materialkonzept", "Der rote Faden durch alle Räume: wenige Materialien, konsequent eingesetzt, Haptik, Alterung."],
+    ["farbkonzept", "Farbkonzept", "Farbe im Zusammenspiel mit Licht und Material, Ruhe statt Effekt, Farbe als Stimmung."],
+    ["moeblierung", "Möblierung und Kuratierung", "Möbel auswählen, Bestand würdigen, Lieblingsstücke integrieren, Proportionen und Abstände."],
+    ["tischlerei-einbauten", "Einbauten aus der Tischlerei", "Maßanfertigung als Architektur: Wandverbau, Nischen, Türen, Stauraum, der verschwindet."],
+    ["textilien", "Textilien", "Vorhänge, Teppiche, Polster: Weichheit, Akustik, Wohnlichkeit, Tageslichtführung."],
+    ["akustik", "Akustik", "Wie ein Raum klingt: Hall, Ruhe, Gespräch. Unsichtbare Lösungen in offenen Grundrissen."],
+    ["technik-unsichtbar", "Technik, die man nicht sieht", "Elektroplanung, Steckdosen, Schalter, Smart Home, Medien: vorher denken, damit nachher nichts stört."],
+    ["wohnklima", "Wohnklima", "Heizen, Kühlen, Lüften als Komfort: Flächensysteme, Luftqualität, Temperatur, integriert statt aufgesetzt."],
+    ["kunst-und-objekte", "Kunst und Objekte", "Das Persönliche zum Schluss und von Anfang an mitgedacht: Kunst, Bücher, Erinnerungsstücke, Platz und Licht dafür."],
+    ["visualisierung", "Visualisierung", "Sehen, bevor gebaut wird: Skizzen, Materialboards, 3D-Ansichten als gemeinsame Sprache für Entscheidungen."]
+   ]},
+  {"key": "raeume", "path": "raeume", "name": "Die Räume", "hero": "richard-atelier-01.jpg",
+   "h1": "Die Räume: <strong>Jeder Raum ein Teil des Ganzen.</strong>",
+   "intro": "Ein Gesamtkonzept betrachtet keinen Raum für sich. Wohnen, Kochen, Schlafen, Arbeiten und Ankommen gehen ineinander über. Küche, Bad und Ankleide haben eigene Leistungsseiten, hier geht es um das Zusammenspiel.",
+   "pages": [
+    ["wohnzimmer", "Wohnzimmer", "Der gemeinsame Raum: Sitzen, Reden, Lesen, Zurückziehen. Ohne Fernseherwand als Mittelpunkt."],
+    ["esszimmer", "Esszimmer", "Der Tisch als Mittelpunkt: Essen, Gespräch, Licht über dem Tisch, Gastlichkeit."],
+    ["wohnkueche", "Wohnküche und offener Wohnraum", "Kochen, Essen, Wohnen als Zonen eines Raums, Übergänge, Gerüche, Akustik, Ordnung."],
+    ["schlafzimmer", "Schlafzimmer", "Der ruhigste Raum der Wohnung: Dunkelheit, Stille, Material, Reduktion."],
+    ["private-suite", "Schlafen, Bad und Ankleide als Einheit", "Der private Bereich als Suite: Wege am Morgen und Abend, Schwellen, Rückzug."],
+    ["kinderzimmer", "Kinderzimmer", "Räume, die mitwachsen: vom Spielen zum Lernen zum Rückzug, flexibel statt thematisch."],
+    ["arbeiten-zuhause", "Arbeiten zuhause", "Homeoffice, das sich abends schließen lässt: Konzentration, Licht, Akustik, Grenzen zwischen Arbeit und Leben."],
+    ["ankommen", "Eingang und Vorraum", "Der erste und letzte Moment des Tages: Ankommen, Ablegen, Ordnung, der Ton der Wohnung."],
+    ["gaeste-wc", "Gäste-WC", "Der kleinste Raum mit der größten Wirkung: Visitenkarte, Material, Licht."],
+    ["wellness-zuhause", "Wellness zuhause", "Bad, Sauna, Dampf, Ruhe: Rituale der Erholung als Teil des Wohnens."],
+    ["bibliothek", "Bibliothek und Lesezimmer", "Ein Ort für Bücher und Gedanken: Regale als Architektur, Leselicht, Sessel, Stille."],
+    ["draussen-wohnen", "Draußen wohnen", "Terrasse, Garten, Loggia als Verlängerung des Innenraums: Übergänge, Materialien, Licht am Abend."]
+   ]},
+  {"key": "zuhause", "path": "zuhause", "name": "Das Zuhause", "hero": "schrank-haltung.jpg",
+   "h1": "Ihr Zuhause: <strong>Jedes Objekt hat seine eigene Geschichte.</strong>",
+   "intro": "Altbau, Neubau, Penthouse oder Haus: Jede Bauform bringt eigene Möglichkeiten und eigene Grenzen mit. Das Gesamtkonzept beginnt damit, beides ernst zu nehmen.",
+   "pages": [
+    ["altbau", "Altbauwohnung", "Wiener Altbau: Raumhöhe, Flügeltüren, Parkett, Kastenfenster würdigen und mit heutigem Leben verbinden."],
+    ["neubau", "Neubau und Erstbezug", "Vom Bauträgerstandard zum eigenen Zuhause: früh einsteigen, Sonderwünsche, Charakter in neuen Räumen."],
+    ["penthouse", "Penthouse und Dachgeschoss", "Weite, Licht, Terrasse, Dachschrägen: Großzügigkeit gestalten, ohne dass sie leer wirkt."],
+    ["haus-und-villa", "Haus und Villa", "Mehrere Ebenen, Garten, Familie und Gäste: ein Haus als zusammenhängende Erzählung."],
+    ["generalsanierung", "Generalsanierung", "Alles auf einmal neu denken: Chance zur grundsätzlichen Frage, Reihenfolge, Ruhe im Prozess."],
+    ["wohnungen-zusammenlegen", "Wohnungen zusammenlegen", "Aus zwei wird eins: neue Mitte finden, Wege, Zonen, eine einheitliche Sprache."],
+    ["zweitwohnsitz", "Zweitwohnsitz und Ferienhaus", "Ein Ort zum Ankommen auf Zeit: pflegeleicht, persönlich, sofort bewohnbar, auch aus der Ferne betreut."],
+    ["barrierefrei", "Barrierefrei und altersgerecht", "Vorausschauend wohnen ohne Pflegeheim-Optik: Komfort, Schwellenlosigkeit, Würde und Schönheit."]
+   ]},
+  {"key": "leben", "path": "leben", "name": "Lebensphasen", "hero": "richard-atelier-03.jpg",
+   "h1": "Lebensphasen: <strong>Ein Zuhause für die Zeit, in der Sie gerade leben.</strong>",
+   "intro": "Wie wir wohnen, ändert sich mit unserem Leben. Deshalb beginnt ein Gesamtkonzept nicht beim Objekt, sondern bei der Lebenssituation.",
+   "pages": [
+    ["erstes-gemeinsames-zuhause", "Das erste gemeinsame Zuhause", "Zwei Leben, zwei Geschmäcker, ein Zuhause: zusammenführen statt Kompromiss."],
+    ["familie-waechst", "Wenn die Familie wächst", "Kinder kommen, Bedürfnisse ändern sich: Räume, die Veränderung aufnehmen."],
+    ["neue-lebensphase", "Eine neue Lebensphase", "Die Kinder sind ausgezogen, der Beruf tritt zurück: Raum neu verteilen, für sich selbst wohnen."],
+    ["gastgeber", "Für Gastgeber", "Kochen, Feiern, Gäste beherbergen: ein Zuhause, das gerne Menschen empfängt."],
+    ["sammler", "Für Sammler", "Kunst, Design, Bücher, Wein: ein Zuhause, das einer Sammlung Raum gibt, ohne Museum zu werden."],
+    ["neu-in-wien", "Neu in Wien", "Ankommen in einer neuen Stadt: international lebende Menschen, Vertrautes mitnehmen, Wiener Wohnkultur entdecken, Begleitung auch aus der Ferne."]
+   ]},
+  {"key": "gewerbe", "path": "gewerbe", "name": "Gewerbliche Räume", "hero": "gastronomie-haltung.jpg",
+   "h1": "Gewerbliche Räume: <strong>Dieselbe Frage, ein anderes Publikum.</strong>",
+   "intro": "Auch in Restaurant, Hotel, Büro oder Praxis lautet die Frage: Wie sollen sich die Menschen hier fühlen? Das Gesamtkonzept überträgt die Haltung des Wohnens auf Räume für Gäste, Kunden und Teams.",
+   "pages": [
+    ["gastlichkeit", "Gastlichkeit: Restaurant, Café, Bar", "Räume, in denen Gäste länger bleiben: Atmosphäre, Licht, Akustik, Abläufe für das Team."],
+    ["hotel", "Hotel und Boutique-Hotel", "Zimmer, die sich wie zuhause anfühlen: Identität, Ruhe, Ankommen, Wiedererkennung."],
+    ["buero", "Büro", "Arbeitsräume mit Wohnqualität: Konzentration, Begegnung, Rückzug, Kultur eines Unternehmens."],
+    ["praxis", "Praxis und Ordination", "Ruhe und Vertrauen: Warten, Ankommen, Diskretion, Räume, die Angst nehmen."],
+    ["boutique-und-showroom", "Boutique und Showroom", "Räume, die Produkte erzählen: Inszenierung, Wege, Licht, Markenhaltung."]
+   ]},
+  {"key": "ablauf", "path": "ablauf", "name": "Der Weg", "hero": "richard-atelier-011.jpg",
+   "h1": "Der Weg: <strong>Vom ersten Gespräch bis zum fertigen Zuhause.</strong>",
+   "intro": "Ein Gesamtkonzept ist auch ein Weg, den wir gemeinsam gehen. Sechs Etappen, ein Ansprechpartner, und an jeder Stelle die Frage, ob es noch zu Ihrem Leben passt.",
+   "pages": [
+    ["erstgespraech", "Das Erstgespräch", "Zuhören, bevor geplant wird: worum es im ersten Gespräch geht, was Sie mitbringen können, was danach passiert (30 Minuten, Telefon oder Video, unverbindlich)."],
+    ["zuhoeren-und-verstehen", "Zuhören und verstehen", "Bestandsaufnahme von Raum und Leben: Aufmaß, Gewohnheiten, Wünsche, Unausgesprochenes."],
+    ["das-konzept", "Das Konzept", "Aus Antworten wird eine Idee: Grundriss, Atmosphäre, Material, Licht als zusammenhängende Erzählung."],
+    ["die-planung", "Die Planung", "Vom Konzept zum Detail: Ausführungsplanung, Abstimmung der Gewerke, Entscheidungen zur richtigen Zeit."],
+    ["die-umsetzung", "Die Umsetzung", "Bauen mit einem Ansprechpartner: Koordination, Qualität, Ruhe im Prozess, Transparenz."],
+    ["uebergabe-und-begleitung", "Übergabe und Begleitung", "Der Moment des Ankommens und danach: Feinschliff, Einleben, Begleitung über die Fertigstellung hinaus."]
+   ]}
+ ]
+}
