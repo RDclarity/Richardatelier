@@ -50,9 +50,9 @@ SERVICE = {
 }
 MENU = {
     "de": [("/gesamtkonzept/", "Gesamtkonzept"), ("/referenzen/", "Referenzen"), ("/gastronomie/", "Gewerblich"), ("/badrenovierung/", "Bad"), ("/einbaukuechen/", "Küche"), ("/einbauschraenke/", "Schrank"), ("/magazin/", "Magazin"), ("/team/", "Team"), ("/termin/", "Termin buchen"), ("/#kontakt", "Kontakt")],
-    "en": [("/en/references/", "References"), ("/en/hospitality/", "Commercial"), ("/en/bathroom-renovation/", "Bath"), ("/en/fitted-kitchens/", "Kitchens"), ("/en/fitted-wardrobes/", "Wardrobes"), ("/en/journal/", "Journal"), ("/en/team/", "Team"), ("/en/#kontakt", "Contact")],
-    "it": [("/it/riferimenti/", "Riferimenti"), ("/it/commerciale/", "Commerciale"), ("/it/ristrutturazione-bagno/", "Bagno"), ("/it/cucine-su-misura/", "Cucine"), ("/it/armadi-su-misura/", "Armadi"), ("/it/rivista/", "Rivista"), ("/it/team/", "Team"), ("/it/#kontakt", "Contatto")],
-    "es": [("/es/referencias/", "Referencias"), ("/es/comercial/", "Comercial"), ("/es/reforma-bano/", "Baño"), ("/es/cocinas-a-medida/", "Cocinas"), ("/es/armarios-a-medida/", "Armarios"), ("/es/revista/", "Revista"), ("/es/team/", "Team"), ("/es/#kontakt", "Contacto")],
+    "en": [("/en/whole-home-concept/", "Concept"), ("/en/references/", "References"), ("/en/hospitality/", "Commercial"), ("/en/bathroom-renovation/", "Bath"), ("/en/fitted-kitchens/", "Kitchens"), ("/en/fitted-wardrobes/", "Wardrobes"), ("/en/journal/", "Journal"), ("/en/team/", "Team"), ("/en/#kontakt", "Contact")],
+    "it": [("/it/progetto-completo/", "Progetto"), ("/it/riferimenti/", "Riferimenti"), ("/it/commerciale/", "Commerciale"), ("/it/ristrutturazione-bagno/", "Bagno"), ("/it/cucine-su-misura/", "Cucine"), ("/it/armadi-su-misura/", "Armadi"), ("/it/rivista/", "Rivista"), ("/it/team/", "Team"), ("/it/#kontakt", "Contatto")],
+    "es": [("/es/proyecto-integral/", "Proyecto"), ("/es/referencias/", "Referencias"), ("/es/comercial/", "Comercial"), ("/es/reforma-bano/", "Baño"), ("/es/cocinas-a-medida/", "Cocinas"), ("/es/armarios-a-medida/", "Armarios"), ("/es/revista/", "Revista"), ("/es/team/", "Team"), ("/es/#kontakt", "Contacto")],
 }
 CAT_SLUG = {
     "de": {"gesamtkonzept": "gesamtkonzept", "uebergaenge": "raumuebergaenge", "kueche": "kueche", "bad": "bad", "wohnen": "wohnen", "material": "materialien", "marken": "design-handwerk", "licht-technik": "licht-technik", "prozess": "ablauf-kosten", "gewerbe": "gewerbe"},

@@ -1,141 +1,198 @@
 #!/usr/bin/env python3
 """
-Richard Atelier — Generator für den Bereich „Das Gesamtkonzept“.
+Richard Atelier — Generator für den Bereich „Das Gesamtkonzept“ (DE, EN, IT, ES).
 
-Liest content/seiten/sections.json (Struktur) und content/seiten/de/*.md (Texte) und erzeugt:
-  /gesamtkonzept/                       Hub
-  /gesamtkonzept/<bereich>/             Bereichsübersichten
-  /gesamtkonzept/<bereich>/<seite>/     Einzelseiten
-sowie Sitemap-Einträge, einen llms.txt-Abschnitt und den Menüpunkt „Gesamtkonzept“
-auf allen deutschen Seiten.
+Liest content/seiten/sections.json (Struktur, Bereichsnamen und URL-Pfade je Sprache) und
+content/seiten/<lang>/*.md (Texte) und erzeugt je Sprache:
+  /gesamtkonzept/  ·  /en/whole-home-concept/  ·  /it/progetto-completo/  ·  /es/proyecto-integral/
+  …/<bereich>/  und  …/<bereich>/<seite>/
+sowie Sitemap-Einträge mit hreflang, einen llms.txt-Abschnitt (DE) und den Menüpunkt auf allen Seiten.
 
-Dateinamen der Texte:  content/seiten/de/_hub.md  und  content/seiten/de/<bereich>--<seite>.md
-Frontmatter: title, description, lede, hero (optional), hero_alt, magazin (Komma-Liste von Magazin-Slugs),
-             leistung (optional, z. B. /einbaukuechen/), cta (gesamtkonzept|gewerbe|wohnen|kueche|bad)
+Dateinamen der Texte (in jeder Sprache gleich): _hub.md  und  <bereich-key>--<de-slug>.md
+Frontmatter: title, description, lede, hero, hero_alt, magazin, leistung, cta
+             Übersetzungen zusätzlich: slug (lokaler URL-Slug), nav (kurzer Navigationstitel)
+Links in den Texten zeigen immer auf deutsche Pfade (/gesamtkonzept/…, /magazin/…, /einbaukuechen/ …);
+der Generator setzt sie je Sprache auf die passende Seite um.
 
 Aufruf:  python3 tools/build_seiten.py           (alles bauen)
          python3 tools/build_seiten.py --check   (nur prüfen)
-Verwendet die Seitenbausteine aus tools/build_magazin.py, damit beide Bereiche gleich aussehen.
 """
 import json, os, re, sys, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_magazin as bm
 
 bm.CHECK_ONLY = "--check" in sys.argv
-ROOT, SITE = bm.ROOT, bm.SITE
+ROOT, SITE, LANGS, HOME = bm.ROOT, bm.SITE, bm.LANGS, bm.HOME
 esc, inline = bm.esc, bm.inline
 CONTENT = os.path.join(ROOT, "content", "seiten")
-BASE = "/gesamtkonzept/"
 TODAY = datetime.date.today().isoformat()
-T = bm.T["de"]
 DEFAULT_HERO = "homepage-hero.jpg"
-LEISTUNG_TITLE = {"/einbaukuechen/": "Einbauküchen", "/badrenovierung/": "Badrenovierung", "/einbauschraenke/": "Einbauschränke & Ankleiden",
-                  "/gastronomie/": "Gewerbliche Räume", "/referenzen/": "Referenzen", "/team/": "Richard — der Kurator", "/termin/": "Erstgespräch buchen"}
 
-# ------------------------------------------------------------------ Laden
+MENU_LABEL = {"de": "Gesamtkonzept", "en": "Concept", "it": "Progetto", "es": "Proyecto"}
+REF_LINK = {"de": ("referenzen", "Referenzen"), "en": ("references", "References"), "it": ("riferimenti", "Riferimenti"), "es": ("referencias", "Referencias")}
+
+L = {
+ "de": dict(concept="Gesamtkonzept", by="Von", hcld="Human-Centered Living Design", tradition="Wiener Tischlertradition seit 1935",
+            faq="Häufige Fragen", toc="Inhalt", service="Die passende Leistung:", more="Mehr aus", connected="Wie alles zusammenhängt",
+            prev="Vorheriges Thema", next="Nächstes Thema", overview="Übersicht", back_to="Zurück zum", back="Zurück zum Gesamtkonzept",
+            topics="Themen", all_topics="Alle {n} Themen →", next_h="Wie es weitergeht",
+            next_p="Am Anfang steht ein Gespräch, keine Präsentation. Sie erzählen, wie Sie leben möchten. Richard hört zu und sagt Ihnen ehrlich, was möglich ist.",
+            areas="Bereiche des Gesamtkonzepts", mag="Magazin", area=["Wien", "Niederösterreich", "New York"]),
+ "en": dict(concept="Whole-Home Concept", by="By", hcld="Human-Centered Living Design", tradition="Viennese joinery tradition since 1935",
+            faq="Frequently asked questions", toc="Contents", service="The related service:", more="More from", connected="How it all connects",
+            prev="Previous topic", next="Next topic", overview="Overview", back_to="Back to the", back="Back to the Whole-Home Concept",
+            topics="topics", all_topics="All {n} topics →", next_h="What happens next",
+            next_p="It starts with a conversation, not a presentation. You tell us how you want to live. Richard listens and tells you honestly what is possible.",
+            areas="Areas of the whole-home concept", mag="Journal", area=["Vienna", "Lower Austria", "New York"]),
+ "it": dict(concept="Progetto completo", by="Di", hcld="Human-Centered Living Design", tradition="Tradizione di falegnameria viennese dal 1935",
+            faq="Domande frequenti", toc="Indice", service="Il servizio correlato:", more="Altro da", connected="Come tutto si collega",
+            prev="Tema precedente", next="Tema successivo", overview="Panoramica", back_to="Torna al", back="Torna al progetto completo",
+            topics="temi", all_topics="Tutti i {n} temi →", next_h="Come si prosegue",
+            next_p="All'inizio c'è una conversazione, non una presentazione. Lei ci racconta come desidera vivere. Richard ascolta e Le dice con sincerità che cosa è possibile.",
+            areas="Aree del progetto completo", mag="Rivista", area=["Vienna", "Bassa Austria", "New York"]),
+ "es": dict(concept="Proyecto integral", by="Por", hcld="Human-Centered Living Design", tradition="Tradición ebanista vienesa desde 1935",
+            faq="Preguntas frecuentes", toc="Contenido", service="El servicio relacionado:", more="Más de", connected="Cómo se conecta todo",
+            prev="Tema anterior", next="Tema siguiente", overview="Resumen", back_to="Volver al", back="Volver al proyecto integral",
+            topics="temas", all_topics="Los {n} temas →", next_h="Cómo seguimos",
+            next_p="Al principio hay una conversación, no una presentación. Usted nos cuenta cómo quiere vivir. Richard escucha y le dice con honestidad qué es posible.",
+            areas="Áreas del proyecto integral", mag="Revista", area=["Viena", "Baja Austria", "Nueva York"]),
+}
+LEISTUNG_TITLE = {
+ "/einbaukuechen/": {"de": "Einbauküchen", "en": "Fitted kitchens", "it": "Cucine su misura", "es": "Cocinas a medida"},
+ "/badrenovierung/": {"de": "Badrenovierung", "en": "Bathroom renovation", "it": "Ristrutturazione bagno", "es": "Reforma de baño"},
+ "/einbauschraenke/": {"de": "Einbauschränke & Ankleiden", "en": "Fitted wardrobes", "it": "Armadi su misura", "es": "Armarios a medida"},
+ "/gastronomie/": {"de": "Gewerbliche Räume", "en": "Commercial spaces", "it": "Spazi commerciali", "es": "Espacios comerciales"},
+ "/referenzen/": {"de": "Referenzen", "en": "References", "it": "Riferimenti", "es": "Referencias"},
+ "/team/": {"de": "Richard — der Kurator", "en": "Richard, the curator", "it": "Richard, il curatore", "es": "Richard, el curador"},
+ "/termin/": {"de": "Erstgespräch buchen", "en": "Book a consultation", "it": "Prenota una consulenza", "es": "Reservar una consulta"},
+}
+
+# ------------------------------------------------------------------ Struktur
+
+CFG = json.load(open(os.path.join(CONTENT, "sections.json"), encoding="utf-8"))
+
+def base_url(lang):
+    return f"{HOME[lang]}{CFG['base'][lang]}/"
+
+def sx(sec, lang, field):
+    return sec[field] if lang == "de" else sec["i18n"][lang][field]
+
+def sec_url(sec, lang):
+    return f"{base_url(lang)}{sx(sec, lang, 'path')}/"
 
 def load():
-    cfg = json.load(open(os.path.join(CONTENT, "sections.json"), encoding="utf-8"))
-    pages, problems = {}, []
-    for sec in cfg["sections"]:
-        for slug, nav, brief in sec["pages"]:
-            key = f"{sec['key']}--{slug}"
-            p = os.path.join(CONTENT, "de", key + ".md")
-            url = f"{BASE}{sec['path']}/{slug}/"
-            entry = dict(key=key, sec=sec, slug=slug, nav=nav, brief=brief, url=url, file=p, meta=None, body="")
-            if os.path.exists(p):
+    pages = {l: {} for l in LANGS}   # pages[lang][key]
+    hubs, problems = {}, []
+    for lang in LANGS:
+        d = os.path.join(CONTENT, lang)
+        hp = os.path.join(d, "_hub.md")
+        if os.path.exists(hp):
+            hubs[lang] = bm.parse_frontmatter(bm.read(hp), hp)
+        for sec in CFG["sections"]:
+            for slug, nav, brief in sec["pages"]:
+                key = f"{sec['key']}--{slug}"
+                p = os.path.join(d, key + ".md")
+                if not os.path.exists(p):
+                    if lang == "de":
+                        problems.append(f"fehlt: content/seiten/de/{key}.md")
+                    continue
                 try:
-                    entry["meta"], entry["body"] = bm.parse_frontmatter(bm.read(p), p)
+                    meta, body = bm.parse_frontmatter(bm.read(p), p)
                 except ValueError as e:
-                    problems.append(str(e))
-            else:
-                problems.append(f"fehlt: content/seiten/de/{key}.md")
-            pages[key] = entry
-    hub = None
-    hp = os.path.join(CONTENT, "de", "_hub.md")
-    if os.path.exists(hp):
-        hub = bm.parse_frontmatter(bm.read(hp), hp)
-    else:
-        problems.append("fehlt: content/seiten/de/_hub.md")
-    return cfg, pages, hub, problems
+                    problems.append(str(e)); continue
+                local = slug if lang == "de" else (meta.get("slug") or slug)
+                pages[lang][key] = dict(key=key, sec=sec, slug=slug, lang=lang, meta=meta, body=body,
+                                        nav=(meta.get("nav") if lang != "de" else None) or nav,
+                                        brief=brief, url=f"{sec_url(sec, lang)}{local}/", file=p)
+    return pages, hubs, problems
 
-def mag_articles():
-    d = os.path.join(ROOT, "content", "magazin", "de")
-    out = {}
-    for fn in os.listdir(d):
-        if fn.endswith(".md"):
-            m, _ = bm.parse_frontmatter(bm.read(os.path.join(d, fn)), fn)
-            s = m.get("slug") or fn[:-3]
-            out[s] = m
-    return out
+MAG_ARTS = bm.load_articles()[3]
+
+def mag_link(lang, slug):
+    return bm.art_url(MAG_ARTS, lang, slug)
+
+def mag_title(lang, slug):
+    a = MAG_ARTS[lang].get(slug) or MAG_ARTS["de"].get(slug)
+    return a["meta"].get("title", slug) if a else slug
+
+def make_linkmap(lang, pages):
+    de_to = {}
+    for key, e in pages["de"].items():
+        de_to[e["url"]] = (pages[lang].get(key) or e)["url"]
+    de_to[base_url("de")] = base_url(lang) if lang in HUBS else base_url("de")
+    for sec in CFG["sections"]:
+        de_to[sec_url(sec, "de")] = sec_url(sec, lang) if lang in HUBS else sec_url(sec, "de")
+    def lm(url):
+        path, _, frag = url.partition("#")
+        frag = "#" + frag if frag else ""
+        p = path if path.endswith("/") or not path.startswith("/") else path + "/"
+        if p in de_to:
+            return de_to[p] + frag
+        m = re.match(r"^/magazin/([a-z0-9\-]+)/$", p)
+        if m and m.group(1) in MAG_ARTS["de"]:
+            return mag_link(lang, m.group(1)) + frag
+        if p in bm.SERVICE:
+            return bm.SERVICE[p][lang] + frag
+        return url
+    return lm
 
 # ------------------------------------------------------------------ Bausteine
 
-def linkmap(url):
-    return url
+def head(lang, title, desc, url, image, alternates, ld):
+    h = bm.head_block(lang, title, desc, url, image, alternates, ld)
+    return re.sub(r'\n  <link rel="alternate" type="application/rss\+xml"[^>]*>', "", h)
 
-def lang_links_fallback(url):
-    return {"de": (url, False), "en": ("/en/", True), "it": ("/it/", True), "es": ("/es/", True)}
-
-def head(title, desc, url, image, ld, noindex=False):
-    h = bm.head_block("de", title, desc, url, image, [("de", url)], ld, noindex=noindex)
-    # kein Magazin-Feed auf diesen Seiten
-    h = re.sub(r'\n  <link rel="alternate" type="application/rss\+xml"[^>]*>', "", h)
-    return h
-
-def hero_of(entry):
-    hero = (entry["meta"] or {}).get("hero") or entry["sec"].get("hero") or DEFAULT_HERO
+def hero_of(e):
+    hero = e["meta"].get("hero") or e["sec"].get("hero") or DEFAULT_HERO
     if not os.path.exists(os.path.join(ROOT, "assets", "img", hero)):
-        hero = entry["sec"].get("hero") or DEFAULT_HERO
+        hero = e["sec"].get("hero") or DEFAULT_HERO
     return hero
 
-def card(entry):
-    m = entry["meta"] or {}
-    return f"""<a class="mag-card" href="{entry['url']}">
-  <img src="/assets/img/{hero_of(entry)}" alt="" loading="lazy" width="800" height="500">
+def card(e):
+    return f"""<a class="mag-card" href="{e['url']}">
+  <img src="/assets/img/{hero_of(e)}" alt="" loading="lazy" width="800" height="500">
   <div class="mag-card-body">
-    <span class="mag-card-cat">{esc(entry['sec']['name'])}</span>
-    <h3>{esc(entry['nav'])}</h3>
-    <p>{esc(m.get('description') or entry['brief'])}</p>
+    <span class="mag-card-cat">{esc(sx(e['sec'], e['lang'], 'name'))}</span>
+    <h3>{esc(e['nav'])}</h3>
+    <p>{esc(e['meta'].get('description') or e['brief'])}</p>
   </div>
 </a>"""
 
-def section_card(sec, n):
-    return f"""<a class="mag-card" href="{BASE}{sec['path']}/">
+def section_card(sec, lang, n):
+    return f"""<a class="mag-card" href="{sec_url(sec, lang)}">
   <img src="/assets/img/{sec.get('hero') or DEFAULT_HERO}" alt="" loading="lazy" width="800" height="500">
   <div class="mag-card-body">
-    <span class="mag-card-cat">{n} Themen</span>
-    <h3>{esc(sec['name'])}</h3>
-    <p>{esc(sec['intro'])}</p>
+    <span class="mag-card-cat">{n} {esc(L[lang]['topics'])}</span>
+    <h3>{esc(sx(sec, lang, 'name'))}</h3>
+    <p>{esc(sx(sec, lang, 'intro'))}</p>
   </div>
 </a>"""
 
-def crumbs(items):
-    parts = [f'<a href="/">{esc(T["crumbs_home"])}</a>']
+def crumbs(lang, items):
+    parts = [f'<a href="{HOME[lang]}">{esc(bm.T[lang]["crumbs_home"])}</a>']
     for u, label in items:
         parts.append('<span aria-hidden="true">/</span>')
         parts.append(f'<a href="{u}">{esc(label)}</a>' if u else f"<span>{esc(label)}</span>")
     return f'<nav class="mag-crumbs" aria-label="Breadcrumb">{"".join(parts)}</nav>'
 
-def crumbs_ld(items):
-    lst = [{"@type": "ListItem", "position": 1, "name": "Richard Atelier", "item": f"{SITE}/"}]
+def crumbs_ld(lang, items):
+    lst = [{"@type": "ListItem", "position": 1, "name": "Richard Atelier", "item": f"{SITE}{HOME[lang]}"}]
     for i, (u, label) in enumerate(items, start=2):
         lst.append({"@type": "ListItem", "position": i, "name": label, "item": f"{SITE}{u}"})
     return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": lst}
 
-def section_nav(cfg, current_sec=None):
+def section_nav(lang, current=None):
     links = []
-    for s in cfg["sections"]:
-        cur = ' aria-current="page"' if current_sec and s["key"] == current_sec["key"] else ""
-        links.append(f'<a href="{BASE}{s["path"]}/"{cur}>{esc(s["name"])}</a>')
-    return f'<nav class="mag-cats" aria-label="Bereiche des Gesamtkonzepts">{"".join(links)}</nav>'
+    for s in CFG["sections"]:
+        cur = ' aria-current="page"' if current and s["key"] == current["key"] else ""
+        links.append(f'<a href="{sec_url(s, lang)}"{cur}>{esc(sx(s, lang, "name"))}</a>')
+    return f'<nav class="mag-cats" aria-label="{esc(L[lang]["areas"])}">{"".join(links)}</nav>'
 
 PROVIDER = {"@type": "ProfessionalService", "name": "Richard Atelier", "url": SITE, "telephone": "+43-660-3607188",
             "address": {"@type": "PostalAddress", "streetAddress": "Royerstraße 7", "postalCode": "2482", "addressLocality": "Münchendorf", "addressCountry": "AT"},
             "founder": {"@type": "Person", "name": "Richard Dobrohruschka", "url": f"{SITE}/team/"}}
 
-def render_body(md):
-    """Markdown → (intro_html, sections_html_list[(h, html)], faq[(q, a)], toc)"""
+def render_body(lang, md, lm):
     blocks = [b for b in bm.md_to_blocks(md) if not (b[0] == "h" and b[1] == 1)]
     used = set()
     secs, cur = [], {"h": None, "blocks": []}
@@ -151,15 +208,15 @@ def render_body(md):
         for b in bl:
             if b[0] == "h":
                 lvl = min(6, max(3, b[1])); a = bm.slugify_anchor(b[2], used)
-                h.append(f'<h{lvl} id="{a}">{inline(b[2], linkmap)}</h{lvl}>')
+                h.append(f'<h{lvl} id="{a}">{inline(b[2], lm)}</h{lvl}>')
             elif b[0] == "p":
-                h.append(f"<p>{inline(b[1], linkmap)}</p>")
+                h.append(f"<p>{inline(b[1], lm)}</p>")
             elif b[0] in ("ul", "ol"):
-                h.append(f"<{b[0]}>" + "".join(f"<li>{inline(i, linkmap)}</li>" for i in b[1]) + f"</{b[0]}>")
+                h.append(f"<{b[0]}>" + "".join(f"<li>{inline(i, lm)}</li>" for i in b[1]) + f"</{b[0]}>")
             elif b[0] == "quote":
-                h.append("<blockquote>" + "".join(f"<p>{inline(p.replace(chr(10), ' '), linkmap)}</p>" for p in b[1].split("\n\n") if p.strip()) + "</blockquote>")
+                h.append("<blockquote>" + "".join(f"<p>{inline(p.replace(chr(10), ' '), lm)}</p>" for p in b[1].split("\n\n") if p.strip()) + "</blockquote>")
             elif b[0] == "table":
-                h.append(bm.render_table(b[1], linkmap))
+                h.append(bm.render_table(b[1], lm))
             elif b[0] == "hr":
                 h.append("<hr>")
         return "\n".join(h)
@@ -167,8 +224,9 @@ def render_body(md):
     intro = rb(secs[0]["blocks"]) if secs[0]["h"] is None else ""
     rest = secs[1:] if secs[0]["h"] is None else secs
     faq, body, toc = [], [], []
+    faq_heads = bm.T[lang]["faq_heads"] + bm.T["de"]["faq_heads"]
     for s in rest:
-        if any(s["h"].lower().startswith(x.lower()) for x in T["faq_heads"]):
+        if any(s["h"].lower().startswith(x.lower()) for x in faq_heads):
             q, ans = None, []
             for b in s["blocks"]:
                 if b[0] == "h":
@@ -182,85 +240,96 @@ def render_body(md):
             continue
         a = bm.slugify_anchor(s["h"], used)
         toc.append((a, s["h"]))
-        body.append(f'<h2 id="{a}">{inline(s["h"], linkmap)}</h2>\n' + rb(s["blocks"]))
+        body.append(f'<h2 id="{a}">{inline(s["h"], lm)}</h2>\n' + rb(s["blocks"]))
     return intro, body, faq, toc
 
-def faq_block(faq):
+def faq_block(lang, faq, lm):
     if not faq:
         return "", None
-    items = "".join(f'<details><summary>{inline(q, linkmap)}</summary><p class="answer">{inline(" ".join(a), linkmap)}</p></details>' for q, a in faq)
-    html_ = f'<section class="mag-faq"><h2 id="haeufige-fragen">Häufige Fragen</h2><div class="lp-faq">{items}</div></section>'
+    items = "".join(f'<details><summary>{inline(q, lm)}</summary><p class="answer">{inline(" ".join(a), lm)}</p></details>' for q, a in faq)
+    html_ = f'<section class="mag-faq"><h2 id="faq">{esc(L[lang]["faq"])}</h2><div class="lp-faq">{items}</div></section>'
     clean = lambda s: re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", re.sub(r"[*_`]", "", s))
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": clean(q), "acceptedAnswer": {"@type": "Answer", "text": clean(" ".join(a))}} for q, a in faq]}
     return html_, ld
 
-def wrap(title, desc, url, hero, ld, main_html, current="/gesamtkonzept/"):
-    h = head(title, desc, url, hero, ld)
-    h += bm.chrome_top("de", lang_links_fallback(url), current_menu=current)
+def wrap(lang, title, desc, url, hero, alternates, ld, main_html):
+    alt = dict(alternates)
+    lang_links = {l: ((alt[l], False) if l in alt else (HOME[l], True)) for l in LANGS}
+    h = head(lang, title, desc, url, hero, alternates, ld)
+    h += bm.chrome_top(lang, lang_links, current_menu=base_url(lang))
     h += main_html
-    h += bm.chrome_bottom("de")
+    h += bm.chrome_bottom(lang)
     return h
+
+def next_step(lang):
+    t = bm.T[lang]
+    return f'<section class="mag-next-step"><h2>{esc(L[lang]["next_h"])}</h2><p>{esc(L[lang]["next_p"])}</p><div class="mag-cta-actions">{bm.cta_actions(lang)}<a class="mag-btn mag-btn--ghost" href="#anfrage">{esc(t["cta_secondary"])}</a></div></section>'
 
 # ------------------------------------------------------------------ Seiten
 
-def build_page(e, cfg, pages, mags):
-    m = e["meta"]; sec = e["sec"]
+def page_alternates(key, pages):
+    return [(l, pages[l][key]["url"]) for l in LANGS if key in pages[l] and l in HUBS]
+
+def build_page(e, pages):
+    lang, m, sec, Lx = e["lang"], e["meta"], e["sec"], L[e["lang"]]
+    lm = make_linkmap(lang, pages)
     title = m.get("title") or e["nav"]
     desc = m.get("description") or e["brief"]
     hero = hero_of(e)
     w, h = bm.img_dims(hero)
-    intro, body, faq, toc = render_body(e["body"])
-    faq_html, faq_ld = faq_block(faq)
+    intro, body, faq, toc = render_body(lang, e["body"], lm)
+    faq_html, faq_ld = faq_block(lang, faq, lm)
+    cta = m.get("cta") or ("gewerbe" if sec["key"] == "gewerbe" else "gesamtkonzept")
 
-    # CTA nach dem zweiten Abschnitt, Magazin-Lesetipps nach dem vierten
-    mag_items = []
-    for s in [x.strip() for x in (m.get("magazin") or "").split(",") if x.strip()]:
-        if s in mags:
-            mag_items.append((f"/magazin/{s}/", mags[s].get("title", s), "Magazin"))
+    mag_items = [(mag_link(lang, s), mag_title(lang, s), Lx["mag"]) for s in [x.strip() for x in (m.get("magazin") or "").split(",") if x.strip()] if s in MAG_ARTS["de"]]
     parts = []
     for i, b in enumerate(body):
         parts.append(b)
         if i == 1:
-            parts.append(bm.cta_box("de", m.get("cta") or ("gewerbe" if sec["key"] == "gewerbe" else "gesamtkonzept")))
+            parts.append(bm.cta_box(lang, cta))
         if i == 3 and mag_items:
-            parts.append(bm.read_box("de", mag_items[:3]))
+            parts.append(bm.read_box(lang, mag_items[:3]))
     if len(body) <= 3 and mag_items:
-        parts.append(bm.read_box("de", mag_items[:3]))
+        parts.append(bm.read_box(lang, mag_items[:3]))
 
     toc_html = ""
     if len(toc) >= 3:
-        toc_html = '<details class="mag-toc" open><summary>Inhalt</summary><ol>' + "".join(f'<li><a href="#{a}">{inline(t, linkmap)}</a></li>' for a, t in toc) + "</ol></details>"
+        toc_html = f'<details class="mag-toc" open><summary>{esc(Lx["toc"])}</summary><ol>' + "".join(f'<li><a href="#{a}">{inline(tt, lm)}</a></li>' for a, tt in toc) + "</ol></details>"
 
     leistung = m.get("leistung", "").strip()
     leistung_html = ""
     if leistung:
-        leistung_html = f'<p class="mag-form-alt" style="margin-top:1.5rem"><span>Die passende Leistung:</span><a href="{esc(leistung)}">{esc(LEISTUNG_TITLE.get(leistung, leistung))} →</a></p>'
+        lt = LEISTUNG_TITLE.get(leistung, {}).get(lang, leistung)
+        leistung_html = f'<p class="mag-form-alt" style="margin-top:1.5rem"><span>{esc(Lx["service"])}</span><a href="{esc(lm(leistung))}">{esc(lt)} →</a></p>'
 
-    siblings = [pages[f"{sec['key']}--{s}"] for s, _, _ in sec["pages"] if s != e["slug"]]
-    # Querverbindungen: aus anderen Bereichen je eine Seite (deterministisch nach Position)
+    P = pages[lang]
+    in_sec = [P[f"{sec['key']}--{s}"] for s, _, _ in sec["pages"] if f"{sec['key']}--{s}" in P]
+    siblings = [x for x in in_sec if x is not e]
     idx = [s for s, _, _ in sec["pages"]].index(e["slug"])
     cross = []
-    for other in cfg["sections"]:
+    for other in CFG["sections"]:
         if other["key"] == sec["key"]:
             continue
-        op = other["pages"][idx % len(other["pages"])]
-        cross.append(pages[f"{other['key']}--{op[0]}"])
-    pos = [p for p in pages.values() if p["sec"]["key"] == sec["key"]]
-    i = pos.index(e)
-    prev_e = pos[i - 1] if i > 0 else None
-    next_e = pos[i + 1] if i + 1 < len(pos) else None
+        k = f"{other['key']}--{other['pages'][idx % len(other['pages'])][0]}"
+        if k in P:
+            cross.append(P[k])
+    i = in_sec.index(e)
+    prev_e = in_sec[i - 1] if i > 0 else None
+    next_e = in_sec[i + 1] if i + 1 < len(in_sec) else None
+    sname = sx(sec, lang, "name")
     pn = '<nav class="mag-prevnext" aria-label="Navigation">'
-    pn += f'<a class="prev" href="{prev_e["url"]}"><span>Vorheriges Thema</span><strong>{esc(prev_e["nav"])}</strong></a>' if prev_e else f'<a class="prev" href="{BASE}{sec["path"]}/"><span>Übersicht</span><strong>{esc(sec["name"])}</strong></a>'
-    pn += f'<a class="next" href="{next_e["url"]}"><span>Nächstes Thema</span><strong>{esc(next_e["nav"])}</strong></a>' if next_e else f'<a class="next" href="{BASE}"><span>Zurück zum</span><strong>Gesamtkonzept</strong></a>'
+    pn += f'<a class="prev" href="{prev_e["url"]}"><span>{esc(Lx["prev"])}</span><strong>{esc(prev_e["nav"])}</strong></a>' if prev_e else f'<a class="prev" href="{sec_url(sec, lang)}"><span>{esc(Lx["overview"])}</span><strong>{esc(sname)}</strong></a>'
+    pn += f'<a class="next" href="{next_e["url"]}"><span>{esc(Lx["next"])}</span><strong>{esc(next_e["nav"])}</strong></a>' if next_e else f'<a class="next" href="{base_url(lang)}"><span>{esc(Lx["back_to"])}</span><strong>{esc(Lx["concept"])}</strong></a>'
     pn += "</nav>"
 
-    cr = [(BASE, "Gesamtkonzept"), (f"{BASE}{sec['path']}/", sec["name"])]
-    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc, "url": f"{SITE}{e['url']}", "inLanguage": "de",
+    cr = [(base_url(lang), Lx["concept"]), (sec_url(sec, lang), sname)]
+    alternates = page_alternates(e["key"], pages)
+    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc, "url": f"{SITE}{e['url']}", "inLanguage": lang,
            "isPartOf": {"@type": "WebSite", "name": "Richard Atelier", "url": SITE},
-           "about": {"@type": "Service", "name": f"{e['nav']} — Gesamtkonzept", "serviceType": "Interior Design, Gesamtkonzept", "provider": PROVIDER, "areaServed": ["Wien", "Niederösterreich", "New York"]},
-           "author": {"@type": "Person", "name": "Richard Dobrohruschka", "url": f"{SITE}/team/"}},
-          crumbs_ld(cr + [(e["url"], e["nav"])])]
+           "about": {"@type": "Service", "name": f"{e['nav']} — {Lx['concept']}", "serviceType": "Interior Design", "provider": PROVIDER, "areaServed": Lx["area"]},
+           "author": {"@type": "Person", "name": "Richard Dobrohruschka", "url": f"{SITE}{bm.SERVICE['/team/'][lang]}"}},
+          crumbs_ld(lang, cr + [(e["url"], e["nav"])])]
     if faq_ld:
         ld.append(faq_ld)
 
@@ -268,14 +337,14 @@ def build_page(e, cfg, pages, mags):
   <main class="mag-main">
     <article>
       <header class="mag-hero">
-        {crumbs(cr)}
-        <p class="eyebrow">Gesamtkonzept · {esc(sec['name'])}</p>
-        <h1>{inline(title, linkmap)}</h1>
-        <p class="mag-meta"><span>Von <a href="/team/">Richard Dobrohruschka</a></span><span>Human-Centered Living Design</span></p>
-        <div class="mag-cta-top">{bm.cta_actions("de")}</div>
+        {crumbs(lang, cr)}
+        <p class="eyebrow">{esc(Lx['concept'])} · {esc(sname)}</p>
+        <h1>{inline(title, lm)}</h1>
+        <p class="mag-meta"><span>{esc(Lx['by'])} <a href="{bm.SERVICE['/team/'][lang]}">Richard Dobrohruschka</a></span><span>{esc(Lx['hcld'])}</span></p>
+        <div class="mag-cta-top">{bm.cta_actions(lang)}</div>
         <figure class="mag-hero-img"><img src="/assets/img/{hero}" alt="{esc(m.get('hero_alt') or e['nav'])}" width="{w or 1600}" height="{h or 1000}" fetchpriority="high" decoding="async"></figure>
       </header>
-      {f'<div class="mag-summary">{inline(m["lede"], linkmap)}</div>' if m.get("lede") else ""}
+      {f'<div class="mag-summary">{inline(m["lede"], lm)}</div>' if m.get("lede") else ""}
       {intro}
       {toc_html}
       <div class="mag-body">
@@ -283,135 +352,153 @@ def build_page(e, cfg, pages, mags):
         {leistung_html}
       </div>
       {faq_html}
-      <section class="mag-next-step"><h2>Wie es weitergeht</h2><p>Am Anfang steht ein Gespräch, keine Präsentation. Sie erzählen, wie Sie leben möchten. Richard hört zu und sagt Ihnen ehrlich, was möglich ist.</p><div class="mag-cta-actions">{bm.cta_actions("de")}<a class="mag-btn mag-btn--ghost" href="#anfrage">{esc(T["cta_secondary"])}</a></div></section>
+      {next_step(lang)}
     </article>
 
-    {bm.form_block("de", "gewerbe" if sec["key"] == "gewerbe" else "gesamtkonzept")}
+    {bm.form_block(lang, "gewerbe" if sec["key"] == "gewerbe" else "gesamtkonzept")}
 
-    <h2 class="mag-section-title">Mehr aus „{esc(sec['name'])}“</h2>
-    {section_nav(cfg, sec)}
+    <h2 class="mag-section-title">{esc(Lx['more'])} „{esc(sname)}“</h2>
+    {section_nav(lang, sec)}
     <div class="mag-grid">{"".join(card(s) for s in siblings[:6])}</div>
-    <h2 class="mag-section-title">Wie alles zusammenhängt</h2>
+    <h2 class="mag-section-title">{esc(Lx['connected'])}</h2>
     <div class="mag-grid">{"".join(card(c) for c in cross[:6])}</div>
     {pn}
-    <p style="margin-top:2rem"><a class="static-cta" href="{BASE}">Zurück zum Gesamtkonzept</a></p>
+    <p style="margin-top:2rem"><a class="static-cta" href="{base_url(lang)}">{esc(Lx['back'])}</a></p>
   </main>
 """
-    return wrap(f"{title} — Richard Atelier", desc, e["url"], hero, ld, main)
+    return wrap(lang, f"{title} — Richard Atelier", desc, e["url"], hero, alternates, ld, main)
 
-def build_section(sec, cfg, pages):
-    url = f"{BASE}{sec['path']}/"
-    items = [pages[f"{sec['key']}--{s}"] for s, _, _ in sec["pages"]]
-    title = f"{sec['name']} — Das Gesamtkonzept — Richard Atelier"
-    desc = sec["intro"][:158]
-    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": sec["name"], "url": f"{SITE}{url}", "description": sec["intro"], "inLanguage": "de",
+def build_section(sec, lang, pages):
+    Lx = L[lang]
+    url = sec_url(sec, lang)
+    items = [pages[lang][f"{sec['key']}--{s}"] for s, _, _ in sec["pages"] if f"{sec['key']}--{s}" in pages[lang]]
+    name, intro = sx(sec, lang, "name"), sx(sec, lang, "intro")
+    title = f"{name} — {Lx['concept']} — Richard Atelier"
+    alternates = [(l, sec_url(sec, l)) for l in LANGS if l in HUBS]
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": name, "url": f"{SITE}{url}", "description": intro, "inLanguage": lang,
            "hasPart": [{"@type": "WebPage", "name": i["nav"], "url": f"{SITE}{i['url']}"} for i in items]},
-          crumbs_ld([(BASE, "Gesamtkonzept"), (url, sec["name"])])]
+          crumbs_ld(lang, [(base_url(lang), Lx["concept"]), (url, name)])]
     main = f"""
   <main class="mag-main mag-main--wide">
     <header class="mag-index-hero">
-      {crumbs([(BASE, "Gesamtkonzept"), (None, sec["name"])])}
-      <h1>{sec['h1']}</h1>
-      <p>{esc(sec['intro'])}</p>
-      <div class="mag-cta-top" style="margin-top:1.4rem">{bm.cta_actions("de")}</div>
-      {section_nav(cfg, sec)}
+      {crumbs(lang, [(base_url(lang), Lx["concept"]), (None, name)])}
+      <h1>{sx(sec, lang, 'h1')}</h1>
+      <p>{esc(intro)}</p>
+      <div class="mag-cta-top" style="margin-top:1.4rem">{bm.cta_actions(lang)}</div>
+      {section_nav(lang, sec)}
     </header>
     <div class="mag-grid">{"".join(card(i) for i in items)}</div>
-    {bm.form_block("de", "gewerbe" if sec["key"] == "gewerbe" else "gesamtkonzept")}
-    <p style="margin-top:2rem"><a class="static-cta" href="{BASE}">Zurück zum Gesamtkonzept</a></p>
+    {bm.form_block(lang, "gewerbe" if sec["key"] == "gewerbe" else "gesamtkonzept")}
+    <p style="margin-top:2rem"><a class="static-cta" href="{base_url(lang)}">{esc(Lx['back'])}</a></p>
   </main>
 """
-    return url, wrap(title, desc, url, sec.get("hero") or DEFAULT_HERO, ld, main)
+    return url, wrap(lang, title, intro[:158], url, sec.get("hero") or DEFAULT_HERO, alternates, ld, main)
 
-def build_hub(hub, cfg, pages):
-    meta, body = hub
-    url = BASE
-    title = meta.get("title", "Das Gesamtkonzept")
+def build_hub(lang, pages):
+    meta, body = HUBS[lang]
+    Lx = L[lang]
+    lm = make_linkmap(lang, pages)
+    url = base_url(lang)
+    title = meta.get("title", Lx["concept"])
     desc = meta.get("description", "")
     hero = meta.get("hero") or DEFAULT_HERO
     w, h = bm.img_dims(hero)
-    intro, secs, faq, toc = render_body(body)
-    faq_html, faq_ld = faq_block(faq)
+    intro, secs, faq, toc = render_body(lang, body, lm)
+    faq_html, faq_ld = faq_block(lang, faq, lm)
     parts = []
     for i, b in enumerate(secs):
         parts.append(b)
         if i == 1:
-            parts.append(bm.cta_box("de", "gesamtkonzept"))
+            parts.append(bm.cta_box(lang, "gesamtkonzept"))
     overview = ""
-    for sec in cfg["sections"]:
-        items = [pages[f"{sec['key']}--{s}"] for s, _, _ in sec["pages"]]
-        overview += f'<h2 class="mag-section-title" id="{sec["path"]}">{esc(sec["name"])}</h2><p class="mag-cat-intro">{esc(sec["intro"])} <a href="{BASE}{sec["path"]}/">Alle {len(items)} Themen →</a></p><div class="mag-grid">' + "".join(card(i) for i in items) + "</div>"
-    ld = [{"@context": "https://schema.org", "@type": "Service", "name": "Gesamtkonzept — Human-Centered Living Design", "serviceType": "Interior Design, Gesamtkonzept für Wohnung, Haus und Gewerbe",
-           "description": desc, "url": f"{SITE}{url}", "provider": PROVIDER, "areaServed": ["Wien", "Niederösterreich", "New York"]},
-          crumbs_ld([(url, "Gesamtkonzept")])]
+    for sec in CFG["sections"]:
+        items = [pages[lang][f"{sec['key']}--{s}"] for s, _, _ in sec["pages"] if f"{sec['key']}--{s}" in pages[lang]]
+        overview += (f'<h2 class="mag-section-title" id="{sx(sec, lang, "path")}">{esc(sx(sec, lang, "name"))}</h2>'
+                     f'<p class="mag-cat-intro">{esc(sx(sec, lang, "intro"))} <a href="{sec_url(sec, lang)}">{esc(Lx["all_topics"].format(n=len(items)))}</a></p>'
+                     f'<div class="mag-grid">' + "".join(card(i) for i in items) + "</div>")
+    alternates = [(l, base_url(l)) for l in LANGS if l in HUBS]
+    ld = [{"@context": "https://schema.org", "@type": "Service", "name": f"{Lx['concept']} — Human-Centered Living Design", "serviceType": "Interior Design",
+           "description": desc, "url": f"{SITE}{url}", "provider": PROVIDER, "areaServed": Lx["area"]},
+          crumbs_ld(lang, [(url, Lx["concept"])])]
     if faq_ld:
         ld.append(faq_ld)
     main = f"""
   <main class="mag-main mag-main--wide">
     <article>
       <header class="mag-hero">
-        {crumbs([(None, "Gesamtkonzept")])}
-        <p class="eyebrow">{esc(meta.get('eyebrow', 'Human-Centered Living Design'))}</p>
-        <h1>{inline(title, linkmap)}</h1>
-        <p class="mag-meta"><span>Von <a href="/team/">Richard Dobrohruschka</a></span><span>Wiener Tischlertradition seit 1935</span></p>
-        <div class="mag-cta-top">{bm.cta_actions("de")}</div>
-        {section_nav(cfg)}
+        {crumbs(lang, [(None, Lx["concept"])])}
+        <p class="eyebrow">{esc(meta.get('eyebrow', Lx['hcld']))}</p>
+        <h1>{inline(title, lm)}</h1>
+        <p class="mag-meta"><span>{esc(Lx['by'])} <a href="{bm.SERVICE['/team/'][lang]}">Richard Dobrohruschka</a></span><span>{esc(Lx['tradition'])}</span></p>
+        <div class="mag-cta-top">{bm.cta_actions(lang)}</div>
+        {section_nav(lang)}
         <figure class="mag-hero-img"><img src="/assets/img/{hero}" alt="{esc(meta.get('hero_alt', title))}" width="{w or 1600}" height="{h or 1000}" fetchpriority="high" decoding="async"></figure>
       </header>
-      {f'<div class="mag-summary">{inline(meta["lede"], linkmap)}</div>' if meta.get("lede") else ""}
+      {f'<div class="mag-summary">{inline(meta["lede"], lm)}</div>' if meta.get("lede") else ""}
       {intro}
       <div class="mag-body">
         {chr(10).join(parts)}
       </div>
     </article>
-    <div class="mag-grid">{"".join(section_card(s, len(s["pages"])) for s in cfg["sections"])}</div>
+    <div class="mag-grid">{"".join(section_card(s, lang, len(s["pages"])) for s in CFG["sections"])}</div>
     {overview}
     {faq_html}
-    {bm.form_block("de", "gesamtkonzept")}
+    {bm.form_block(lang, "gesamtkonzept")}
   </main>
 """
-    return url, wrap(f"{title} — Richard Atelier", desc, url, hero, ld, main)
+    return url, wrap(lang, f"{title} — Richard Atelier", desc, url, hero, alternates, ld, main)
 
 # ------------------------------------------------------------------ Sitemap, llms.txt, Menüs
 
-def update_sitemap(urls):
+def update_sitemap(entries):
     p = os.path.join(ROOT, "sitemap.xml")
     sm = bm.read(p)
+    bases = [f"<loc>{SITE}{base_url(l)}" for l in LANGS]
     blocks = re.findall(r"\s*<url>.*?</url>", sm, re.S)
-    keep = [b for b in blocks if f"<loc>{SITE}{BASE}" not in b]
-    new = [f'\n  <url>\n    <loc>{SITE}{u}</loc>\n    <lastmod>{TODAY}</lastmod>\n    <xhtml:link rel="alternate" hreflang="de" href="{SITE}{u}"/>\n  </url>' for u in urls]
+    keep = [b for b in blocks if not any(x in b for x in bases)]
+    new = []
+    for u, alts in entries:
+        x = f"\n  <url>\n    <loc>{SITE}{u}</loc>\n    <lastmod>{TODAY}</lastmod>"
+        for l, au in alts:
+            x += f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{SITE}{au}"/>'
+        if alts:
+            xd = dict(alts).get("en") or dict(alts).get("de")
+            x += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{xd}"/>'
+        new.append(x + "\n  </url>")
     headpart = re.sub(r"\s*$", "", sm[:sm.index("<url>")])
     bm.write(p, headpart + "".join(keep) + "".join(new) + "\n</urlset>\n")
     return len(keep), len(new)
 
-def update_llms(cfg, pages, hub):
+def update_llms(pages):
     p = os.path.join(ROOT, "llms.txt")
-    s = bm.read(p)
-    if not s.startswith("# Richard Atelier"):
+    text = bm.read(p)
+    if not text.startswith("# Richard Atelier"):
         print("WARNUNG: llms.txt sieht beschädigt aus, wird nicht verändert."); return
     start, end = "<!-- gesamtkonzept:start -->", "<!-- gesamtkonzept:end -->"
+    other = ", ".join(f"[{L[l]['concept']}]({SITE}{base_url(l)})" for l in LANGS if l != "de" and l in HUBS)
     lines = [start, "", "## Das Gesamtkonzept (Philosophie und Leistungsbereich)", "",
-             f"[Das Gesamtkonzept]({SITE}{BASE}): {hub[0].get('description', '') if hub else ''}", ""]
-    for sec in cfg["sections"]:
+             f"[Das Gesamtkonzept]({SITE}{base_url('de')}): {HUBS['de'][0].get('description', '') if 'de' in HUBS else ''}"
+             + (f" Auch auf Englisch, Italienisch und Spanisch: {other}." if other else ""), ""]
+    for sec in CFG["sections"]:
         lines.append(f"### {sec['name']}")
-        lines.append(f"[Übersicht {sec['name']}]({SITE}{BASE}{sec['path']}/): {sec['intro']}")
+        lines.append(f"[Übersicht {sec['name']}]({SITE}{sec_url(sec, 'de')}): {sec['intro']}")
         for slug, _, _ in sec["pages"]:
-            e = pages[f"{sec['key']}--{slug}"]
-            if e["meta"]:
+            e = pages["de"].get(f"{sec['key']}--{slug}")
+            if e:
                 lines.append(f"- [{e['meta'].get('title', e['nav'])}]({SITE}{e['url']}): {e['meta'].get('description', '')}")
         lines.append("")
     lines.append(end)
     block = "\n".join(lines)
-    if start in s and end in s:
-        s = s[:s.index(start)] + block + s[s.index(end) + len(end):]
-    elif "<!-- magazin:start -->" in s:
-        s = s.replace("<!-- magazin:start -->", block + "\n\n<!-- magazin:start -->", 1)
+    if start in text and end in text:
+        text = text[:text.index(start)] + block + text[text.index(end) + len(end):]
+    elif "<!-- magazin:start -->" in text:
+        text = text.replace("<!-- magazin:start -->", block + "\n\n<!-- magazin:start -->", 1)
     else:
-        s = s.rstrip() + "\n\n" + block + "\n"
-    bm.write(p, s)
+        text = text.rstrip() + "\n\n" + block + "\n"
+    bm.write(p, text)
 
-def update_menus():
-    """Menüpunkt „Gesamtkonzept“ vor „Referenzen“ auf allen deutschen Seiten (idempotent)."""
+def update_menus(langs):
+    """Menüpunkt vor „Referenzen/References/…“ auf allen Seiten der Sprachen in langs (idempotent)."""
     changed = 0
     for dp, dn, fn in os.walk(ROOT):
         if any(x in dp for x in ("/.git", "/admin", "/content", "/node_modules", "/supabase", "/tools", "/.claude")):
@@ -422,53 +509,72 @@ def update_menus():
             p = os.path.join(dp, f)
             s = bm.read(p)
             m = re.search(r'<html lang="(\w\w)', s)
-            if not m or m.group(1) != "de" or re.search(r'href="(?:/|(?:\.\./)*)gesamtkonzept/">Gesamtkonzept</a>', s):
+            if not m or m.group(1) not in langs:
                 continue
-            rm = re.search(r'<a href="((?:\.\./)*|/)referenzen/"( aria-current="page")?>Referenzen</a>', s)
+            lang = m.group(1)
+            seg, label = CFG["base"][lang], MENU_LABEL[lang]
+            ref_seg, ref_label = REF_LINK[lang]
+            pre = r'(?:\.\./)*|/(?:en/|it/|es/)?'
+            if re.search(rf'href="(?:{pre}){re.escape(seg)}/"(?: aria-current="page")?>{re.escape(label)}</a>', s):
+                continue
+            rm = re.search(rf'<a href="({pre}){ref_seg}/"( aria-current="page")?>{ref_label}</a>', s)
             if not rm:
                 continue
-            new = s.replace(rm.group(0), f'<a href="{rm.group(1)}gesamtkonzept/">Gesamtkonzept</a>\n    {rm.group(0)}', 1)
+            new = s.replace(rm.group(0), f'<a href="{rm.group(1)}{seg}/">{label}</a>\n    {rm.group(0)}', 1)
             if new != s:
                 bm.write(p, new); changed += 1
     return changed
 
 # ------------------------------------------------------------------ Main
 
+PAGES, HUBS, PROBLEMS = load()
+
 def main():
-    cfg, pages, hub, problems = load()
-    mags = mag_articles()
-    done = [e for e in pages.values() if e["meta"]]
-    print(f"Seiten mit Text: {len(done)} von {len(pages)}")
-    valid = {BASE} | {f"{BASE}{s['path']}/" for s in cfg["sections"]} | {x["url"] for x in pages.values()}
-    for e in done:
-        words = len(re.findall(r"\w+", e["body"]))
-        if words < 500:
-            problems.append(f"{e['key']}: nur {words} Wörter")
-        for s in [x.strip() for x in (e["meta"].get("magazin") or "").split(",") if x.strip()]:
-            if s not in mags:
-                problems.append(f"{e['key']}: Magazin-Slug unbekannt: {s}")
-        for u in re.findall(r"\]\((/[^)\s#]*)", e["body"]):
-            if not os.path.exists(os.path.join(ROOT, u.strip("/"), "index.html")) and u not in valid:
-                problems.append(f"{e['key']}: Link-Ziel unbekannt: {u}")
+    pages = PAGES
+    for lang in LANGS:
+        n = len(pages[lang])
+        if n or lang in HUBS:
+            print(f"{lang}: {n} Seiten mit Text" + ("" if lang in HUBS else " (ohne _hub.md, Sprache wird nicht gebaut)"))
+    valid = {base_url("de")} | {sec_url(s, "de") for s in CFG["sections"]} | {x["url"] for x in pages["de"].values()}
+    problems = list(PROBLEMS)
+    for lang in LANGS:
+        for e in pages[lang].values():
+            words = len(re.findall(r"\w+", e["body"]))
+            if words < (500 if lang == "de" else 450):
+                problems.append(f"{lang}/{e['key']}: nur {words} Wörter")
+            for s in [x.strip() for x in (e["meta"].get("magazin") or "").split(",") if x.strip()]:
+                if s not in MAG_ARTS["de"]:
+                    problems.append(f"{lang}/{e['key']}: Magazin-Slug unbekannt: {s}")
+            for u in re.findall(r"\]\((/[^)\s#]*)", e["body"]):
+                uu = u if u.endswith("/") else u + "/"
+                ok = uu in valid or os.path.exists(os.path.join(ROOT, u.strip("/"), "index.html"))
+                if not ok or (lang != "de" and uu.startswith(("/en/", "/it/", "/es/"))):
+                    problems.append(f"{lang}/{e['key']}: Link-Ziel bitte als deutschen Pfad angeben: {u}")
+        if lang != "de":
+            urls = [e["url"] for e in pages[lang].values()]
+            if len(urls) != len(set(urls)):
+                problems.append(f"{lang}: doppelte URLs")
     if problems:
         print("Hinweise:"); [print("  -", x) for x in problems]
-    if not hub or len(done) < len(pages):
-        print("Nicht alle Texte vorhanden — es werden nur vorhandene Seiten gebaut.")
 
-    urls, written = [], 0
-    for e in done:
-        bm.write(os.path.join(ROOT, e["url"].strip("/"), "index.html"), build_page(e, cfg, pages, mags))
-        urls.append(e["url"]); written += 1
-    for sec in cfg["sections"]:
-        u, h = build_section(sec, cfg, pages)
-        bm.write(os.path.join(ROOT, u.strip("/"), "index.html"), h); urls.append(u); written += 1
-    if hub:
-        u, h = build_hub(hub, cfg, pages)
-        bm.write(os.path.join(ROOT, u.strip("/"), "index.html"), h); urls.insert(0, u); written += 1
-    kept, new = update_sitemap(urls)
-    update_llms(cfg, pages, hub)
-    menus = update_menus()
-    print(f"Geschrieben: {written} Seiten, Sitemap: {kept} bestehende + {new} Gesamtkonzept-URLs, Menüs ergänzt: {menus}" + (" (CHECK-Modus)" if bm.CHECK_ONLY else ""))
+    entries, written = [], 0
+    for lang in LANGS:
+        if lang not in HUBS:
+            continue
+        for e in pages[lang].values():
+            bm.write(os.path.join(ROOT, e["url"].strip("/"), "index.html"), build_page(e, pages))
+            entries.append((e["url"], page_alternates(e["key"], pages))); written += 1
+        for sec in CFG["sections"]:
+            u, h = build_section(sec, lang, pages)
+            bm.write(os.path.join(ROOT, u.strip("/"), "index.html"), h)
+            entries.append((u, [(l, sec_url(sec, l)) for l in LANGS if l in HUBS])); written += 1
+        u, h = build_hub(lang, pages)
+        bm.write(os.path.join(ROOT, u.strip("/"), "index.html"), h)
+        entries.append((u, [(l, base_url(l)) for l in LANGS if l in HUBS])); written += 1
+    kept, new = update_sitemap(entries)
+    update_llms(pages)
+    menus = update_menus([l for l in LANGS if l in HUBS])
+    print(f"Geschrieben: {written} Seiten, Sitemap: {kept} bestehende + {new} Konzept-URLs, Menüs ergänzt: {menus}" + (" (CHECK-Modus)" if bm.CHECK_ONLY else ""))
 
 if __name__ == "__main__":
     main()
