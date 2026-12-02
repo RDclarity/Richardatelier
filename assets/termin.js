@@ -1,6 +1,7 @@
 /* ============================================================
    RICHARD ATELIER — Erstgespräch buchen (/termin/)
-   30-Minuten-Erstgespräch, telefonisch oder per Video, rund um die Uhr buchbar.
+   30-Minuten-Beratungsgespräch, per Video oder persönlich, rund um die Uhr buchbar.
+   Preis (data-preis am <main>) wird erst nach Wahl einer Uhrzeit angezeigt.
    Drei Schritte: Gesprächsart + Tag + Uhrzeit → Daten → Bestätigung.
    Kein Kalender-Anschluss: freie Slots = feste Zeitfenster minus bereits
    gebuchte Termine (GET auf die Edge Function). Vanilla JS.
@@ -67,7 +68,13 @@
   if (!root) return;
   var $ = function (sel) { return root.querySelector(sel); };
   var belegt = {};                 /* ms → true */
-  var art = "telefon";
+  var art = "video";
+  var PREIS = root.getAttribute("data-preis") || "";
+  var ART_TEXT = { video: "Video-Call (Microsoft Teams)", persoenlich: "Persönliches Gespräch", telefon: "Telefonat" };
+  var ART_HINWEIS = {
+    video: "Den Teams-Link schicken wir Ihnen nach der Buchung per E-Mail — Sie brauchen keine App.",
+    persoenlich: "Wir treffen uns persönlich. Den Ort — bei Ihnen vor Ort oder im Atelier — stimmen wir nach der Buchung mit Ihnen ab.",
+  };
   var gewaehlterTag = null;
   var gewaehlterSlot = null;
   var heute = tagInWien();
@@ -83,9 +90,7 @@
     chip.addEventListener("click", function () {
       art = chip.getAttribute("data-value");
       Array.prototype.slice.call(root.querySelectorAll("[data-art] .chip")).forEach(function (c) { c.setAttribute("aria-pressed", c === chip ? "true" : "false"); });
-      $("[data-art-hinweis]").textContent = art === "video"
-        ? "Den Teams-Link schicken wir Ihnen nach der Buchung per E-Mail — Sie brauchen keine App."
-        : "Wir rufen Sie zum vereinbarten Zeitpunkt unter Ihrer Nummer an.";
+      $("[data-art-hinweis]").textContent = ART_HINWEIS[art] || "";
     });
   });
 
@@ -133,6 +138,7 @@
     var titel = $("[data-slots-titel]");
     box.innerHTML = "";
     $("[data-weiter]").disabled = !gewaehlterSlot;
+    zeigePreis();
     if (!gewaehlterTag) { titel.textContent = "Bitte zuerst einen Tag wählen."; return; }
     var slots = freieSlots(gewaehlterTag);
     titel.textContent = WOCHENTAGE[(wochentag(gewaehlterTag) + 6) % 7] + ", " + gewaehlterTag.tag + ". " + MONATE[gewaehlterTag.monat - 1] + " — Uhrzeit wählen";
@@ -150,6 +156,14 @@
         row.appendChild(c);
       });
     });
+  }
+
+  /* ---------- Preis: erst sichtbar, wenn eine Uhrzeit gewählt ist ---------- */
+  function zeigePreis() {
+    var box = $("[data-preis]");
+    if (!box) return;
+    box.hidden = !(gewaehlterSlot && PREIS);
+    $("[data-preis-betrag]").textContent = PREIS;
   }
 
   /* ---------- Belegung laden ---------- */
@@ -173,12 +187,17 @@
   function terminZusammenfassung() {
     var d = gewaehlterSlot;
     return d.toLocaleDateString("de-AT", { timeZone: ZEITZONE, weekday: "long", day: "numeric", month: "long", year: "numeric" }) +
-      ", " + uhrzeitInWien(d) + "–" + uhrzeitInWien(new Date(d.getTime() + DAUER * 60000)) + " Uhr · " + (art === "video" ? "Video-Call (Microsoft Teams)" : "Telefonat");
+      ", " + uhrzeitInWien(d) + "–" + uhrzeitInWien(new Date(d.getTime() + DAUER * 60000)) + " Uhr · " + (ART_TEXT[art] || art);
   }
 
   $("[data-weiter]").addEventListener("click", function () {
     if (!gewaehlterSlot) return;
     $("[data-zusammenfassung]").textContent = terminZusammenfassung();
+    if (PREIS) {
+      $("[data-zusammenfassung-preis]").textContent = PREIS;
+      $("[data-preis-hinweis]").textContent = "Kostenpflichtiges Beratungsgespräch: " + PREIS + ". Die Rechnung erhalten Sie per E-Mail.";
+      $("[data-buchen]").textContent = "Verbindlich buchen für " + PREIS;
+    }
     zeige("daten");
     var first = $("#t-vorname"); if (first) first.focus();
   });
@@ -241,9 +260,10 @@
       .then(function (res) {
         if (res.body && res.body.success) {
           $("[data-fertig-termin]").textContent = res.body.wann || terminZusammenfassung();
-          $("[data-fertig-hinweis]").textContent = art === "video"
+          $("[data-fertig-hinweis]").textContent = (art === "video"
             ? "Den Teams-Link erhalten Sie in einer separaten Einladung per E-Mail — eine Bestätigung mit Kalenderdatei ist bereits unterwegs an " + v("email") + "."
-            : "Wir rufen Sie zum vereinbarten Zeitpunkt unter " + v("telefon") + " an. Eine Bestätigung mit Kalenderdatei ist unterwegs an " + v("email") + ".";
+            : "Den Treffpunkt stimmen wir in den nächsten Tagen mit Ihnen ab. Eine Bestätigung mit Kalenderdatei ist unterwegs an " + v("email") + ".")
+            + (PREIS ? " Die Rechnung über " + PREIS + " schicken wir Ihnen per E-Mail." : "");
           var pb = $("[data-projektblatt]");
           if (pb) {
             var pbq = new URLSearchParams(); pbq.set("lead", leadId); pbq.set("email", v("email"));

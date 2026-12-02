@@ -44,6 +44,12 @@
     .termin-gruppe { font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft, #7a7268); margin: 1.2rem 0 0.5rem; }
     .chip--slot { padding: 0.5rem 0.9rem; font-variant-numeric: tabular-nums; }
     .termin-zusammenfassung { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.2rem; padding: 1rem 1.2rem; border: 1px solid var(--ink-soft, #7a7268); border-radius: 12px; margin-bottom: 1.8rem; font-size: 0.95rem; }
+    .termin-zusammenfassung strong:empty, .termin-preis-hinweis:empty { display: none; }
+    .termin-zusammenfassung strong { margin-left: auto; font-weight: 600; }
+    .termin-preis { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 1rem 1.2rem; margin: 1.6rem 0 0; border-top: 1px solid var(--ink-soft, #7a7268); border-bottom: 1px solid var(--ink-soft, #7a7268); font-size: 1rem; }
+    .termin-preis[hidden] { display: none; }
+    .termin-preis strong { font-size: 1.25rem; font-weight: 600; }
+    .termin-preis-hinweis { margin: 0 0 1rem; padding: 0.8rem 1rem; border-radius: 10px; background: rgba(166, 140, 100, 0.12); font-size: 0.92rem; }
     .termin-zusammenfassung button { background: transparent; border: 0; padding: 0; color: var(--ink-soft, #7a7268); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; font: inherit; font-size: 0.82rem; }
     .termin-check { display: flex; gap: 0.7rem; align-items: flex-start; font-size: 0.86rem; margin-top: 1.6rem; cursor: pointer; }
     .termin-check input { width: 1.1rem; height: 1.1rem; margin-top: 0.15rem; accent-color: var(--ink, #151310); flex: 0 0 auto; }
@@ -100,14 +106,14 @@
     <a href="../#kontakt" class="ui-menu-contact">Kontakt</a>
   </nav>
 
-  <main class="qpage-main" data-termin>
+  <main class="qpage-main" data-termin data-preis="400 €">
     <div class="qpage-intro">
       <p class="eyebrow">Erstgespräch · 30 Minuten</p>
       <h1 class="display">Sprechen wir über Ihr Projekt.</h1>
       <p class="lede">
         Erzählen Sie uns kurz von Ihrem Vorhaben — Wohnung, Haus, Bad, Küche oder ein
         gewerblicher Raum. Sie bekommen eine ehrliche erste Einschätzung und wir
-        besprechen die nächsten Schritte. Telefonisch oder per Video, wann es Ihnen passt.
+        besprechen die nächsten Schritte. Per Video oder persönlich, wann es Ihnen passt.
       </p>
     </div>
 
@@ -122,10 +128,10 @@
       <fieldset class="qgroup" data-art>
         <legend class="qgroup-label">Wie möchten Sie sprechen?</legend>
         <div class="chip-row">
-          <button type="button" class="chip" data-value="telefon" aria-pressed="true">Telefonat — wir rufen Sie an</button>
-          <button type="button" class="chip" data-value="video" aria-pressed="false">Video-Call (Microsoft Teams)</button>
+          <button type="button" class="chip" data-value="video" aria-pressed="true">Video-Call (Microsoft Teams)</button>
+          <button type="button" class="chip" data-value="persoenlich" aria-pressed="false">Persönliches Gespräch</button>
         </div>
-        <p class="termin-hinweis" data-art-hinweis>Wir rufen Sie zum vereinbarten Zeitpunkt unter Ihrer Nummer an.</p>
+        <p class="termin-hinweis" data-art-hinweis>Den Teams-Link schicken wir Ihnen nach der Buchung per E-Mail — Sie brauchen keine App.</p>
       </fieldset>
 
       <div class="section-title"><span class="section-num">01</span><h2>Tag wählen</h2></div>
@@ -140,6 +146,10 @@
       <div class="section-title"><span class="section-num">02</span><h2 data-slots-titel>Bitte zuerst einen Tag wählen.</h2></div>
       <div data-slots></div>
 
+      <div class="termin-preis" data-preis hidden>
+        <span>Beratungsgespräch</span><strong data-preis-betrag></strong>
+      </div>
+
       <div class="qpage-submit">
         <button type="button" class="static-cta" data-weiter disabled>Weiter</button>
       </div>
@@ -149,6 +159,7 @@
     <section data-schritt="daten" hidden>
       <div class="termin-zusammenfassung">
         <span data-zusammenfassung></span>
+        <strong data-zusammenfassung-preis></strong>
         <button type="button" data-zurueck>Ändern</button>
       </div>
 
@@ -203,7 +214,8 @@
         </label>
 
         <div class="qpage-submit">
-          <button type="submit">Termin verbindlich buchen</button>
+          <p class="termin-preis-hinweis" data-preis-hinweis></p>
+          <button type="submit" data-buchen>Termin verbindlich buchen</button>
           <p class="form-note" aria-live="polite"></p>
         </div>
       </form>
@@ -238,6 +250,6 @@
     </nav>
   </div>
 
-  <script src="../assets/termin.js?v=202609253"></script>
+  <script src="../assets/termin.js?v=202612011"></script>
 </body>
 </html>
