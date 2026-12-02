@@ -2,8 +2,8 @@
 slug: initial-consultation
 nav: The initial consultation
 title: The Initial Consultation: 30 Minutes in Which We Mostly Listen
-description: The initial consultation at Richard Atelier: 30 minutes by phone or video, with no obligation. What it covers, what you can bring and what happens afterwards.
-lede: **At the beginning there is no plan, but a conversation.** In 30 minutes, by phone or video, you tell us how you live and what you would like. We listen, ask questions and tell you honestly what a path together could look like. With no obligation.
+description: The initial consultation at Richard Atelier: 30 minutes with Richard, by video or in person. What it covers, what you can bring and what happens afterwards.
+lede: **At the beginning there is no plan, but a conversation.** In 30 minutes, by video or in person, you tell us how you live and what you would like. We listen, ask questions and tell you honestly what a path together could look like.
 hero: kueche-haltung.jpg
 hero_alt: Calm kitchen with a table and daylight, ready for a conversation
 magazin: erstgespraech-vorbereiten-fragen, innenarchitekt-ablauf-zusammenarbeit, vom-erstgespraech-zum-fertigen-zuhause-geschichte
@@ -19,7 +19,7 @@ There is a simple reason for this. A whole-home concept grows out of the questio
 
 ## How the consultation works
 
-The initial consultation lasts 30 minutes and takes place by phone or video. You can easily [book it online](/termin/) and choose a time that suits you. There is no obligation. Nobody expects a decision from you at the end.
+The initial consultation lasts 30 minutes and takes place by video or in person. You can easily [book it online](/termin/) and choose a time that suits you; you will see the price of the consultation when you book. Nobody expects a decision from you at the end.
 
 Richard holds this conversation personally. He is also the one who will accompany you later, should you decide to work together. So from the outset you get to know the person with whom you would walk the whole path, not a sales voice that disappears afterwards.
 
@@ -37,9 +37,9 @@ You do not need to prepare anything. Many people arrive with a vague idea and le
 
 A floor plan, or simply a few photos of the rooms. Images you like, even if you cannot say exactly why. A short list of what does not work today. And, if you decide as a couple, ideally both voices in the conversation. You will find further suggestions in the magazine article on [preparing for the initial consultation](/magazin/erstgespraech-vorbereiten-fragen/).
 
-## Why by phone or video
+## Why by video or in person
 
-A first conversation at a distance has advantages. You do not have to travel anywhere, and you are sitting in your familiar surroundings. Many people speak more freely at their own kitchen table than in a studio. By video you can also give us a quick tour of your rooms if you wish. A brief look into the entrance hall or at the kitchen often says more than any description.
+You are welcome to meet Richard in person. A first conversation at a distance has advantages too. You do not have to travel anywhere, and you are sitting in your familiar surroundings. Many people speak more freely at their own kitchen table than in a studio. By video you can also give us a quick tour of your rooms if you wish. A brief look into the entrance hall or at the kitchen often says more than any description.
 
 And because Richard Atelier works in Vienna and New York, a conversation at a distance is the natural start for many people, wherever they happen to live.
 
@@ -65,7 +65,7 @@ If you would first like an overview of the whole path, you will find all six sta
 
 ### Does the initial consultation commit me to anything?
 
-No. The initial consultation carries no obligation and is for getting to know each other. Whether and how things continue is for you to decide in your own time, without pressure and without a deadline.
+No. The initial consultation is for getting to know each other. Whether and how things continue is for you to decide in your own time, without pressure and without a deadline.
 
 ### Can the conversation take place in English?
 

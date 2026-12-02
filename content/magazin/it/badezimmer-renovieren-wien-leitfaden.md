@@ -124,7 +124,7 @@ Nel nostro esempio della Josefstadt potrebbero passare circa quattro mesi tra il
 Il cantiere vero e proprio dura in un bagno tipico di solito tra tre e sei settimane. Con progetto, scelta dei campioni e tempi di consegna conviene prevedere complessivamente da tre a sei mesi. Nell'Altbau, scoperte impreviste dietro le pareti possono richiedere tempo aggiuntivo. Il cronoprogramma lo concordiamo con Lei prima di cominciare.
 
 ### Quanto costa la ristrutturazione di un bagno a Vienna?
-Il prezzo effettivo dipende da dimensioni, stato delle tubazioni, materiali e dotazione. Una valutazione attendibile si ha solo dopo un sopralluogo, nel primo colloquio. Nessun impegno: è una prima valutazione sincera.
+Il prezzo effettivo dipende da dimensioni, stato delle tubazioni, materiali e dotazione. Una valutazione attendibile si ha solo dopo un sopralluogo, nel primo colloquio. È una prima valutazione sincera.
 
 ### Per ristrutturare il bagno serve un'autorizzazione?
 Il rinnovo del bagno nel locale esistente in molti casi non richiede autorizzazione. Se vengono toccate parti portanti, cavedi o parti comuni dell'edificio, servono il consenso dell'amministrazione condominiale, dei proprietari o dell'autorità. Lo chiariamo caso per caso prima dell'inizio dei lavori, così non deve occuparsene da sola o da solo.
@@ -140,6 +140,6 @@ Dal punto di vista tecnico è l'impermeabilizzazione, perché è invisibile e gl
 
 ## Come si prosegue
 
-Torni a quella mattina delle 6:40. Tra qualche mese, due lavabi affiancati, una doccia ampia, nessuna tenda da tenere ferma: è la Sua prima doccia nel bagno nuovo. Il primo passo è una telefonata. Ci chiami o prenoti il primo colloquio: dura 30 minuti, è senza impegno e si svolge per telefono o in videochiamata. Parliamo della Sua vita quotidiana, guardiamo foto e planimetria, stimiamo la portata dell'intervento e Le diamo una prima valutazione sincera. Poi riceve una scheda di progetto con i passi successivi, e un solo interlocutore La accompagna fino alla consegna.
+Torni a quella mattina delle 6:40. Tra qualche mese, due lavabi affiancati, una doccia ampia, nessuna tenda da tenere ferma: è la Sua prima doccia nel bagno nuovo. Il primo passo è una telefonata. Ci chiami o prenoti il primo colloquio: dura 30 minuti e si svolge in videochiamata o di persona. Parliamo della Sua vita quotidiana, guardiamo foto e planimetria, stimiamo la portata dell'intervento e Le diamo una prima valutazione sincera. Poi riceve una scheda di progetto con i passi successivi, e un solo interlocutore La accompagna fino alla consegna.
 
 **Da leggere:** [Pietra naturale in bagno](/magazin/naturstein-im-bad-pflege-mythen/) · [Ceramica di grande formato in bagno](/magazin/grossformatige-fliesen-bad-fugen/) · [Scegliere bene la rubinetteria](/magazin/armaturen-auswahl-messing-edelstahl/) · [Bagno accessibile con ambizioni di design](/magazin/bad-altersgerecht-barrierefrei-design/)

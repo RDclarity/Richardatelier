@@ -69,4 +69,4 @@ Spesso anzi con vantaggio. Porte antiche, pavimenti, mobili o opere d'arte danno
 
 ### Che cosa dovrei portare al primo colloquio?
 
-Soprattutto un'immagine dei Suoi ospiti: chi sono, perché vengono, che cosa oggi manca loro. Anche piante e fotografie della struttura sono utili. Il [primo colloquio](/gesamtkonzept/ablauf/erstgespraech/) senza impegno dura 30 minuti, al telefono o in video.
+Soprattutto un'immagine dei Suoi ospiti: chi sono, perché vengono, che cosa oggi manca loro. Anche piante e fotografie della struttura sono utili. Il [primo colloquio](/gesamtkonzept/ablauf/erstgespraech/) dura 30 minuti, in videochiamata o di persona.

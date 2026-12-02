@@ -68,4 +68,4 @@ For people who want not just to furnish, but to arrive: in a period apartment, a
 
 ### How does working together begin?
 
-With a no-obligation 30-minute [initial consultation](/gesamtkonzept/ablauf/erstgespraech/), by phone or video. You tell us how you want to live. Afterwards you know what is possible and how things could continue.
+With a 30-minute [initial consultation](/gesamtkonzept/ablauf/erstgespraech/), by video or in person. You tell us how you want to live. Afterwards you know what is possible and how things could continue.

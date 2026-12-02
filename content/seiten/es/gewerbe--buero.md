@@ -67,4 +67,4 @@ Si usted lo desea, sí. Las conversaciones con las personas que trabajan a diari
 
 ### ¿Tiene que cerrar la oficina durante la reforma?
 
-No necesariamente. A menudo se puede trabajar por fases para que el equipo pueda continuar. Cómo podría ser en su caso lo hablamos con gusto en la [primera conversación](/gesamtkonzept/ablauf/erstgespraech/), sin compromiso, de 30 minutos.
+No necesariamente. A menudo se puede trabajar por fases para que el equipo pueda continuar. Cómo podría ser en su caso lo hablamos con gusto en la [primera conversación](/gesamtkonzept/ablauf/erstgespraech/) de 30 minutos.

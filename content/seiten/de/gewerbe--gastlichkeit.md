@@ -62,4 +62,4 @@ Wenn Sie es möchten, sehr gerne. Die Menschen, die täglich im Service und in d
 
 ### Wie beginnt ein solches Projekt?
 
-Mit einem unverbindlichen [Erstgespräch](/gesamtkonzept/ablauf/erstgespraech/) von 30 Minuten, am Telefon oder per Video. Sie erzählen, was für ein Haus Sie führen oder eröffnen möchten, und wir besprechen, wie es weitergehen kann.
+Mit einem [Erstgespräch](/gesamtkonzept/ablauf/erstgespraech/) von 30 Minuten, per Video oder persönlich. Sie erzählen, was für ein Haus Sie führen oder eröffnen möchten, und wir besprechen, wie es weitergehen kann.

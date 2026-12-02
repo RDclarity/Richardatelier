@@ -64,4 +64,4 @@ Se lo desidera, molto volentieri. Le persone che lavorano ogni giorno in sala e 
 
 ### Come inizia un progetto di questo tipo?
 
-Con un [primo colloquio](/gesamtkonzept/ablauf/erstgespraech/) senza impegno di 30 minuti, al telefono o in video. Ci racconta quale locale gestisce o desidera aprire, e insieme vediamo come si può proseguire.
+Con un [primo colloquio](/gesamtkonzept/ablauf/erstgespraech/) di 30 minuti, in videochiamata o di persona. Ci racconta quale locale gestisce o desidera aprire, e insieme vediamo come si può proseguire.

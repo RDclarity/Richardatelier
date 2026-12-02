@@ -69,4 +69,4 @@ A menudo tiene sentido, para que la actividad pueda continuar. Planificamos el c
 
 ### ¿Quién debería estar en la primera conversación?
 
-Quien dirige la consulta y quien mejor la conoce, que a menudo es alguien de recepción. La [primera conversación](/gesamtkonzept/ablauf/erstgespraech/), sin compromiso, dura 30 minutos y se hace por teléfono o por videollamada.
+Quien dirige la consulta y quien mejor la conoce, que a menudo es alguien de recepción. La [primera conversación](/gesamtkonzept/ablauf/erstgespraech/) dura 30 minutos y se hace por videollamada o en persona.

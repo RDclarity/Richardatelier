@@ -128,6 +128,6 @@ Die reine Bauzeit liegt bei einer Generalsanierung meist zwischen drei und sechs
 
 Der Samstagmorgen im leeren Salon muss keine Erinnerung bleiben: dasselbe Licht auf demselben Fischgrät, nur dass Sie jetzt barfuß in ein Bad gehen, das zu diesen Räumen passt.
 
-Der erste Schritt ist klein: 30 Minuten Erstgespräch, unverbindlich, am Telefon oder per Video. Wir fragen, wie Sie leben möchten, und sagen Ihnen ehrlich, worauf es bei Ihrem Altbau ankommt. Danach schicken Sie uns Fotos und Grundriss, wir erstellen daraus ein erstes Projektblatt, und Sie entscheiden, ob es weitergeht. Rufen Sie uns an oder buchen Sie Ihr Erstgespräch, am besten bevor die erste Wand aufgeht.
+Der erste Schritt ist klein: 30 Minuten Erstgespräch, per Video oder persönlich. Wir fragen, wie Sie leben möchten, und sagen Ihnen ehrlich, worauf es bei Ihrem Altbau ankommt. Danach schicken Sie uns Fotos und Grundriss, wir erstellen daraus ein erstes Projektblatt, und Sie entscheiden, ob es weitergeht. Rufen Sie uns an oder buchen Sie Ihr Erstgespräch, am besten bevor die erste Wand aufgeht.
 
 **Weiterlesen:** [Bad im Wiener Altbau](/magazin/bad-im-altbau-leitungen-hoehen/) · [Genehmigungen im Altbau](/magazin/genehmigungen-altbau-wien-umbau/) · [Der realistische Zeitplan einer Sanierung](/magazin/sanierung-zeitplan-realistisch/) · [Das Materialkonzept als roter Faden](/magazin/materialkonzept-roter-faden-durch-alle-raeume/)

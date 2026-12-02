@@ -125,12 +125,12 @@ Das hängt von Ihrem Alltag ab. Stoff fühlt sich wärmer an und nimmt mehr Scha
 
 ### Wovon hängen die Kosten eines hochwertigen Sofas ab?
 
-Sie hängen vor allem von Größe, Zahl der Module, Innenaufbau und Bezug ab. Sonderanfertigungen und aufwendige Stoffe erhöhen den Aufwand. Hinzu kommen Licht, Steckdosen, Einbauten und Transport. Darum schauen wir im Erstgespräch auf den ganzen Raum und sagen Ihnen ehrlich, was wir erwarten, ganz ohne Verpflichtung.
+Sie hängen vor allem von Größe, Zahl der Module, Innenaufbau und Bezug ab. Sonderanfertigungen und aufwendige Stoffe erhöhen den Aufwand. Hinzu kommen Licht, Steckdosen, Einbauten und Transport. Darum schauen wir im Erstgespräch auf den ganzen Raum und sagen Ihnen ehrlich, was wir erwarten.
 
 ## Wie es weitergeht
 
 Vielleicht liegt das Maßband noch am Boden, und das Sofa aus dem Geschäft geht Ihnen nicht aus dem Kopf. Dann behalten Sie es im Kopf. Eines Abends lassen Sie sich hineinfallen, in Ihrem Wohnzimmer, das Licht fällt über die Schulter, und kein einziges Kabel läuft über den Boden.
 
-Rufen Sie an, bevor Sie bestellen, oder buchen Sie einen Termin für das Erstgespräch. In 30 unverbindlichen Minuten am Telefon oder per Video sprechen wir über Ihren Alltag und den Raum, in dem er stattfindet, und Sie bekommen eine ehrliche erste Einschätzung, auch zu Ihrem Wunschsofa. Danach erhalten Sie ein Projektblatt mit Fotos und Grundriss als Grundlage für die Planung. Wie wir Wohnräume als Ganzes denken, zeigen die [Referenzen](/referenzen/).
+Rufen Sie an, bevor Sie bestellen, oder buchen Sie einen Termin für das Erstgespräch. In 30 Minuten per Video oder persönlich sprechen wir über Ihren Alltag und den Raum, in dem er stattfindet, und Sie bekommen eine ehrliche erste Einschätzung, auch zu Ihrem Wunschsofa. Danach erhalten Sie ein Projektblatt mit Fotos und Grundriss als Grundlage für die Planung. Wie wir Wohnräume als Ganzes denken, zeigen die [Referenzen](/referenzen/).
 
 **Weiterlesen:** [Wohnzimmer ohne Fernseherwand](/magazin/wohnzimmer-einrichten-ohne-fernseherwand/) · [Akustik im offenen Wohnraum](/magazin/akustik-im-offenen-wohnraum/) · [Elektroplanung vorher denken](/magazin/elektroplanung-steckdosen-vorher-denken/) · [Lebenskonzept statt Einrichtung](/magazin/lebenskonzept-statt-einrichtung/)

@@ -2,8 +2,8 @@
 slug: primo-colloquio
 nav: Il primo colloquio
 title: Il primo colloquio: 30 minuti in cui soprattutto ascoltiamo
-description: Il primo colloquio con Richard Atelier: 30 minuti al telefono o in videochiamata, senza impegno. Di che cosa si parla, che cosa portare e che cosa succede dopo.
-lede: **All'inizio non c'è un progetto, ma una conversazione.** In 30 minuti, al telefono o in videochiamata, ci racconta come vive e che cosa desidera. Noi ascoltiamo, facciamo domande e Le diciamo con sincerità come potrebbe essere un percorso comune. Senza impegno.
+description: Il primo colloquio con Richard Atelier: 30 minuti in videochiamata o di persona. Di che cosa si parla, che cosa portare e che cosa succede dopo.
+lede: **All'inizio non c'è un progetto, ma una conversazione.** In 30 minuti, in videochiamata o di persona, ci racconta come vive e che cosa desidera. Noi ascoltiamo, facciamo domande e Le diciamo con sincerità come potrebbe essere un percorso comune.
 hero: kueche-haltung.jpg
 hero_alt: Cucina tranquilla con tavolo e luce naturale, pronta per una conversazione
 magazin: erstgespraech-vorbereiten-fragen, innenarchitekt-ablauf-zusammenarbeit, vom-erstgespraech-zum-fertigen-zuhause-geschichte
@@ -19,7 +19,7 @@ Il motivo è semplice. Un progetto completo nasce dalla domanda [Come desidera v
 
 ## Come si svolge il colloquio
 
-Il primo colloquio dura 30 minuti e si svolge al telefono o in videochiamata. Può [prenotare l'appuntamento online](/termin/) con comodità e scegliere Lei quando Le è più comodo. È senza impegno. Nessuno si aspetta da Lei una decisione alla fine.
+Il primo colloquio dura 30 minuti e si svolge in videochiamata o di persona. Può [prenotare l'appuntamento online](/termin/) con comodità e scegliere Lei quando Le è più comodo. È un colloquio di consulenza a pagamento: il prezzo lo vede al momento della prenotazione, dopo aver scelto l'appuntamento. Nessuno si aspetta da Lei una decisione alla fine.
 
 Richard conduce personalmente questo colloquio. È anche colui che La accompagnerà in seguito, se decide di collaborare con noi. Così conosce fin dall'inizio la persona con cui percorrerebbe tutto il cammino, e non una voce commerciale che poi scompare.
 
@@ -37,9 +37,9 @@ Non deve preparare nulla. Molte persone arrivano con un'idea vaga e ripartono co
 
 una pianta o semplicemente alcune foto degli spazi. Immagini che Le piacciono, anche se non sa dire esattamente perché. Un breve elenco di ciò che oggi non funziona. E, se decidete in due, idealmente entrambe le voci nel colloquio. Altri spunti si trovano nell'articolo del magazine sulla [preparazione al primo colloquio](/magazin/erstgespraech-vorbereiten-fragen/).
 
-## Perché al telefono o in videochiamata
+## In videochiamata o di persona
 
-Una prima conversazione a distanza ha i suoi vantaggi. Non deve spostarsi, e resta nel Suo ambiente abituale. Molte persone raccontano più liberamente al proprio tavolo di cucina che in uno studio. In videochiamata può anche, se lo desidera, mostrarci brevemente i Suoi spazi. Un rapido sguardo all'ingresso o alla cucina dice spesso più di qualsiasi descrizione.
+Una prima conversazione in videochiamata ha i suoi vantaggi. Non deve spostarsi, e resta nel Suo ambiente abituale. Molte persone raccontano più liberamente al proprio tavolo di cucina che in uno studio. In videochiamata può anche, se lo desidera, mostrarci brevemente i Suoi spazi. Un rapido sguardo all'ingresso o alla cucina dice spesso più di qualsiasi descrizione.
 
 E poiché Richard Atelier lavora a Vienna e a New York, la conversazione a distanza è per molti l'inizio naturale, ovunque vivano in quel momento.
 
@@ -63,9 +63,9 @@ Se prima desidera avere una visione d'insieme dell'intero percorso, trova tutte 
 
 ## Domande frequenti
 
-### Con il primo colloquio mi impegno a qualcosa?
+### Dopo il primo colloquio devo proseguire?
 
-No. Il primo colloquio è senza impegno e serve a conoscersi reciprocamente. Se e come proseguire lo decide Lei con calma, senza pressioni e senza scadenze.
+No. Il primo colloquio serve a conoscersi reciprocamente. Se e come proseguire lo decide Lei con calma, senza pressioni e senza scadenze.
 
 ### Il colloquio può svolgersi anche in inglese?
 

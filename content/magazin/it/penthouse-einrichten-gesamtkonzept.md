@@ -95,7 +95,7 @@ Se compra un attico dal costruttore, dovrebbe chiarire presto questi punti:
 
 Un interior designer che partecipa in questa fase parla con il costruttore e fa in modo che le varianti si accordino con il concept successivo. Per il comando di luce e ombreggiamento aiuta l'articolo su [smart home che non si vede](/magazin/smart-home-sinnvoll-unsichtbar/).
 
-Con un attico acquistato come appartamento finito il margine è più ridotto, ma non scompare. La protezione solare si può spesso aggiungere, arredi su misura e luce si possono adattare e con tessuti e arredamento l'effetto di uno spazio cambia radicalmente. Il primo passo è una conversazione senza impegno.
+Con un attico acquistato come appartamento finito il margine è più ridotto, ma non scompare. La protezione solare si può spesso aggiungere, arredi su misura e luce si possono adattare e con tessuti e arredamento l'effetto di uno spazio cambia radicalmente. Il primo passo è una conversazione.
 
 ## Domande frequenti
 
@@ -121,6 +121,6 @@ In linea di principio sì, ma struttura, impermeabilizzazione, allacciamento idr
 
 Sono le sei di una sera di luglio. Le lamelle sono abbassate a metà, il soggiorno è fresco, dalla terrazza arriva il profumo del rosmarino e il vetro non scotta più. Così può essere il Suo attico, e comincia con una telefonata.
 
-Ci chiami oppure prenoti il colloquio iniziale: dura 30 minuti, non Le costa nessun impegno e si svolge per telefono o in video. Ci racconta come desidera vivere, e noi Le diamo una prima valutazione onesta: quali decisioni sono ora in programma e quali scadenze del costruttore contano davvero. Se vuole proseguire, da piante e foto elaboriamo una prima scheda di progetto. Da quel momento ha un solo interlocutore, dal primo tratto fino alla consegna.
+Ci chiami oppure prenoti il colloquio iniziale: dura 30 minuti e si svolge in videochiamata o di persona. Ci racconta come desidera vivere, e noi Le diamo una prima valutazione onesta: quali decisioni sono ora in programma e quali scadenze del costruttore contano davvero. Se vuole proseguire, da piante e foto elaboriamo una prima scheda di progetto. Da quel momento ha un solo interlocutore, dal primo tratto fino alla consegna.
 
 **Da leggere:** [Acustica nell'ambiente aperto](/magazin/akustik-im-offenen-wohnraum/) · [Progettazione della luce per la casa](/magazin/lichtplanung-wohnung-grundlagen/) · [Quanto costa un progetto complessivo?](/magazin/was-kostet-innenarchitektur-gesamtkonzept/) · [Seconda residenza tra Vienna e New York](/magazin/zweitwohnsitz-wien-new-york-einrichten/)

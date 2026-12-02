@@ -129,6 +129,6 @@ Desde la primera planificación hasta el montaje suelen pasar varios meses. Plan
 
 Vuelva a aquella noche, a las ocho. Esta vez cocina de cara al salón, la isla es un punto de encuentro y la cocina se funde con la estancia, sin romperla. Eso se planifica antes de elegir el primer armario.
 
-Empiece por una llamada o por la reserva de la primera conversación: 30 minutos sin compromiso, por teléfono o videollamada. Hablamos de sus hábitos al cocinar y vivir y del papel que debe desempeñar la cocina, y le damos una valoración honesta. Después recibe una ficha de proyecto con fotos y plano. Ejemplos de nuestro trabajo, en [Referencias](/referenzen/).
+Empiece por una llamada o por la reserva de la primera conversación: 30 minutos, por videollamada o en persona. Hablamos de sus hábitos al cocinar y vivir y del papel que debe desempeñar la cocina, y le damos una valoración honesta. Después recibe una ficha de proyecto con fotos y plano. Ejemplos de nuestro trabajo, en [Referencias](/referenzen/).
 
 **Lea también:** [Planificar una nueva cocina empotrada en Viena](/magazin/neue-einbaukueche-planen-wien-leitfaden/) · [Planificar la isla de cocina](/magazin/kochinsel-planen-masse-abstaende/) · [¿Cocina de carpintero o cocina de marca?](/magazin/kueche-aus-tischlerhand-vs-markenkueche/) · [Evitar errores en la planificación de la cocina](/magazin/kuechenplanung-fehler-vermeiden/)

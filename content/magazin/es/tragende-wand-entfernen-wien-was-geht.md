@@ -119,7 +119,7 @@ En muchos casos sí, pero no sin ingeniero de estructuras ni autoridad. En Viena
 
 ### ¿Cómo sé si un muro es de carga?
 
-Dan indicios la ubicación, por ejemplo el muro central paralelo a la calle en el edificio de la Gründerzeit, el espesor del muro y los planos del edificio. Sin embargo, una afirmación fiable solo puede darla un ingeniero de estructuras tras revisar los planos y el estado real. En las casas antiguas, los forjados a veces se apoyan también en muros que originalmente no estaban pensados para soportar carga. Con unas fotos y su plano le damos una primera idea, sin compromiso.
+Dan indicios la ubicación, por ejemplo el muro central paralelo a la calle en el edificio de la Gründerzeit, el espesor del muro y los planos del edificio. Sin embargo, una afirmación fiable solo puede darla un ingeniero de estructuras tras revisar los planos y el estado real. En las casas antiguas, los forjados a veces se apoyan también en muros que originalmente no estaban pensados para soportar carga. Con unas fotos y su plano le damos una primera idea.
 
 ### ¿Cuánto cuesta eliminar un muro de carga?
 
@@ -139,6 +139,6 @@ Sí, y a menudo es una solución muy buena. Si quedan en pie machones de obra en
 
 ## Cómo continuar
 
-Usted corta la cebolla de espaldas al salón y oye reír a los demás. Cuando el muro deje de estar, la luz de la calle llegará hasta los fogones y la tarde ocurrirá allí donde usted esté. Para saber si su muro puede caer no hace falta esperar: con el plano, unas fotos y la ubicación en el edificio basta para empezar. Llámenos o reserve su primera conversación en esta web; es media hora sin coste ni compromiso, por teléfono o por vídeo, con una valoración sincera. Después una ficha del proyecto recoge todas las preguntas abiertas, y tratamos su caso con el ingeniero de estructuras y la autoridad. La misma persona le acompaña del primer trazo a la entrega; quién asume en nuestro estudio la responsabilidad lo conocerá en la página del [equipo](/team/). Ese muro lleva décadas ahí. Saber qué puede hacerse con él lleva media hora.
+Usted corta la cebolla de espaldas al salón y oye reír a los demás. Cuando el muro deje de estar, la luz de la calle llegará hasta los fogones y la tarde ocurrirá allí donde usted esté. Para saber si su muro puede caer no hace falta esperar: con el plano, unas fotos y la ubicación en el edificio basta para empezar. Llámenos o reserve su primera conversación en esta web; es media hora, por videollamada o en persona, con una valoración sincera. Después una ficha del proyecto recoge todas las preguntas abiertas, y tratamos su caso con el ingeniero de estructuras y la autoridad. La misma persona le acompaña del primer trazo a la entrega; quién asume en nuestro estudio la responsabilidad lo conocerá en la página del [equipo](/team/). Ese muro lleva décadas ahí. Saber qué puede hacerse con él lleva media hora.
 
 **Lea también:** [Cocina abierta al salón: cuándo puede caer el muro](/magazin/offene-wohnkueche-wand-entfernen/) · [Autorizaciones en las reformas del Altbau vienés](/magazin/genehmigungen-altbau-wien-umbau/) · [Semiabierto en lugar de abierto](/magazin/halboffene-grundrisse-schiebetueren-glas/) · [Unir dos viviendas en una](/magazin/wohnung-zusammenlegen-zwei-werden-eine/)

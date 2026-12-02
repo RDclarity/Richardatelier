@@ -13,7 +13,7 @@ date: 2026-11-05
 ---
 # The Initial Consultation with an Interior Designer: How to Prepare and What We Ask
 
-**In short:** The initial consultation with an interior designer serves to understand your project, clarify the frame and check whether the collaboration is a good fit. At Richard Atelier it lasts 30 minutes, is commits you to nothing and takes place by phone or video. You are best prepared with a short list of what does not work in daily life, a few photos, a floor plan and an honest idea of budget and timeframe. You do not need to know what you want, only how you live.
+**In short:** The initial consultation with an interior designer serves to understand your project, clarify the frame and check whether the collaboration is a good fit. At Richard Atelier it lasts 30 minutes and takes place by video or in person. You are best prepared with a short list of what does not work in daily life, a few photos, a floor plan and an honest idea of budget and timeframe. You do not need to know what you want, only how you live.
 
 It is the evening before the call. You sit at the dining table with a blank sheet of paper and a pen that does not move, because you do not know where to begin. Now imagine the call a day later: you talk about your mornings, someone listens, and the blank sheet fills with exactly the points you were worried about forgetting.
 
@@ -23,11 +23,11 @@ Let us call them the H. family. A house in Perchtoldsdorf, built in 1974, lived 
 
 An initial consultation is the first structured conversation between client and interior designer. It clarifies what the project is about, which rooms are affected, which frame is realistic and whether both sides suit one another. It is neither a sales pitch nor planning, but a joint stocktake of the starting point.
 
-At Richard Atelier the initial consultation lasts 30 minutes. It takes place by phone or video, whichever you prefer. Video has the advantage that you can briefly show us a room. The phone has the advantage that you can walk through the flat while talking, without having to watch a screen.
+At Richard Atelier the initial consultation lasts 30 minutes. It takes place by video or in person, whichever you prefer. Video has the advantage that you can briefly show us a room. Meeting in person has the advantage that plans and photos can lie on the table between us.
 
 The sequence is simple. In the first few minutes you tell us what you are planning and why. Then we ask questions that help place the project. At the end we discuss the next steps, and you leave with an honest first assessment. How this first appointment fits into the overall project sequence is described in the article [Working with an interior designer](/magazin/innenarchitekt-ablauf-zusammenarbeit/).
 
-Many people wait until they know exactly what they want. Meanwhile the drawer keeps sticking, the room stays dark and the box room stays full of boxes, a little friction every day that you stop noticing. A conversation costs nothing and clears the fog faster than another year of waiting. So what will we ask you?
+Many people wait until they know exactly what they want. Meanwhile the drawer keeps sticking, the room stays dark and the box room stays full of boxes, a little friction every day that you stop noticing. A conversation of half an hour clears the fog faster than another year of waiting. So what will we ask you?
 
 ## The questions we ask in the initial consultation
 
@@ -115,7 +115,7 @@ If a house like the H. family's is to be rethought after the children have moved
 
 ### How long does the initial consultation take and what does it cost?
 
-At Richard Atelier the initial consultation lasts 30 minutes. It takes place by phone or video. Afterwards, on the basis of your photos and the floor plan, you receive a project sheet with the starting point and next steps.
+At Richard Atelier the initial consultation lasts 30 minutes and takes place by video or in person. It is a paid consultation; you will see the price when you book your appointment, once you have chosen a time. Afterwards, on the basis of your photos and the floor plan, you receive a project sheet with the starting point and next steps.
 
 ### Do I have to know exactly what I want?
 
@@ -135,12 +135,12 @@ The project sheet is a compact summary of your project after the initial consult
 
 ### Is the initial consultation binding?
 
-No. The initial consultation and the project sheet commit you to nothing. Afterwards you decide at your leisure whether you wish to continue with the site survey.
+No. After the initial consultation and the project sheet, you decide at your leisure whether you wish to continue with the site survey.
 
 ## What happens next
 
 Come back to the blank sheet on the dining table. If you have a project in mind, even a vague one, the 30-minute initial consultation is the simplest way to sort it out.
 
-Call us or book the call. You tell us how you live, we ask questions, and you receive an honest first assessment, by phone or video, with no obligation. Afterwards you send us a few photos and a floor plan, and we record everything in a project sheet. Within days you will know where you stand and what makes sense next, and the sheet that stayed blank has become the first page of your plan.
+Call us or book the consultation. You tell us how you live, we ask questions, and you receive an honest first assessment, by video or in person. Afterwards you send us a few photos and a floor plan, and we record everything in a project sheet. Within days you will know where you stand and what makes sense next, and the sheet that stayed blank has become the first page of your plan.
 
 **Read next:** [Working with an interior designer](/magazin/innenarchitekt-ablauf-zusammenarbeit/), [A life concept instead of furnishing](/magazin/lebenskonzept-statt-einrichtung/), [What does a complete interior concept cost?](/magazin/was-kostet-innenarchitektur-gesamtkonzept/), [From the first line to moving in](/magazin/vom-erstgespraech-zum-fertigen-zuhause-geschichte/)

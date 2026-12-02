@@ -138,6 +138,6 @@ In Wien und Niederösterreich gibt es Förderprogramme für barrierefreie Umbaut
 
 Denken Sie an den Griff zum Wannenrand von heute Morgen. Stellen Sie sich vor, Sie gehen in einigen Monaten barfuß in Ihre Dusche, setzen sich auf die Bank, die Hand liegt auf der Stange, und Sie denken an alles Mögliche, nur nicht ans Aussteigen.
 
-Am leichtesten planen Sie das, bevor es dringend wird, also jetzt. Rufen Sie uns an oder buchen Sie den Termin selbst: Das Erstgespräch dauert 30 Minuten, per Telefon oder Video, kostet nichts und verpflichtet zu nichts. Wir klären mit Ihnen, was heute nötig ist, was vorbereitet werden sollte und wie das Bad dabei schön bleibt. Aus Fotos und Grundriss entsteht danach ein Projektblatt als klare Grundlage für Ihre nächste Entscheidung.
+Am leichtesten planen Sie das, bevor es dringend wird, also jetzt. Rufen Sie uns an oder buchen Sie den Termin selbst: Das Erstgespräch dauert 30 Minuten und findet per Video oder persönlich statt. Wir klären mit Ihnen, was heute nötig ist, was vorbereitet werden sollte und wie das Bad dabei schön bleibt. Aus Fotos und Grundriss entsteht danach ein Projektblatt als klare Grundlage für Ihre nächste Entscheidung.
 
 **Weiterlesen:** [Bad im Wiener Altbau](/magazin/bad-im-altbau-leitungen-hoehen/) · [Badezimmer renovieren in Wien](/magazin/badezimmer-renovieren-wien-leitfaden/) · [Kleines Bad groß wirken lassen](/magazin/kleines-bad-gross-wirken-lassen/) · [Wie lange dauert eine Badrenovierung?](/magazin/badrenovierung-dauer-zeitplan/)

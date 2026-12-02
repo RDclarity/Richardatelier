@@ -132,6 +132,6 @@ With samples large enough to be judged side by side in your own room, in dayligh
 
 ## What happens next
 
-Stand in your hallway once more and imagine your shoulders dropping. One floor runs on into the living room, the oak of the shelves repeats the oak underfoot, and the metal glints in a single tone. It starts with half an hour. Call us, or book the first conversation online: no fee, no obligation, by phone or video. We listen to how you want to live and tell you honestly whether a few interventions could change a lot. A first project sheet from your photos and floor plan follows, and the same person guides you on to the handover.
+Stand in your hallway once more and imagine your shoulders dropping. One floor runs on into the living room, the oak of the shelves repeats the oak underfoot, and the metal glints in a single tone. It starts with half an hour. Call us, or book the first conversation online, by video or in person. We listen to how you want to live and tell you honestly whether a few interventions could change a lot. A first project sheet from your photos and floor plan follows, and the same person guides you on to the handover.
 
 **Read next:** [A colour concept for the whole apartment](/magazin/farbkonzept-wohnung-ruhe-statt-trend/) · [Worktops compared honestly](/magazin/arbeitsplatte-dekton-naturstein-quarz/) · [Floor coverings compared](/magazin/bodenbelaege-vergleich-parkett-stein-keramik/) · [Renovating an Altbau apartment in Vienna](/magazin/altbauwohnung-wien-sanieren-gesamtkonzept/)

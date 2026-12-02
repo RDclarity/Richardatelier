@@ -142,6 +142,6 @@ El proyecto, la elección de muestras y la aprobación llevan unas semanas. Desp
 
 Piense de nuevo en aquel martes por la noche. Esta vez los dos cocinan a la vez, sin estorbarse, en una cocina que usted sabe por qué ha costado lo que ha costado. Eso empieza con una conversación.
 
-Llámenos o reserve la primera conversación: 30 minutos sin compromiso, por teléfono o videollamada. Hablamos de lo que influye en el coste de su proyecto y le damos una valoración honesta. Después nos envía fotos y plano, y lo recogemos en una ficha de proyecto: la base para comparar con justicia cualquier presupuesto.
+Llámenos o reserve la primera conversación: 30 minutos, por videollamada o en persona. Hablamos de lo que influye en el coste de su proyecto y le damos una valoración honesta. Después nos envía fotos y plano, y lo recogemos en una ficha de proyecto: la base para comparar con justicia cualquier presupuesto.
 
 **Lea también:** [Planificar una cocina empotrada nueva en Viena](/magazin/neue-einbaukueche-planen-wien-leitfaden/) · [Frentes de cocina: comparativa](/magazin/kuechenfronten-lack-furnier-massivholz/) · [Encimera: comparativa](/magazin/arbeitsplatte-dekton-naturstein-quarz/) · [¿Cuánto cuesta un proyecto integral?](/magazin/was-kostet-innenarchitektur-gesamtkonzept/)

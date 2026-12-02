@@ -90,7 +90,7 @@ Con la marcha de los hijos también cambia el cocinar. Hay menos bocadillos para
 
 El señor y la señora K. se deciden por una cocina nueva con una isla corta con dos taburetes y un horno de vapor que desean desde hace años. La encimera se fabrica en Dekton, porque es robusta y de fácil mantenimiento. Imagine el sábado por la mañana: él prepara el café, ella corta la fruta en la isla, nadie tiene prisa. Más información sobre nuestras [cocinas empotradas](/einbaukuechen/) la encontrará en la página de servicios.
 
-El baño se convierte en rincón de retiro. Más espacio, una ducha generosa, un lavabo con dos senos, luz cálida junto al espejo. Algunas parejas van más allá y planifican una pequeña sauna o una ducha de vapor, como se describe en el artículo sobre el [bienestar en casa](/magazin/wellness-bad-zuhause-sauna-dampf/). Más sobre la realización encontrará en la página de la [reforma de baño](/badrenovierung/). Qué cuesta cada paso depende del alcance; en la primera conversación le damos una valoración honesta, sin compromiso.
+El baño se convierte en rincón de retiro. Más espacio, una ducha generosa, un lavabo con dos senos, luz cálida junto al espejo. Algunas parejas van más allá y planifican una pequeña sauna o una ducha de vapor, como se describe en el artículo sobre el [bienestar en casa](/magazin/wellness-bad-zuhause-sauna-dampf/). Más sobre la realización encontrará en la página de la [reforma de baño](/badrenovierung/). Qué cuesta cada paso depende del alcance; en la primera conversación le damos una valoración honesta.
 
 ## El camino hacia la casa reorganizada
 
@@ -127,6 +127,6 @@ En intervenciones pequeñas y por etapas, a menudo sí. Si se renuevan a la vez 
 
 ## Cómo continuar
 
-Piense en esa puerta cerrada del primer piso. Dentro de un año puede ser la habitación donde pasa sus mejores tardes. Llámenos o reserve su primera conversación: 30 minutos sin compromiso, por teléfono o por videollamada. Nos cuenta cómo quiere vivir los próximos años, y le damos una primera valoración sincera de lo que su casa puede hacer por usted. Si decide seguir, elaboramos a partir de fotos y plano una primera ficha del proyecto, y desde entonces le acompaña una sola persona hasta la entrega.
+Piense en esa puerta cerrada del primer piso. Dentro de un año puede ser la habitación donde pasa sus mejores tardes. Llámenos o reserve su primera conversación: 30 minutos, por videollamada o en persona. Nos cuenta cómo quiere vivir los próximos años, y le damos una primera valoración sincera de lo que su casa puede hacer por usted. Si decide seguir, elaboramos a partir de fotos y plano una primera ficha del proyecto, y desde entonces le acompaña una sola persona hasta la entrega.
 
 **Lea también:** [Vivir sin barreras sin aspecto de residencia](/magazin/altersgerecht-wohnen-ohne-pflegeheim-optik/) · [Proyecto integral para la vivienda](/magazin/gesamtkonzept-wohnung-was-bedeutet-das/) · [La biblioteca en casa](/magazin/bibliothek-lesezimmer-zuhause/) · [El proyecto de materiales como hilo conductor](/magazin/materialkonzept-roter-faden-durch-alle-raeume/)

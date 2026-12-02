@@ -67,4 +67,4 @@ Oft ist das sinnvoll, damit der Betrieb weiterlaufen kann. Wir planen das Ganze 
 
 ### Wer sollte zum ersten Gespräch dabei sein?
 
-Wer die Praxis führt und wer sie am besten kennt, oft ist das jemand vom Empfang. Das unverbindliche [Erstgespräch](/gesamtkonzept/ablauf/erstgespraech/) dauert 30 Minuten und findet am Telefon oder per Video statt.
+Wer die Praxis führt und wer sie am besten kennt, oft ist das jemand vom Empfang. Das [Erstgespräch](/gesamtkonzept/ablauf/erstgespraech/) dauert 30 Minuten und findet per Video oder persönlich statt.

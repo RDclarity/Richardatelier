@@ -101,7 +101,7 @@ I punti due e cinque dipendono direttamente dall'impianto elettrico. Entrambi do
 
 Quanto costi un'illuminazione si decide meno sulla singola lampada che sulla soluzione complessiva. Contano quanti punti luce servono allo spazio, se i punti luce vanno spostati e se per questo si aprono soffitti o pareti. Ha un ruolo anche il comando, così come disegno, materiale e dimensioni delle lampade a vista.
 
-È sensato distribuire secondo l'effetto. La lampada sopra il tavolo da pranzo la vede ogni giorno, può essere un pezzo speciale. Il faretto da incasso nell'ingresso deve soprattutto essere affidabile. Da che cosa si riconosca una buona lavorazione anche nelle lampade lo descrive l'articolo sulla [qualità nel design italiano](/magazin/italienisches-design-qualitaet-erkennen/). Una stima vincolante per i Suoi spazi la si dà nel primo colloquio, senza impegno.
+È sensato distribuire secondo l'effetto. La lampada sopra il tavolo da pranzo la vede ogni giorno, può essere un pezzo speciale. Il faretto da incasso nell'ingresso deve soprattutto essere affidabile. Da che cosa si riconosca una buona lavorazione anche nelle lampade lo descrive l'articolo sulla [qualità nel design italiano](/magazin/italienisches-design-qualitaet-erkennen/). Una stima vincolante per i Suoi spazi la si dà nel primo colloquio.
 
 > La luce raramente diventa troppo cara perché la lampada è troppo bella. Diventa cara quando, dopo la tinteggiatura, ci si accorge che il punto luce è nel posto sbagliato.
 
@@ -133,6 +133,6 @@ Non necessariamente, perché i LED integrati permettono forme molto sottili e, s
 
 ## Come si prosegue
 
-Torni a quella sera sul divano con la luce dalla parte sbagliata. Tra qualche mese si siede, e la lampada è lì: morbida sulla pagina, senza abbagliare, con una stanza calda tutt'intorno. Il primo passo è una telefonata. Ci chiami o prenoti il primo colloquio: dura 30 minuti, senza impegno, per telefono o in video. Parliamo di come usa i Suoi spazi e di dove manca la luce, e Le diamo una prima valutazione sincera. Poi riceve una scheda di progetto. Come luce e arredo interagiscano negli ambienti finiti lo vede nei nostri [progetti realizzati](/referenzen/).
+Torni a quella sera sul divano con la luce dalla parte sbagliata. Tra qualche mese si siede, e la lampada è lì: morbida sulla pagina, senza abbagliare, con una stanza calda tutt'intorno. Il primo passo è una telefonata. Ci chiami o prenoti il primo colloquio: dura 30 minuti, in videochiamata o di persona. Parliamo di come usa i Suoi spazi e di dove manca la luce, e Le diamo una prima valutazione sincera. Poi riceve una scheda di progetto. Come luce e arredo interagiscano negli ambienti finiti lo vede nei nostri [progetti realizzati](/referenzen/).
 
 **Da leggere:** [Progettazione della luce per la casa](/magazin/lichtplanung-wohnung-grundlagen/) · [Illuminazione della cucina su tre livelli](/magazin/kueche-beleuchtung-drei-ebenen/) · [Pianificare l'impianto elettrico in anticipo](/magazin/elektroplanung-steckdosen-vorher-denken/) · [Progettare il tavolo come centro della sala da pranzo](/magazin/esszimmer-tisch-als-mittelpunkt/)

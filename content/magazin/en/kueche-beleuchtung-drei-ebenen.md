@@ -144,7 +144,7 @@ As few as possible, as many as necessary. Three or four lighting groups, operate
 
 ## What happens next
 
-Go back to the onion and your own shadow on the board. In your new kitchen the light comes from where you need it, and at 8.30 the same room glows softly around the island. Call us, or book the initial consultation: 30 minutes, by phone or video, without obligation, happily on the basis of photographs and a floor plan. We tell you honestly which lighting layers you really need.
+Go back to the onion and your own shadow on the board. In your new kitchen the light comes from where you need it, and at 8.30 the same room glows softly around the island. Call us, or book the initial consultation: 30 minutes, by video or in person, happily on the basis of photographs and a floor plan. We tell you honestly which lighting layers you really need.
 
 Afterwards you receive a project sheet and decide in peace. You will find examples of our work among our [references](/referenzen/). Call us, and let your next chopping board be a well-lit one.
 

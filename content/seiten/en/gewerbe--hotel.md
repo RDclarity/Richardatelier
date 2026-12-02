@@ -69,4 +69,4 @@ Often even to its benefit. Old doors, floors, furniture or art give a house char
 
 ### What should I bring to the first conversation?
 
-Above all a picture of your guests: who they are, why they come, what they miss today. Plans and photos of the house also help. The no-obligation [initial consultation](/gesamtkonzept/ablauf/erstgespraech/) lasts 30 minutes, by phone or video.
+Above all a picture of your guests: who they are, why they come, what they miss today. Plans and photos of the house also help. The [initial consultation](/gesamtkonzept/ablauf/erstgespraech/) lasts 30 minutes, by video or in person.

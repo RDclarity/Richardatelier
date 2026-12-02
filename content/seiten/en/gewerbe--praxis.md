@@ -69,4 +69,4 @@ Often that makes sense, so that operations can continue. We plan the whole and i
 
 ### Who should be present at the first conversation?
 
-Whoever runs the practice and whoever knows it best, often someone from reception. The no-obligation [initial consultation](/gesamtkonzept/ablauf/erstgespraech/) lasts 30 minutes and takes place by phone or video.
+Whoever runs the practice and whoever knows it best, often someone from reception. The [initial consultation](/gesamtkonzept/ablauf/erstgespraech/) lasts 30 minutes and takes place by video or in person.

@@ -70,7 +70,7 @@ Tan poco como sea necesario. Muchas cosas pueden resolverse por videollamada, co
 
 ### Todavía no estoy en Viena. ¿Cómo empezamos?
 
-Con una [primera conversación](/gesamtkonzept/ablauf/erstgespraech/) sin compromiso de 30 minutos por videollamada. Después sabrá cómo puede ser un acompañamiento a distancia para su proyecto.
+Con una [primera conversación](/gesamtkonzept/ablauf/erstgespraech/) de 30 minutos por videollamada. Después sabrá cómo puede ser un acompañamiento a distancia para su proyecto.
 
 ### ¿Pueden ayudar a elegir la vivienda?
 

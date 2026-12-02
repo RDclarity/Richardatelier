@@ -64,4 +64,4 @@ Si usted lo desea, con mucho gusto. Las personas que trabajan a diario en sala y
 
 ### ¿Cómo empieza un proyecto así?
 
-Con una [primera conversación](/gesamtkonzept/ablauf/erstgespraech/) sin compromiso de 30 minutos, por teléfono o por videollamada. Usted nos cuenta qué tipo de casa dirige o quiere abrir, y hablamos de cómo seguir.
+Con una [primera conversación](/gesamtkonzept/ablauf/erstgespraech/) de 30 minutos, por videollamada o en persona. Usted nos cuenta qué tipo de casa dirige o quiere abrir, y hablamos de cómo seguir.

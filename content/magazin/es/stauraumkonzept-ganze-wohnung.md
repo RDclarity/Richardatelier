@@ -135,7 +135,7 @@ Depende del hogar, no de los metros cuadrados. Por eso empezamos con un inventar
 
 ### ¿Merecen la pena los armarios empotrados a medida en una vivienda de alquiler?
 
-En una vivienda de alquiler, un armario empotrado es una inversión que normalmente no puede llevarse al mudarse. Con un alquiler largo o en una vivienda en propiedad suele compensar, porque aprovecha por completo las alturas y los nichos. Para viviendas de alquiler planificamos a veces soluciones que pueden desmontarse y volver a montarse con un esfuerzo razonable. En la primera conversación lo valoramos con usted, sin compromiso.
+En una vivienda de alquiler, un armario empotrado es una inversión que normalmente no puede llevarse al mudarse. Con un alquiler largo o en una vivienda en propiedad suele compensar, porque aprovecha por completo las alturas y los nichos. Para viviendas de alquiler planificamos a veces soluciones que pueden desmontarse y volver a montarse con un esfuerzo razonable. En la primera conversación lo valoramos con usted.
 
 ### ¿Qué fondo necesita un armario en el recibidor?
 
@@ -155,6 +155,6 @@ Sí, y a menudo es el objetivo. Los frentes de suelo a techo, enrasados y en el 
 
 ## Cómo continuar
 
-Vuelva a esa mañana de las 7:15, con la mochila en el suelo y las chaquetas por los aires. Dentro de unos meses puede ser una pared lisa, una puerta que se cierra sin ruido y un recibidor en el que respira. Llámenos o reserve su primera conversación: 30 minutos sin compromiso, por teléfono o por videollamada. Repasamos sus estancias y su vida cotidiana, y le decimos con franqueza dónde se pierde hoy espacio. Si decide seguir, recibirá una ficha de proyecto con sus fotos y planos, y una sola persona le acompaña hasta la entrega. Cómo esos planos se convierten en elementos terminados lo muestran las páginas de [armarios empotrados](/einbauschraenke/) y de [cocinas integradas](/einbaukuechen/).
+Vuelva a esa mañana de las 7:15, con la mochila en el suelo y las chaquetas por los aires. Dentro de unos meses puede ser una pared lisa, una puerta que se cierra sin ruido y un recibidor en el que respira. Llámenos o reserve su primera conversación: 30 minutos, por videollamada o en persona. Repasamos sus estancias y su vida cotidiana, y le decimos con franqueza dónde se pierde hoy espacio. Si decide seguir, recibirá una ficha de proyecto con sus fotos y planos, y una sola persona le acompaña hasta la entrega. Cómo esos planos se convierten en elementos terminados lo muestran las páginas de [armarios empotrados](/einbauschraenke/) y de [cocinas integradas](/einbaukuechen/).
 
 **Lea también:** [Armario empotrado a medida o modular](/magazin/einbauschrank-nach-mass-vs-system/) · [Planificar un vestidor](/magazin/begehbare-ankleide-planen-masse/) · [La zona de entrada](/magazin/eingangsbereich-ankommen-gestalten/) · [El interior de la cocina](/magazin/kueche-stauraum-innenleben-auszuege/)

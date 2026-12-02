@@ -106,7 +106,7 @@ Qué superficies siguen luciendo bien de verdad al cabo de los años lo hemos re
 
 ### ¿Qué frente de cocina es el más fácil de cuidar?
 
-En el día a día, los laminados supermates y los frentes de cerámica se consideran especialmente fáciles de cuidar, porque son insensibles a las manchas y apenas muestran huellas. El lacado mate en tonos medios también es muy sencillo. La chapa de madera noble con una buena superficie lacada apenas necesita más cuidado; las superficies aceitadas, de vez en cuando algo de atención. Si le queda la duda, en la primera conversación le orientamos sin compromiso.
+En el día a día, los laminados supermates y los frentes de cerámica se consideran especialmente fáciles de cuidar, porque son insensibles a las manchas y apenas muestran huellas. El lacado mate en tonos medios también es muy sencillo. La chapa de madera noble con una buena superficie lacada apenas necesita más cuidado; las superficies aceitadas, de vez en cuando algo de atención. Si le queda la duda, en la primera conversación le orientamos.
 
 ### ¿Lacado mate o chapa: qué dura más?
 
@@ -130,6 +130,6 @@ Sí, y a menudo tiene sentido. Se ha acreditado emplear los materiales robustos 
 
 ## Cómo continuar
 
-Dos muestras sobre la mesa del comedor y una pregunta que sigue en el aire. Deje que alguien que conoce la madera y el lacado le ayude a responderla. Pida una primera conversación y sin compromiso, de 30 minutos: llámenos o resérvela en esta web, por teléfono o por vídeo. Hablaremos de sus ideas y costumbres, le daremos una primera valoración sincera y después una ficha del proyecto, sobre la que prepararemos una selección de muestras pensada para su cocina. Quien dibuja su cocina es quien le acompaña hasta la entrega, y los frentes los fabrica la carpintería Tischlerkultur, en Viena desde 1935. Dentro de diez años seguirá pasando la mano por esa puerta y pensando que acertó. Ejemplos de nuestro trabajo los encontrará en [Referencias](/referenzen/).
+Dos muestras sobre la mesa del comedor y una pregunta que sigue en el aire. Deje que alguien que conoce la madera y el lacado le ayude a responderla. Pida una primera conversación de 30 minutos, por videollamada o en persona: llámenos o resérvela en esta web. Hablaremos de sus ideas y costumbres, le daremos una primera valoración sincera y después una ficha del proyecto, sobre la que prepararemos una selección de muestras pensada para su cocina. Quien dibuja su cocina es quien le acompaña hasta la entrega, y los frentes los fabrica la carpintería Tischlerkultur, en Viena desde 1935. Dentro de diez años seguirá pasando la mano por esa puerta y pensando que acertó. Ejemplos de nuestro trabajo los encontrará en [Referencias](/referenzen/).
 
 **Lea también:** [Chapa o madera maciza](/magazin/furnier-vs-massivholz-ehrlich/) · [Cocina sin tiradores](/magazin/grifflose-kueche-vor-nachteile/) · [Comparación de encimeras](/magazin/arbeitsplatte-dekton-naturstein-quarz/) · [Cocina de carpintero o cocina de marca](/magazin/kueche-aus-tischlerhand-vs-markenkueche/)

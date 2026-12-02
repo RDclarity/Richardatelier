@@ -128,7 +128,7 @@ Los focos de techo por sí solos suelen proyectar sobre la encimera, en la líne
 
 ### ¿Puedo mejorar la iluminación de la cocina a posteriori?
 
-Sí, a menudo con un esfuerzo asumible, por ejemplo con líneas de luz bajo los muebles existentes o con fuentes de luz regulables. Las nuevas salidas de techo o las colgantes sobre una isla son más laboriosas, porque afectan al techo y a la instalación eléctrica. En una renovación de cocina merece la pena planificar la luz desde cero. Si ya tiene fotos de su cocina, empezamos con ellas, sin compromiso.
+Sí, a menudo con un esfuerzo asumible, por ejemplo con líneas de luz bajo los muebles existentes o con fuentes de luz regulables. Las nuevas salidas de techo o las colgantes sobre una isla son más laboriosas, porque afectan al techo y a la instalación eléctrica. En una renovación de cocina merece la pena planificar la luz desde cero. Si ya tiene fotos de su cocina, empezamos con ellas.
 
 ### ¿Cuántos interruptores de luz necesita una cocina?
 
@@ -138,6 +138,6 @@ Los menos posibles y tantos como hagan falta. Han funcionado bien tres o cuatro 
 
 Vuelva a esa tarde de noviembre. Esta vez la luz cae sobre la encimera sin una sola sombra y, a las ocho, una pulsación convierte la cocina en un salón. Eso se planifica antes de que se cierre el techo.
 
-Llámenos o reserve su primera conversación. Dura 30 minutos, sin compromiso, y se hace por teléfono o videollamada con fotos y plano en mano. Vemos qué niveles de luz necesita su cocina y qué habría que cambiar; después recibe una ficha de proyecto con lo esencial. Encontrará ejemplos en las [referencias](/referenzen/).
+Llámenos o reserve su primera conversación. Dura 30 minutos y se hace por videollamada o en persona, con fotos y plano en mano. Vemos qué niveles de luz necesita su cocina y qué habría que cambiar; después recibe una ficha de proyecto con lo esencial. Encontrará ejemplos en las [referencias](/referenzen/).
 
 **Lea también:** [Proyecto de iluminación para la vivienda](/magazin/lichtplanung-wohnung-grundlagen/) · [Planificar la isla de cocina](/magazin/kochinsel-planen-masse-abstaende/) · [Cocina y comedor como un solo espacio](/magazin/kueche-und-esszimmer-ein-raum/) · [Cocina abierta al salón](/magazin/offene-wohnkueche-wand-entfernen/)

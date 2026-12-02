@@ -149,12 +149,12 @@ En mesas, encimeras, tiradores, cantos y escaleras, es decir, en todas partes do
 
 ### ¿En qué se reconoce un buen mueble chapado?
 
-En un canto de madera maciza o genuina, un soporte estable, una contrachapa en la cara posterior y un dibujo de chapa bien pensado. Si las vetas continúan a lo largo de varios frentes, es señal de trabajo cuidadoso. Si tiene dudas sobre un presupuesto que ya le han dado, también lo miramos sin compromiso.
+En un canto de madera maciza o genuina, un soporte estable, una contrachapa en la cara posterior y un dibujo de chapa bien pensado. Si las vetas continúan a lo largo de varios frentes, es señal de trabajo cuidadoso. Si tiene dudas sobre un presupuesto que ya le han dado, también lo miramos con gusto.
 
 ## Cómo continuar
 
 Vuelva a esa mañana de domingo. Esta vez la mano resbala por una puerta que cierra recta, en una pared de seis puertas que parece una sola pieza de madera. Esa construcción se decide al principio, con oficio.
 
-Llámenos o pida la primera consulta: 30 minutos sin compromiso, por teléfono o videollamada. Cuéntenos su proyecto, con un plano o unas fotos, y le explicamos con franqueza qué construcción recomendamos en cada punto. Después recibe una ficha de proyecto con las primeras propuestas. Quien quiera conocer el taller y a las personas que lo llevan encontrará ambos en la página del [equipo](/team/).
+Llámenos o pida la primera consulta: 30 minutos, por videollamada o en persona. Cuéntenos su proyecto, con un plano o unas fotos, y le explicamos con franqueza qué construcción recomendamos en cada punto. Después recibe una ficha de proyecto con las primeras propuestas. Quien quiera conocer el taller y a las personas que lo llevan encontrará ambos en la página del [equipo](/team/).
 
 **Lea también:** [Madera natural en el interiorismo](/magazin/echtholz-im-innenausbau-eiche-nuss/) · [Sistemas de armarios y vestidores](/magazin/schranksysteme-ankleide-wie-architektur/) · [Concepto de almacenaje para toda la vivienda](/magazin/stauraumkonzept-ganze-wohnung/) · [¿Fáciles de cuidar? Qué superficies resisten](/magazin/oberflaechen-pflegeleicht-ehrlich-bewertet/)

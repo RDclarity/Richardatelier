@@ -68,4 +68,4 @@ Para personas que no solo quieren amueblar, sino llegar de verdad a casa: en un 
 
 ### ¿Cómo empieza la colaboración?
 
-Con una [primera conversación](/gesamtkonzept/ablauf/erstgespraech/) sin compromiso de 30 minutos, por teléfono o por videollamada. Usted nos cuenta cómo quiere vivir. Después sabrá qué es posible y cómo se puede seguir.
+Con una [primera conversación](/gesamtkonzept/ablauf/erstgespraech/) de 30 minutos, por videollamada o en persona. Usted nos cuenta cómo quiere vivir. Después sabrá qué es posible y cómo se puede seguir.

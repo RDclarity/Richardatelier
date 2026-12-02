@@ -67,4 +67,4 @@ If you wish, yes. Conversations with the people who work in the rooms every day 
 
 ### Does the office have to close for the renovation?
 
-Not necessarily. Often the work can be done in stages so that the team can carry on. We are happy to discuss what this could look like for you in a no-obligation 30-minute [initial consultation](/gesamtkonzept/ablauf/erstgespraech/).
+Not necessarily. Often the work can be done in stages so that the team can carry on. We are happy to discuss what this could look like for you in a 30-minute [initial consultation](/gesamtkonzept/ablauf/erstgespraech/).

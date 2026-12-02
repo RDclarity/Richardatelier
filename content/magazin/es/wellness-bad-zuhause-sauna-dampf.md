@@ -106,7 +106,7 @@ Como en nuestro caso planificación y ejecución vienen de una sola mano, estos 
 
 Un baño wellness es una ampliación de la reforma de baño, no un producto aparte. Con sauna o ducha de vapor, el proyecto suele situarse claramente por encima de una reforma de baño convencional, y por eso es importante hablar pronto y con franqueza del alcance.
 
-Lo que encarece no son tanto los aparatos como la preparación: nuevas líneas eléctricas, técnica de ventilación, impermeabilización de toda la superficie, cristal hasta el techo y elementos de sauna hechos a medida. Cómo se componen las partidas de una reforma de baño lo explica [¿Cuánto cuesta reformar un baño en Viena?](/magazin/was-kostet-eine-badrenovierung-wien/). Los costes reales dependen siempre del estado actual y del ritual deseado. En la primera conversación le damos una estimación honesta, sin compromiso.
+Lo que encarece no son tanto los aparatos como la preparación: nuevas líneas eléctricas, técnica de ventilación, impermeabilización de toda la superficie, cristal hasta el techo y elementos de sauna hechos a medida. Cómo se componen las partidas de una reforma de baño lo explica [¿Cuánto cuesta reformar un baño en Viena?](/magazin/was-kostet-eine-badrenovierung-wien/). Los costes reales dependen siempre del estado actual y del ritual deseado. En la primera conversación le damos una estimación honesta.
 
 ## Preguntas frecuentes
 
@@ -136,6 +136,6 @@ Para los bancos se emplean maderas pobres en resina que se calientan poco, como 
 
 ## Cómo continuar
 
-Vuelva a ese atasco de vuelta del balneario. La próxima vez, la hora de calma puede empezar al abrir una puerta de su casa. Llámenos o reserve su primera conversación: 30 minutos sin compromiso, por teléfono o por videollamada. Nos cuenta cómo es su buena velada, y le damos una primera valoración sincera de qué ritual le conviene y qué aporta técnicamente su baño. Si decide seguir, recibirá una ficha del proyecto con fotos y planta, y una sola persona le acompaña hasta la entrega. Cómo planificamos los baños lo verá en nuestras páginas de [Cuartos de baño](/badezimmer/) y [Reforma de baños](/badrenovierung/).
+Vuelva a ese atasco de vuelta del balneario. La próxima vez, la hora de calma puede empezar al abrir una puerta de su casa. Llámenos o reserve su primera conversación: 30 minutos, por videollamada o en persona. Nos cuenta cómo es su buena velada, y le damos una primera valoración sincera de qué ritual le conviene y qué aporta técnicamente su baño. Si decide seguir, recibirá una ficha del proyecto con fotos y planta, y una sola persona le acompaña hasta la entrega. Cómo planificamos los baños lo verá en nuestras páginas de [Cuartos de baño](/badezimmer/) y [Reforma de baños](/badrenovierung/).
 
 **Lea también:** [Reformar el cuarto de baño en Viena](/magazin/badezimmer-renovieren-wien-leitfaden/) · [Planificar una ducha a ras de suelo](/magazin/bodengleiche-dusche-planen/) · [Smart home que no se ve](/magazin/smart-home-sinnvoll-unsichtbar/) · [¿Cuánto dura una reforma de baño?](/magazin/badrenovierung-dauer-zeitplan/)

@@ -137,7 +137,7 @@ With ducted extraction, yes, because the appliance must not create dangerous neg
 
 ## What happens next
 
-Back to the hob and the steel hood between you and your guests. In your own kitchen it could be an island with nothing above it, pendants hung exactly where the light is right, and conversation carrying across the worktop. Whether a hob with an integrated extractor suits you depends on your floor plan, your building services and how you cook. Call us or book the initial conversation: 30 minutes by phone or video, without obligation. Photographs and a floor plan are enough for an honest first assessment.
+Back to the hob and the steel hood between you and your guests. In your own kitchen it could be an island with nothing above it, pendants hung exactly where the light is right, and conversation carrying across the worktop. Whether a hob with an integrated extractor suits you depends on your floor plan, your building services and how you cook. Call us or book the initial conversation: 30 minutes, by video or in person. Photographs and a floor plan are enough for an honest first assessment.
 
 Afterwards you receive a project sheet with the next steps, and one person accompanies you from the first sketch to the day your kitchen is installed. You will find examples of our kitchens among our [references](/referenzen/).
 

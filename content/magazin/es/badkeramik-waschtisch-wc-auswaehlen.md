@@ -130,12 +130,12 @@ La ausencia de reborde oculto deja menos refugio a la suciedad y facilita la lim
 
 ### ¿Deben ser lavabo e inodoro de la misma serie?
 
-No, pero el tono y el lenguaje formal deberían combinar. Los distintos blancos se notan enseguida en el baño, sobre todo con la misma luz. Compare por eso muestras o piezas de exposición directamente una junto a otra. Le ayudamos a compararlas, sin compromiso.
+No, pero el tono y el lenguaje formal deberían combinar. Los distintos blancos se notan enseguida en el baño, sobre todo con la misma luz. Compare por eso muestras o piezas de exposición directamente una junto a otra. Le ayudamos con gusto a compararlas.
 
 ## Cómo continuar
 
 Vuelva a aquellas 6:40 de la mañana. Esta vez los dos llegan al lavabo a la vez y nadie se roza. La puerta abre del todo. Eso se decide en un plano, antes de pedir una sola pieza.
 
-Llame o reserve la primera consulta: 30 minutos sin compromiso, por teléfono o videollamada. Hablamos de cómo usa su baño y de dónde faltan centímetros, y le damos una valoración honesta; después recibe una ficha de proyecto. Encontrará más sobre nuestro trabajo en las páginas de [reforma de baño](/badrenovierung/) y de [cuarto de baño](/badezimmer/).
+Llame o reserve la primera consulta: 30 minutos, por videollamada o en persona. Hablamos de cómo usa su baño y de dónde faltan centímetros, y le damos una valoración honesta; después recibe una ficha de proyecto. Encontrará más sobre nuestro trabajo en las páginas de [reforma de baño](/badrenovierung/) y de [cuarto de baño](/badezimmer/).
 
 **Lea también:** [Azulejos de gran formato en el baño](/magazin/grossformatige-fliesen-bad-fugen/) · [Planificar una ducha a ras de suelo](/magazin/bodengleiche-dusche-planen/) · [Diseño italiano: reconocer la calidad](/magazin/italienisches-design-qualitaet-erkennen/) · [Cuánto dura una reforma de baño](/magazin/badrenovierung-dauer-zeitplan/)

@@ -64,4 +64,4 @@ If you wish, gladly. The people who work in service and in the kitchen every day
 
 ### How does such a project begin?
 
-With a no-obligation 30-minute [initial consultation](/gesamtkonzept/ablauf/erstgespraech/), by phone or video. You tell us what kind of house you run or want to open, and we discuss how things could continue.
+With a 30-minute [initial consultation](/gesamtkonzept/ablauf/erstgespraech/), by video or in person. You tell us what kind of house you run or want to open, and we discuss how things could continue.

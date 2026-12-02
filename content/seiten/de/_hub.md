@@ -68,4 +68,4 @@ Für Menschen, die nicht nur einrichten, sondern ankommen möchten: in einer Alt
 
 ### Wie beginnt die Zusammenarbeit?
 
-Mit einem unverbindlichen [Erstgespräch](/gesamtkonzept/ablauf/erstgespraech/) von 30 Minuten, am Telefon oder per Video. Sie erzählen, wie Sie leben möchten. Danach wissen Sie, was möglich ist und wie es weitergehen kann.
+Mit einem [Erstgespräch](/gesamtkonzept/ablauf/erstgespraech/) von 30 Minuten, per Video oder persönlich. Sie erzählen, wie Sie leben möchten. Danach wissen Sie, was möglich ist und wie es weitergehen kann.

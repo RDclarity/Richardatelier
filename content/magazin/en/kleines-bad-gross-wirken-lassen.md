@@ -137,6 +137,6 @@ Yes, if they are used consistently and the lighting is well planned. A bathroom 
 
 ## What happens next
 
-Imagine turning round in your bathroom and touching nothing. The floor runs to the back wall, the light at the mirror is soft, and the shelf holds only what you chose. Call us or book the first conversation and tell us what bothers you about your bathroom. It takes 30 minutes, costs nothing, binds you to nothing and takes place by phone or video. You will hear honestly what is possible in your space, and a project sheet with the next steps follows.
+Imagine turning round in your bathroom and touching nothing. The floor runs to the back wall, the light at the mirror is soft, and the shelf holds only what you chose. Call us or book the first conversation and tell us what bothers you about your bathroom. It takes 30 minutes and takes place by video or in person. You will hear honestly what is possible in your space, and a project sheet with the next steps follows.
 
 **Read next:** [Renovating a bathroom in Vienna](/magazin/badezimmer-renovieren-wien-leitfaden/) · [Large-format ceramic in the bathroom](/magazin/grossformatige-fliesen-bad-fugen/) · [Bathroom ceramics: basins and WCs](/magazin/badkeramik-waschtisch-wc-auswaehlen/) · [What does a bathroom renovation cost in Vienna?](/magazin/was-kostet-eine-badrenovierung-wien/)

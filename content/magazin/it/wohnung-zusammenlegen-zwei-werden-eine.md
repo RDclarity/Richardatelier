@@ -87,7 +87,7 @@ La posizione delle colonne montanti determina dove bagni e cucina possano ragion
 
 Un'unione procede in questi passi:
 
-1. Primo colloquio senza impegno, 30 minuti, sui Suoi desideri e sulla situazione di partenza dei due appartamenti.
+1. Primo colloquio, 30 minuti, sui Suoi desideri e sulla situazione di partenza dei due appartamenti.
 2. Rilievo con misure, verifica della parete divisoria, degli impianti e del riscaldamento.
 3. Chiarimento degli aspetti legali con amministrazione condominiale, notaio e autorità.
 4. Concept: planimetria, zone, ruolo dei locali doppi, tavolozza dei materiali.
@@ -120,13 +120,13 @@ Riceve un nuovo compito. Spesso diventa bagno, dispensa o locale di servizio, pe
 No, spesso un'apertura generosa è la soluzione migliore. È strutturalmente più semplice e preserva il carattere dei locali. Con una porta scorrevole a tutta altezza l'apertura si può chiudere all'occorrenza.
 
 ### Si possono collegare due appartamenti sovrapposti?
-Sì, con una nuova scala interna e un'apertura nel solaio. Questo richiede un progetto strutturale, misure antincendio e, di norma, una pratica presso l'autorità. L'impegno è nettamente maggiore rispetto a un'unione orizzontale. Se è la Sua situazione, la valutiamo insieme nel primo colloquio, senza impegno.
+Sì, con una nuova scala interna e un'apertura nel solaio. Questo richiede un progetto strutturale, misure antincendio e, di norma, una pratica presso l'autorità. L'impegno è nettamente maggiore rispetto a un'unione orizzontale. Se è la Sua situazione, la valutiamo insieme nel primo colloquio.
 
 ### Quanto dura l'unione di due appartamenti?
 Dalla prima idea al trasloco conviene calcolare un anno o poco più. Passi legali come il consenso dei proprietari e la perizia sul valore d'uso corrono in parallelo alla progettazione. Il tempo di cantiere vero e proprio si aggira spesso tra tre e sei mesi.
 
 ## Come si prosegue
 
-Il sabato mattina davanti al bagno può diventare un ricordo: un solo grande tavolo in cucina, il sole del mattino dal parco, i bambini nelle loro stanze e nessuna traccia del muro di una volta. Tutto comincia con una chiamata. Ci chiami o prenoti il primo colloquio: 30 minuti senza impegno, per telefono o in video, con una prima valutazione onesta su che cosa sia possibile e che cosa vada chiarito per primo. Se vuole proseguire, ci invia planimetrie e foto e ne ricaviamo una prima scheda di progetto. Una sola persona seguirà il progetto dalla prima matita fino alla chiave, e la falegnameria Tischlerkultur, che a Vienna lavora il legno dal 1935, costruirà gli arredi su misura. Meglio parlarne prima di toccare la parete, non dopo.
+Il sabato mattina davanti al bagno può diventare un ricordo: un solo grande tavolo in cucina, il sole del mattino dal parco, i bambini nelle loro stanze e nessuna traccia del muro di una volta. Tutto comincia con una chiamata. Ci chiami o prenoti il primo colloquio: 30 minuti, in videochiamata o di persona, con una prima valutazione onesta su che cosa sia possibile e che cosa vada chiarito per primo. Se vuole proseguire, ci invia planimetrie e foto e ne ricaviamo una prima scheda di progetto. Una sola persona seguirà il progetto dalla prima matita fino alla chiave, e la falegnameria Tischlerkultur, che a Vienna lavora il legno dal 1935, costruirà gli arredi su misura. Meglio parlarne prima di toccare la parete, non dopo.
 
 **Da leggere:** [Progetto complessivo per l'appartamento](/magazin/gesamtkonzept-wohnung-was-bedeutet-das/) · [Quando la famiglia cresce](/magazin/familie-waechst-wohnung-mitwachsen/) · [Home office in casa](/magazin/homeoffice-wohnung-integrieren/) · [Semi-aperto invece che aperto](/magazin/halboffene-grundrisse-schiebetueren-glas/)

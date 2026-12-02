@@ -128,7 +128,7 @@ El terrazo es un revestimiento de granos de piedra, por lo general mármol, en u
 
 ### ¿Es adecuado el terrazo para el baño?
 
-Sí, con algunos requisitos. El soporte necesita una impermeabilización realizada por profesionales, la superficie debería ser antideslizante en la zona húmeda y hay que evitar los limpiadores ácidos. Para lavabos y suelos fuera de la ducha resulta especialmente adecuado. Lo comprobamos sobre su proyecto, sin compromiso.
+Sí, con algunos requisitos. El soporte necesita una impermeabilización realizada por profesionales, la superficie debería ser antideslizante en la zona húmeda y hay que evitar los limpiadores ácidos. Para lavabos y suelos fuera de la ducha resulta especialmente adecuado. Lo comprobamos sobre su proyecto.
 
 ### ¿Se puede restaurar un antiguo suelo de terrazo?
 
@@ -148,6 +148,6 @@ El terrazo in situ con cemento aporta un peso y una altura de montaje considerab
 
 ## Cómo continuar
 
-Bajo el linóleo había un suelo con granos rosados y una cenefa oscura. Quizá bajo el suyo también. Pulido y a la luz de la mañana, un material así acompaña a una casa durante generaciones. Si quiere saber qué hacer con un terrazo antiguo o cómo proyectar uno nuevo, llámenos o reserve su primera conversación en esta web: 30 minutos sin compromiso, por teléfono o por vídeo, con una primera valoración sincera de fotos y planta y de dónde encaja el terrazo y dónde resulta más sensata una alternativa. Después recibe una ficha del proyecto como base. Del primer trazo a la entrega, una sola persona se ocupa de que todo encaje. Cómo acompañamos los baños lo muestra la página de [reforma de baños](/badrenovierung/).
+Bajo el linóleo había un suelo con granos rosados y una cenefa oscura. Quizá bajo el suyo también. Pulido y a la luz de la mañana, un material así acompaña a una casa durante generaciones. Si quiere saber qué hacer con un terrazo antiguo o cómo proyectar uno nuevo, llámenos o reserve su primera conversación en esta web: 30 minutos, por videollamada o en persona, con una primera valoración sincera de fotos y planta y de dónde encaja el terrazo y dónde resulta más sensata una alternativa. Después recibe una ficha del proyecto como base. Del primer trazo a la entrega, una sola persona se ocupa de que todo encaje. Cómo acompañamos los baños lo muestra la página de [reforma de baños](/badrenovierung/).
 
 **Lea también:** [Pavimentos en comparación](/magazin/bodenbelaege-vergleich-parkett-stein-keramik/) · [Lavabo a medida](/magazin/waschtisch-nach-mass-stauraum/) · [Llegar a casa: la zona de entrada](/magazin/eingangsbereich-ankommen-gestalten/) · [Calefacción y refrigeración por superficies](/magazin/heizen-kuehlen-flaechensysteme-wohnkomfort/)

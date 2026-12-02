@@ -93,7 +93,7 @@ También la luz pertenece a esta fase, porque necesita cableado. Cómo se combin
 
 ## Presupuesto: cuánto cuesta una cocina a medida
 
-El coste de una cocina a medida depende del tamaño, del material, de los electrodomésticos, del equipamiento interior y del esfuerzo de montaje. Las cocinas elaboradas, con grandes islas, piedra natural y tecnología de electrodomésticos de calidad, suponen más esfuerzo que una cocina sencilla. Una estimación fiable llega en la primera consulta, sin compromiso.
+El coste de una cocina a medida depende del tamaño, del material, de los electrodomésticos, del equipamiento interior y del esfuerzo de montaje. Las cocinas elaboradas, con grandes islas, piedra natural y tecnología de electrodomésticos de calidad, suponen más esfuerzo que una cocina sencilla. Una estimación fiable llega en la primera consulta.
 
 A grandes rasgos, el presupuesto puede dividirse en cuatro bloques: muebles y equipamiento interior, encimera, electrodomésticos, montaje y trabajos previos. La ponderación cambia mucho según el proyecto. Encontrará un desglose detallado, con las típicas trampas de ahorro, en el artículo [Cuánto cuesta una cocina a medida en Viena](/magazin/was-kostet-eine-einbaukueche-wien/).
 
@@ -109,7 +109,7 @@ La cocina de carpintero luce sus puntos fuertes con medidas inusuales, paredes d
 
 Un proceso claro protege de los errores más caros, que son las decisiones tomadas demasiado tarde. Así transcurre habitualmente en nuestro estudio una planificación de cocina, con un único interlocutor para usted desde el primer trazo hasta la entrega:
 
-1. **Primera conversación.** Deseos, día a día, espacio y marco presupuestario, por teléfono o por vídeo.
+1. **Primera conversación.** Deseos, día a día, espacio y marco presupuestario, por videollamada o en persona.
 2. **Medición in situ.** Paredes, alturas, conexiones, ventanas, ruta de transporte.
 3. **Concepto.** Planta, forma, zonas, primeras ideas de materiales.
 4. **Planificación de detalle.** Alzados, interior, electrodomésticos, luz, plano eléctrico y de instalaciones.
@@ -150,6 +150,6 @@ No con total libertad, porque las aguas residuales, la evacuación de humos y la
 
 ## Cómo continuar
 
-Vuelva a las siete y media de la tarde. Esta vez cada uno tiene su sitio, el niño hace los deberes a la vista y la cena se prepara sin prisa. Esa tarde empieza con una llamada. Llámenos o reserve el primer encuentro en línea: son 30 minutos sin compromiso, por teléfono o por videollamada. Repasamos juntos el espacio, sus deseos y el marco presupuestario, y le damos una primera valoración sincera. Después recibirá una ficha de proyecto con fotos, plano y las preguntas más importantes para su nueva cocina, con una misma persona a su lado hasta la entrega. Ejemplos de nuestro trabajo los encontrará en [Referencias](/referenzen/).
+Vuelva a las siete y media de la tarde. Esta vez cada uno tiene su sitio, el niño hace los deberes a la vista y la cena se prepara sin prisa. Esa tarde empieza con una llamada. Llámenos o reserve en línea el primer encuentro: son 30 minutos, por videollamada o en persona. Repasamos juntos el espacio, sus deseos y el marco presupuestario, y le damos una primera valoración sincera. Después recibirá una ficha de proyecto con fotos, plano y las preguntas más importantes para su nueva cocina, con una misma persona a su lado hasta la entrega. Ejemplos de nuestro trabajo los encontrará en [Referencias](/referenzen/).
 
 **Lea también:** [Formas de cocina comparadas](/magazin/kuechenformen-l-u-insel-einzeilig/) · [Planificar la isla de cocción](/magazin/kochinsel-planen-masse-abstaende/) · [Cuánto cuesta una cocina a medida en Viena](/magazin/was-kostet-eine-einbaukueche-wien/) · [Doce errores en la planificación de la cocina](/magazin/kuechenplanung-fehler-vermeiden/)

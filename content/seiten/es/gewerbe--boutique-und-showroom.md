@@ -69,4 +69,4 @@ Si están bien hechos y encajan con la actitud, sí. Estudiamos juntos qué se q
 
 ### ¿Planifican también para Nueva York?
 
-Richard Atelier trabaja en Viena y en Nueva York. Si podemos acompañarle en su ubicación y de qué manera lo aclaramos en la [primera conversación](/gesamtkonzept/ablauf/erstgespraech/), sin compromiso, de 30 minutos.
+Richard Atelier trabaja en Viena y en Nueva York. Si podemos acompañarle en su ubicación y de qué manera lo aclaramos en la [primera conversación](/gesamtkonzept/ablauf/erstgespraech/) de 30 minutos.

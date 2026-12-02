@@ -65,4 +65,4 @@ Wenn Sie es wünschen, ja. Gespräche mit den Menschen, die täglich in den Räu
 
 ### Muss das Büro für den Umbau schließen?
 
-Nicht unbedingt. Oft lässt sich in Abschnitten arbeiten, damit das Team weitermachen kann. Wie das bei Ihnen aussehen könnte, besprechen wir gerne im unverbindlichen [Erstgespräch](/gesamtkonzept/ablauf/erstgespraech/) von 30 Minuten.
+Nicht unbedingt. Oft lässt sich in Abschnitten arbeiten, damit das Team weitermachen kann. Wie das bei Ihnen aussehen könnte, besprechen wir gerne im [Erstgespräch](/gesamtkonzept/ablauf/erstgespraech/) von 30 Minuten.

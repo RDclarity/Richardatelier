@@ -143,6 +143,6 @@ La luz no sustituye a una pared en sentido acústico ni espacial, pero puede asu
 
 Retome aquella noche de las diez. Esta vez, una pulsación, y la cocina se apaga en suave penumbra; la mesa brilla cálida, el sofá tiene su rincón y nadie vuelve a mirar el techo. Eso se planifica, y se planifica bien.
 
-Pida hoy su primera conversación o llámenos: son 30 minutos sin compromiso, por teléfono o videollamada. Envíenos un plano y unas fotos nocturnas del salón; le contamos con sinceridad si necesita una luz nueva o solo repartirla mejor. Después recibe una ficha de proyecto con los puntos esenciales de su iluminación. Ejemplos de nuestro trabajo los encontrará en [Referencias](/referenzen/).
+Pida hoy su primera conversación o llámenos: son 30 minutos, por videollamada o en persona. Envíenos un plano y unas fotos nocturnas del salón; le contamos con sinceridad si necesita una luz nueva o solo repartirla mejor. Después recibe una ficha de proyecto con los puntos esenciales de su iluminación. Ejemplos de nuestro trabajo los encontrará en [Referencias](/referenzen/).
 
 **Lea también:** [Planificación de la iluminación en la vivienda](/magazin/lichtplanung-wohnung-grundlagen/) · [Iluminación de cocina en tres niveles](/magazin/kueche-beleuchtung-drei-ebenen/) · [Cocina, comedor, salón: zonas en lugar de habitaciones](/magazin/kueche-essen-wohnen-zonen-statt-zimmer/) · [Acústica en el salón abierto](/magazin/akustik-im-offenen-wohnraum/)

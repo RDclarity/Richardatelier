@@ -69,4 +69,4 @@ Spesso è la scelta più sensata, perché l'attività possa continuare. Progetti
 
 ### Chi dovrebbe partecipare al primo colloquio?
 
-Chi dirige lo studio e chi lo conosce meglio, spesso una persona dell'accettazione. Il [primo colloquio](/gesamtkonzept/ablauf/erstgespraech/) senza impegno dura 30 minuti e si svolge al telefono o in video.
+Chi dirige lo studio e chi lo conosce meglio, spesso una persona dell'accettazione. Il [primo colloquio](/gesamtkonzept/ablauf/erstgespraech/) dura 30 minuti e si svolge in videochiamata o di persona.

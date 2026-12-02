@@ -137,7 +137,7 @@ Un lavabo doble debería medir al menos unos 120 centímetros de ancho; resultan
 La altura habitual es de unos 85 centímetros, pero para muchos adultos resultan más cómodos de 90 a 95 centímetros. Lo decisivo es la estatura de los usuarios principales. Con senos sobre encimera, la altura de la placa debe reducirse en consecuencia. Lo ajustamos a quienes lo usan.
 
 ### ¿Cuánto cuesta un lavabo a medida?
-El coste depende del tamaño, del material, de los senos, de la grifería y del equipamiento interior, por lo que no se puede dar un precio fijo. Por lo general, el lavabo forma parte de una reforma de baño. Una estimación fiable la recibe en la primera consulta, y una oferta concreta surge tras el anteproyecto y la toma de medidas. Sin compromiso.
+El coste depende del tamaño, del material, de los senos, de la grifería y del equipamiento interior, por lo que no se puede dar un precio fijo. Por lo general, el lavabo forma parte de una reforma de baño. Una estimación fiable la recibe en la primera consulta, y una oferta concreta surge tras el anteproyecto y la toma de medidas.
 
 ### ¿Es adecuada la madera en el baño para un lavabo?
 Sí, si se emplean tableros base resistentes a la humedad, se cierran todos los cantos y se tratan las superficies para que sean impermeables. Los frentes chapados suelen ser más estables en el baño que la madera maciza, porque se mueven menos. Para la propia placa, la piedra, la cerámica o el Dekton suelen ser más fáciles de mantener. Con esa ejecución, aguanta años de uso diario.
@@ -150,6 +150,6 @@ Un grifo de pared deja libre la placa y facilita mucho la limpieza. Pero debe pl
 
 ## Cómo continuar
 
-Vuelva a las 6:50. Esta vez cada uno tiene su seno y su cajón, el secador está a un gesto y nadie se aparta. Esa mañana empieza con una llamada. Llámenos o reserve el primer encuentro en línea: son 30 minutos sin compromiso, por teléfono o por videollamada. Hablamos de su rutina de la mañana, de su espacio y de sus deseos, y a partir de fotos y de la planta le damos una primera valoración sincera de lo que es posible. Después recibirá una ficha de proyecto con los siguientes pasos.
+Vuelva a las 6:50. Esta vez cada uno tiene su seno y su cajón, el secador está a un gesto y nadie se aparta. Esa mañana empieza con una llamada. Llámenos o reserve en línea el primer encuentro: son 30 minutos, por videollamada o en persona. Hablamos de su rutina de la mañana, de su espacio y de sus deseos, y a partir de fotos y de la planta le damos una primera valoración sincera de lo que es posible. Después recibirá una ficha de proyecto con los siguientes pasos.
 
 **Lea también:** [Reformar el cuarto de baño en Viena](/magazin/badezimmer-renovieren-wien-leitfaden/) · [Madera maciza en el interiorismo](/magazin/echtholz-im-innenausbau-eiche-nuss/) · [Dekton explicado](/magazin/dekton-was-ist-das/) · [Cerámica de gran formato en el baño](/magazin/grossformatige-fliesen-bad-fugen/)

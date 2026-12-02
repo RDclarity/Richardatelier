@@ -154,7 +154,7 @@ Not with sufficient clearance from the wall. It becomes a problem when the tub s
 
 ## What happens next
 
-Back to the Sunday evening and the tub under the window. A few months from now it could stand free in the room, the courtyard framed in the glass, and you in the water with nothing left to organise. Whether a freestanding bathtub fits your bathroom can be judged well from a floor plan, a few photographs and a look at the floor and the stack. Call us or book the initial conversation: 30 minutes by phone or video, without obligation. We go through exactly these points with you.
+Back to the Sunday evening and the tub under the window. A few months from now it could stand free in the room, the courtyard framed in the glass, and you in the water with nothing left to organise. Whether a freestanding bathtub fits your bathroom can be judged well from a floor plan, a few photographs and a look at the floor and the stack. Call us or book the initial conversation: 30 minutes, by video or in person. We go through exactly these points with you.
 
 Afterwards you will know which tub is possible and what has to be prepared for it. You receive a project sheet, and one person accompanies you from the first sketch to handover.
 

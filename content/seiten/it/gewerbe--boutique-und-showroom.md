@@ -69,4 +69,4 @@ Se sono ben fatti e si accordano con l'atteggiamento del marchio, sì. Valutiamo
 
 ### Progettate anche per New York?
 
-Richard Atelier lavora a Vienna e a New York. Se e come possiamo accompagnarLa nella Sua sede lo chiariamo nel [primo colloquio](/gesamtkonzept/ablauf/erstgespraech/) senza impegno di 30 minuti.
+Richard Atelier lavora a Vienna e a New York. Se e come possiamo accompagnarLa nella Sua sede lo chiariamo nel [primo colloquio](/gesamtkonzept/ablauf/erstgespraech/) di 30 minuti.

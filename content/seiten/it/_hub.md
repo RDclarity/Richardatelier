@@ -68,4 +68,4 @@ A chi non vuole soltanto arredare, ma sentirsi davvero arrivato: in un appartame
 
 ### Come inizia la collaborazione?
 
-Con un [primo colloquio](/gesamtkonzept/ablauf/erstgespraech/) senza impegno di 30 minuti, al telefono o in video. Lei ci racconta come desidera vivere. Dopo saprà che cosa è possibile e come si può proseguire.
+Con un [primo colloquio](/gesamtkonzept/ablauf/erstgespraech/) di 30 minuti, in videochiamata o di persona. Lei ci racconta come desidera vivere. Dopo saprà che cosa è possibile e come si può proseguire.

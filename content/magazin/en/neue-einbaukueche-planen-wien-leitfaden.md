@@ -111,7 +111,7 @@ The joiner-made kitchen plays to its strengths with unusual dimensions, Altbau w
 
 A clear process protects against the most expensive mistakes, namely decisions made too late. This is how kitchen planning typically runs with us:
 
-1. **Initial consultation.** Wishes, daily life, room and budget range, by phone or video.
+1. **Initial consultation.** Wishes, daily life, room and budget range, by video or in person.
 2. **Survey on site.** Walls, heights, connections, windows, route for delivery.
 3. **Concept.** Layout, shape, zones, first material ideas.
 4. **Detailed planning.** Elevations, interior fittings, appliances, lighting, electrical and plumbing plan.
@@ -154,6 +154,6 @@ Not entirely freely, because waste water, extraction and electrics help determin
 
 ## What happens next
 
-Tuesday, 6:45 p.m., and for once nobody is in anybody's way. Two workstations, homework within sight, dinner coming together almost by itself. That kitchen begins with one conversation. Book it online or simply call: 30 minutes, no strings attached, by phone or video. We go through your room, your wishes and your budget range and give you an honest first assessment. Afterwards you receive a project sheet with photos, floor plan and the key questions for your new kitchen. You will find examples of our work under [References](/referenzen/).
+Tuesday, 6:45 p.m., and for once nobody is in anybody's way. Two workstations, homework within sight, dinner coming together almost by itself. That kitchen begins with one conversation. Book it online or simply call: 30 minutes, by video or in person. We go through your room, your wishes and your budget range and give you an honest first assessment. Afterwards you receive a project sheet with photos, floor plan and the key questions for your new kitchen. You will find examples of our work under [References](/referenzen/).
 
 **Read next:** [Kitchen layouts compared](/magazin/kuechenformen-l-u-insel-einzeilig/) · [Planning a cooking island](/magazin/kochinsel-planen-masse-abstaende/) · [What does a fitted kitchen cost in Vienna](/magazin/was-kostet-eine-einbaukueche-wien/) · [Twelve mistakes in kitchen planning](/magazin/kuechenplanung-fehler-vermeiden/)

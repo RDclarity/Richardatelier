@@ -141,6 +141,6 @@ Planung, Bemusterung und Freigabe brauchen einige Wochen. Danach kommen Produkti
 
 Der Küchentisch, die drei Angebote, die klemmende Lade: Stellen Sie sich dieselbe Stelle in einem Jahr vor. Die Lade gleitet von selbst zu, zwei Menschen schneiden nebeneinander, und Sie wissen noch genau, warum Sie sich so entschieden haben.
 
-Rufen Sie uns an oder buchen Sie Ihr Erstgespräch. Es dauert 30 Minuten, kostet nichts, verpflichtet zu nichts und läuft am Telefon oder per Video. Bringen Sie gern Ihre Angebote mit. Wir sagen Ihnen ehrlich, wovon die Kosten Ihres Vorhabens abhängen. Danach schicken Sie uns Fotos und Grundriss, und wir halten die Eckpunkte in einem Projektblatt fest. So bekommen Sie eine Grundlage, die sich mit jedem Angebot fair vergleichen lässt.
+Rufen Sie uns an oder buchen Sie Ihr Erstgespräch. Es dauert 30 Minuten und findet per Video oder persönlich statt. Bringen Sie gern Ihre Angebote mit. Wir sagen Ihnen ehrlich, wovon die Kosten Ihres Vorhabens abhängen. Danach schicken Sie uns Fotos und Grundriss, und wir halten die Eckpunkte in einem Projektblatt fest. So bekommen Sie eine Grundlage, die sich mit jedem Angebot fair vergleichen lässt.
 
 **Weiterlesen:** [Neue Einbauküche planen in Wien](/magazin/neue-einbaukueche-planen-wien-leitfaden/), [Küchenfronten im Vergleich](/magazin/kuechenfronten-lack-furnier-massivholz/), [Arbeitsplatte im Vergleich](/magazin/arbeitsplatte-dekton-naturstein-quarz/), [Was kostet ein Gesamtkonzept?](/magazin/was-kostet-innenarchitektur-gesamtkonzept/)

@@ -67,4 +67,4 @@ Se lo desidera, sì. I colloqui con le persone che lavorano ogni giorno negli sp
 
 ### L'ufficio deve chiudere per i lavori?
 
-Non necessariamente. Spesso si può lavorare per fasi, così che il team possa proseguire. Come potrebbe avvenire nel Suo caso ne parliamo volentieri nel [primo colloquio](/gesamtkonzept/ablauf/erstgespraech/) senza impegno di 30 minuti.
+Non necessariamente. Spesso si può lavorare per fasi, così che il team possa proseguire. Come potrebbe avvenire nel Suo caso ne parliamo volentieri nel [primo colloquio](/gesamtkonzept/ablauf/erstgespraech/) di 30 minuti.

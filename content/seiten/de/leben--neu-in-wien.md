@@ -68,7 +68,7 @@ So selten wie nötig. Vieles lässt sich per Video, mit Plänen und Materialmust
 
 ### Ich bin noch nicht in Wien. Wie beginnen wir?
 
-Mit einem unverbindlichen [Erstgespräch](/gesamtkonzept/ablauf/erstgespraech/) von 30 Minuten per Video. Danach wissen Sie, wie eine Begleitung aus der Ferne für Ihr Projekt aussehen kann.
+Mit einem [Erstgespräch](/gesamtkonzept/ablauf/erstgespraech/) von 30 Minuten per Video. Danach wissen Sie, wie eine Begleitung aus der Ferne für Ihr Projekt aussehen kann.
 
 ### Können Sie bei der Auswahl der Wohnung helfen?
 

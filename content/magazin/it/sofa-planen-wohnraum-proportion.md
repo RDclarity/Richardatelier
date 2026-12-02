@@ -126,10 +126,10 @@ Dipende dalla Sua vita quotidiana. Il tessuto è più caldo al tatto e assorbe p
 
 ### Da che cosa dipendono i costi di un divano di qualità?
 
-Dipendono soprattutto da dimensioni, numero di moduli, costruzione interna e rivestimento. Realizzazioni speciali e tessuti elaborati aumentano l'impegno. Si aggiungono luce, prese, arredi su misura e trasporto. Una stima vincolante per l'intero ambiente la si dà perciò nel primo colloquio, senza impegno.
+Dipendono soprattutto da dimensioni, numero di moduli, costruzione interna e rivestimento. Realizzazioni speciali e tessuti elaborati aumentano l'impegno. Si aggiungono luce, prese, arredi su misura e trasporto. Una stima vincolante per l'intero ambiente la si dà perciò nel primo colloquio.
 
 ## Come si prosegue
 
-Torni a quella sera sul divano sbagliato. Tra qualche mese la stessa sera è un'altra: sguardo sul giardino, luce giusta, presa a portata di mano, nessun passaggio da scavalcare. Il primo passo è una telefonata. Ci chiami o prenoti il primo colloquio: dura 30 minuti, senza impegno, per telefono o in video. Parliamo della Sua vita quotidiana e dello spazio in cui si svolge, e Le diamo una prima valutazione sincera. Poi riceve una scheda di progetto con foto e planimetria, come base per la progettazione. Come pensiamo i soggiorni nel loro insieme lo mostrano i [progetti realizzati](/referenzen/).
+Torni a quella sera sul divano sbagliato. Tra qualche mese la stessa sera è un'altra: sguardo sul giardino, luce giusta, presa a portata di mano, nessun passaggio da scavalcare. Il primo passo è una telefonata. Ci chiami o prenoti il primo colloquio: dura 30 minuti, in videochiamata o di persona. Parliamo della Sua vita quotidiana e dello spazio in cui si svolge, e Le diamo una prima valutazione sincera. Poi riceve una scheda di progetto con foto e planimetria, come base per la progettazione. Come pensiamo i soggiorni nel loro insieme lo mostrano i [progetti realizzati](/referenzen/).
 
 **Da leggere:** [Soggiorno senza parete TV](/magazin/wohnzimmer-einrichten-ohne-fernseherwand/) · [Acustica nel soggiorno aperto](/magazin/akustik-im-offenen-wohnraum/) · [Pianificare l'impianto elettrico in anticipo](/magazin/elektroplanung-steckdosen-vorher-denken/) · [Un progetto di vita invece di un arredamento](/magazin/lebenskonzept-statt-einrichtung/)

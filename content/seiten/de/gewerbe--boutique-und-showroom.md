@@ -67,4 +67,4 @@ Wenn sie gut gemacht sind und zur Haltung passen, ja. Wir prüfen gemeinsam, was
 
 ### Planen Sie auch für New York?
 
-Richard Atelier arbeitet in Wien und New York. Ob und wie wir an Ihrem Standort begleiten, klären wir im unverbindlichen [Erstgespräch](/gesamtkonzept/ablauf/erstgespraech/) von 30 Minuten.
+Richard Atelier arbeitet in Wien und New York. Ob und wie wir an Ihrem Standort begleiten, klären wir im [Erstgespräch](/gesamtkonzept/ablauf/erstgespraech/) von 30 Minuten.

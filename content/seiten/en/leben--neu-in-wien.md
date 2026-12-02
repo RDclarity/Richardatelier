@@ -70,7 +70,7 @@ As rarely as necessary. Much can be clarified by video, with plans and material 
 
 ### I am not in Vienna yet. How do we begin?
 
-With a free, no-obligation [initial consultation](/gesamtkonzept/ablauf/erstgespraech/) of 30 minutes by video. Afterwards you will know what guidance from afar could look like for your project.
+With an [initial consultation](/gesamtkonzept/ablauf/erstgespraech/) of 30 minutes, by video or in person. Afterwards you will know what guidance from afar could look like for your project.
 
 ### Can you help with choosing the apartment?
 

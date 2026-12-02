@@ -67,4 +67,4 @@ Oft sogar mit Gewinn. Alte Türen, Böden, Möbel oder Kunst geben einem Haus Ch
 
 ### Was sollte ich zum ersten Gespräch mitbringen?
 
-Vor allem ein Bild Ihrer Gäste: wer sie sind, warum sie kommen, was sie heute vermissen. Pläne und Fotos des Hauses helfen ebenfalls. Das unverbindliche [Erstgespräch](/gesamtkonzept/ablauf/erstgespraech/) dauert 30 Minuten, am Telefon oder per Video.
+Vor allem ein Bild Ihrer Gäste: wer sie sind, warum sie kommen, was sie heute vermissen. Pläne und Fotos des Hauses helfen ebenfalls. Das [Erstgespräch](/gesamtkonzept/ablauf/erstgespraech/) dauert 30 Minuten, per Video oder persönlich.

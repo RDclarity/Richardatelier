@@ -2,8 +2,8 @@
 slug: primera-conversacion
 nav: La primera conversación
 title: La primera conversación: 30 minutos en los que sobre todo escuchamos
-description: La primera conversación con Richard Atelier: 30 minutos por teléfono o videollamada, sin compromiso. De qué se habla, qué puede traer y qué sucede después.
-lede: **Al principio no hay un plano, sino una conversación.** En 30 minutos, por teléfono o por videollamada, nos cuenta cómo vive y qué desea. Escuchamos, preguntamos y le decimos con honestidad cómo podría ser un camino en común. Sin compromiso.
+description: La primera conversación con Richard Atelier: 30 minutos por videollamada o en persona. De qué se habla, qué puede traer y qué sucede después.
+lede: **Al principio no hay un plano, sino una conversación.** En 30 minutos, por videollamada o en persona, nos cuenta cómo vive y qué desea. Escuchamos, preguntamos y le decimos con honestidad cómo podría ser un camino en común.
 hero: kueche-haltung.jpg
 hero_alt: Cocina serena con mesa y luz natural, lista para una conversación
 magazin: erstgespraech-vorbereiten-fragen, innenarchitekt-ablauf-zusammenarbeit, vom-erstgespraech-zum-fertigen-zuhause-geschichte
@@ -19,7 +19,7 @@ La razón es sencilla. Un proyecto integral nace de la pregunta [¿Cómo quiere 
 
 ## Cómo transcurre la conversación
 
-La primera conversación dura 30 minutos y tiene lugar por teléfono o por videollamada. Puede [reservar la cita en línea](/termin/) con toda comodidad y elegir cuándo le viene bien. Es sin compromiso. Nadie espera de usted una decisión al final.
+La primera conversación dura 30 minutos y tiene lugar por videollamada o en persona. Puede [reservar la cita en línea](/termin/) con toda comodidad y elegir cuándo le viene bien. Es un asesoramiento de pago: el precio lo verá al reservar, una vez elegida la cita. Nadie espera de usted una decisión al final.
 
 Richard lleva esta conversación personalmente. Él es también quien le acompañará después, si decide colaborar con nosotros. Así conoce desde el principio a la persona con la que recorrería todo el camino, y no a una voz comercial que luego desaparece.
 
@@ -37,9 +37,9 @@ No tiene que preparar nada. Muchas personas llegan con una idea vaga y se van co
 
 Un plano o simplemente unas fotos de los espacios. Imágenes que le gusten, aunque no sepa decir exactamente por qué. Una lista breve de lo que hoy no funciona. Y, si deciden en pareja, lo ideal es que las dos voces estén en la conversación. Encontrará más ideas en el artículo del magazine sobre [cómo preparar la primera conversación](/magazin/erstgespraech-vorbereiten-fragen/).
 
-## Por qué por teléfono o por videollamada
+## Por qué por videollamada o en persona
 
-Una primera conversación a distancia tiene ventajas. No tiene que desplazarse a ningún sitio y está en su entorno habitual. Muchas personas hablan con más libertad en la mesa de su propia cocina que en un estudio. Por videollamada, además, puede enseñarnos brevemente sus espacios si lo desea. Un vistazo rápido al recibidor o a la cocina a menudo dice más que cualquier descripción.
+Una primera conversación por videollamada tiene ventajas. No tiene que desplazarse a ningún sitio y está en su entorno habitual. Muchas personas hablan con más libertad en la mesa de su propia cocina que en un estudio. Además, puede enseñarnos brevemente sus espacios si lo desea. Un vistazo rápido al recibidor o a la cocina a menudo dice más que cualquier descripción. Si prefiere conocernos en persona, también es posible: entonces miramos juntos planos y fotos sobre la mesa.
 
 Y como Richard Atelier trabaja en Viena y en Nueva York, la conversación a distancia es para muchos el comienzo natural, vivan donde vivan.
 
@@ -65,7 +65,7 @@ Si prefiere ver antes todo el camino de un vistazo, encontrará las seis etapas 
 
 ### ¿Me comprometo a algo con la primera conversación?
 
-No. La primera conversación es sin compromiso y sirve para conocernos mutuamente. Si sigue adelante y cómo, lo decide usted con calma, sin presión y sin plazos.
+No. La primera conversación es un asesoramiento de pago, cuyo precio verá al reservar la cita, y sirve para conocernos mutuamente. Si sigue adelante y cómo, lo decide usted con calma, sin presión y sin plazos.
 
 ### ¿Puede la conversación tener lugar en inglés?
 

@@ -69,4 +69,4 @@ If it is well made and suits the attitude, yes. Together we check what stays, wh
 
 ### Do you also plan for New York?
 
-Richard Atelier works in Vienna and New York. Whether and how we can support you at your location, we clarify in the no-obligation 30-minute [initial consultation](/gesamtkonzept/ablauf/erstgespraech/).
+Richard Atelier works in Vienna and New York. Whether and how we can support you at your location, we clarify in the 30-minute [initial consultation](/gesamtkonzept/ablauf/erstgespraech/).

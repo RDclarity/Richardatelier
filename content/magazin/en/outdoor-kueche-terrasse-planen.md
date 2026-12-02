@@ -148,7 +148,7 @@ A compact outdoor kitchen with grill, worktop and sink needs, as a guide, about 
 
 ## What happens next
 
-Back to that July evening and the fourth trip through the terrace door. This time the grill is lit at your own worktop, and the only walk to the table is three steps. Call us, or book the initial consultation: 30 minutes, by phone or video, without obligation, with an honest first assessment of your terrace, from photographs and plans.
+Back to that July evening and the fourth trip through the terrace door. This time the grill is lit at your own worktop, and the only walk to the table is three steps. Call us, or book the initial consultation: 30 minutes, by video or in person, with an honest first assessment of your terrace, from photographs and plans.
 
 Afterwards you receive a project sheet with the next steps and decide in your own time. Call us, and let the next summer begin outdoors.
 

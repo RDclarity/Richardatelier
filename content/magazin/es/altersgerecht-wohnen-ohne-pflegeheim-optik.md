@@ -123,12 +123,12 @@ Lo mejor es hacerlo en una reforma ya prevista, antes de que sea urgente. Así l
 En Viena y Baja Austria existen en parte ayudas para medidas de accesibilidad. Las condiciones cambian, por lo que conviene comprobar los programas vigentes y sus requisitos con los organismos competentes antes de encargar la obra. Tenemos en cuenta con gusto los requisitos en la planificación. No tiene que averiguar usted los requisitos: lo revisamos juntos en la primera conversación.
 
 ### ¿Necesita una ducha a ras de suelo mucha altura de construcción?
-Una ducha a ras de suelo necesita espacio para el desagüe y la pendiente. En algunas viviendas existentes es justo, pero hay sistemas de desagüe planos y soluciones con desagüe de pared. Si es posible y cómo se comprueba en el inventario. Tras la primera conversación podemos tomar medidas y darle una respuesta concreta, sin compromiso.
+Una ducha a ras de suelo necesita espacio para el desagüe y la pendiente. En algunas viviendas existentes es justo, pero hay sistemas de desagüe planos y soluciones con desagüe de pared. Si es posible y cómo se comprueba en el inventario. Tras la primera conversación podemos tomar medidas y darle una respuesta concreta.
 
 ## Cómo continuar
 
 Vuelva a esa noche, a las tres de la madrugada. Imagine que se levanta, una luz suave marca el camino hasta el baño, el suelo es continuo y no hay un solo escalón con el que tropezar. Vuelve a la cama tranquilo, y por la mañana desayuna en la logia, en su casa, tal y como la quiso.
 
-Llámenos o reserve la primera conversación: 30 minutos, sin compromiso, por teléfono o videollamada. Escuchamos cómo quiere vivir, le damos una valoración honesta de las medidas que tienen sentido en su caso y preparamos con sus fotos y su plano una primera ficha del proyecto. Un solo interlocutor, del primer trazo a la entrega, y detrás de cada pieza un taller que va por su tercera generación.
+Llámenos o reserve la primera conversación: 30 minutos, por videollamada o en persona. Escuchamos cómo quiere vivir, le damos una valoración honesta de las medidas que tienen sentido en su caso y preparamos con sus fotos y su plano una primera ficha del proyecto. Un solo interlocutor, del primer trazo a la entrega, y detrás de cada pieza un taller que va por su tercera generación.
 
 **Lea también:** [Baño accesible con vocación de diseño](/magazin/bad-altersgerecht-barrierefrei-design/) · [Reorganizar la casa tras la marcha de los hijos](/magazin/neue-lebensphase-kinder-ausgezogen/) · [Proyecto integral para la vivienda](/magazin/gesamtkonzept-wohnung-was-bedeutet-das/) · [Planificación de la luz para la vivienda](/magazin/lichtplanung-wohnung-grundlagen/)

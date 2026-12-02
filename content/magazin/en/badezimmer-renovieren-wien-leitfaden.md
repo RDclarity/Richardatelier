@@ -126,7 +126,7 @@ For our couple in Josefstadt, four months lay between the first consultation and
 The actual construction time for a typical bathroom is usually between three and six weeks. Including planning, sampling and delivery times, allow three to six months in total. In an Altbau, unexpected findings behind the walls can cost additional time, and we tell you early what to expect.
 
 ### What does a bathroom renovation cost in Vienna?
-The price depends on size, the condition of the pipework, materials and specification. An honest first estimate comes in the first consultation, after a look at your photos and floor plan. Nothing is decided in that call, and you take on no obligation.
+The price depends on size, the condition of the pipework, materials and specification. An honest first estimate comes in the first consultation, after a look at your photos and floor plan. Nothing is decided in that conversation.
 
 ### Do I need a permit for a bathroom renovation?
 Renewing the bathroom within the existing room does not, in many cases, require a permit. If load-bearing parts, shafts or common parts of the building are affected, consents from the building management, the owners or the authorities are needed. We clarify this case by case before work starts, so you do not have to chase anyone yourself.
@@ -142,7 +142,7 @@ Technically, the most important step is the waterproofing, because it is invisib
 
 ## What happens next
 
-Think back to the queue at the washbasin at 6:40. The path to the new bathroom begins with a 30-minute initial call, by phone or video, that commits you to nothing. You tell us about your mornings, we look at your photos and floor plan together, and you receive an honest first assessment of the scope.
+Think back to the queue at the washbasin at 6:40. The path to the new bathroom begins with a 30-minute initial conversation, by video or in person. You tell us about your mornings, we look at your photos and floor plan together, and you receive an honest first assessment of the scope.
 
 Call us or book your call. Afterwards you receive a project sheet with the next steps, and from there the way leads step by step to your first shower, with room for two at the mirror.
 

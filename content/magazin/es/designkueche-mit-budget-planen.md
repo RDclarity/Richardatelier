@@ -128,7 +128,7 @@ Empiece por la vida diaria: ¿quién cocina, con qué frecuencia, qué molesta h
 
 ### ¿De qué dependen los costes de una cocina empotrada?
 
-Sobre todo del tamaño y la forma, de los frentes y la encimera, del interior, de los electrodomésticos y de la proporción de fabricaciones especiales. A ello se suman electricidad, instalación, extracción y montaje. Una valoración vinculante solo es posible cuando se conocen el espacio y los deseos. En la primera conversación le damos una orientación honrada, sin compromiso.
+Sobre todo del tamaño y la forma, de los frentes y la encimera, del interior, de los electrodomésticos y de la proporción de fabricaciones especiales. A ello se suman electricidad, instalación, extracción y montaje. Una valoración vinculante solo es posible cuando se conocen el espacio y los deseos. En la primera conversación le damos una orientación honrada.
 
 ### ¿Se puede mejorar una cocina más adelante?
 
@@ -136,6 +136,6 @@ En parte. Tiradores, divisiones de cajones, accesorios y algunos electrodomésti
 
 ## Cómo continuar
 
-A las 7:10, cuatro personas, una fiambrera perdida y un café que espera. Lo que cambia esa hora no es el precio de la cocina, sino dónde se pone el dinero. Hasta dónde llega su presupuesto solo puede decirse cuando se conocen el espacio y la vida diaria, y eso se habla en media hora. Llámenos o reserve su primera conversación en esta web: sin compromiso, por teléfono o por vídeo. Le damos una primera valoración sincera y, después, una ficha del proyecto con fotos y plano. Cómo planificamos las [cocinas empotradas](/einbaukuechen/) y qué aspecto puede tener el resultado lo muestran nuestras [referencias](/referenzen/). Dentro de unos meses, cada cosa en su sitio y el dinero invertido donde de verdad se nota.
+A las 7:10, cuatro personas, una fiambrera perdida y un café que espera. Lo que cambia esa hora no es el precio de la cocina, sino dónde se pone el dinero. Hasta dónde llega su presupuesto solo puede decirse cuando se conocen el espacio y la vida diaria, y eso se habla en media hora. Llámenos o reserve su primera conversación en esta web: por videollamada o en persona. Le damos una primera valoración sincera y, después, una ficha del proyecto con fotos y plano. Cómo planificamos las [cocinas empotradas](/einbaukuechen/) y qué aspecto puede tener el resultado lo muestran nuestras [referencias](/referenzen/). Dentro de unos meses, cada cosa en su sitio y el dinero invertido donde de verdad se nota.
 
 **Lea también:** [¿Cuánto cuesta una cocina empotrada en Viena?](/magazin/was-kostet-eine-einbaukueche-wien/) · [Planificar una nueva cocina empotrada](/magazin/neue-einbaukueche-planen-wien-leitfaden/) · [Pensar a lo grande una cocina pequeña](/magazin/kleine-kueche-gross-denken/) · [Cuando la familia crece](/magazin/familie-waechst-wohnung-mitwachsen/)

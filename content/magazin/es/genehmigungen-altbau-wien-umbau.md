@@ -115,7 +115,7 @@ Y las dudas que más se repiten entre quienes reforman un Altbau.
 
 ### ¿Necesito un permiso para reformar un baño en un Altbau?
 
-Si el baño se renueva en el mismo lugar y solo se cambian acabados y sanitarios, esto es por lo general posible sin acudir a la autoridad. En trabajos sobre tuberías comunes, como el montante, debe implicarse a la administración de la finca. Si el baño se traslada o se interviene en el forjado, hacen falta más aclaraciones. Más sobre la ejecución en la página de [reforma de baño](/badrenovierung/). Lo comprobamos con su caso concreto en la primera llamada.
+Si el baño se renueva en el mismo lugar y solo se cambian acabados y sanitarios, esto es por lo general posible sin acudir a la autoridad. En trabajos sobre tuberías comunes, como el montante, debe implicarse a la administración de la finca. Si el baño se traslada o se interviene en el forjado, hacen falta más aclaraciones. Más sobre la ejecución en la página de [reforma de baño](/badrenovierung/). Lo comprobamos con su caso concreto en la primera conversación.
 
 ### ¿Puedo quitar un muro en mi piso en propiedad?
 
@@ -139,6 +139,6 @@ No siempre existe una obligación legal de información personal, pero es inteli
 
 ## Cómo continuar
 
-En esa junta de propietarios, con palabras nuevas como autorización, estructura o zona de protección, usted no tiene por qué sentirse perdido. Con el orden adecuado, la pared se abre, la luz de la cocina llega al salón y no queda ningún papel pendiente. Para empezar con buen pie, llámenos o reserve su primera conversación: 30 minutos, sin compromiso, por teléfono o por videollamada. Escuchamos cómo quiere vivir, miramos su proyecto y le decimos con honestidad qué cuestiones conviene aclarar primero. Después recogemos los puntos clave en una ficha de proyecto, y un único interlocutor le acompaña desde el primer trazo hasta la entrega.
+En esa junta de propietarios, con palabras nuevas como autorización, estructura o zona de protección, usted no tiene por qué sentirse perdido. Con el orden adecuado, la pared se abre, la luz de la cocina llega al salón y no queda ningún papel pendiente. Para empezar con buen pie, llámenos o reserve su primera conversación: 30 minutos, por videollamada o en persona. Escuchamos cómo quiere vivir, miramos su proyecto y le decimos con honestidad qué cuestiones conviene aclarar primero. Después recogemos los puntos clave en una ficha de proyecto, y un único interlocutor le acompaña desde el primer trazo hasta la entrega.
 
 **Lea también:** [Quitar un muro portante en Viena](/magazin/tragende-wand-entfernen-wien-was-geht/) · [Reformar un piso Altbau en Viena](/magazin/altbauwohnung-wien-sanieren-gesamtkonzept/) · [El baño en el Altbau vienés](/magazin/bad-im-altbau-leitungen-hoehen/) · [El calendario realista de una reforma](/magazin/sanierung-zeitplan-realistisch/)

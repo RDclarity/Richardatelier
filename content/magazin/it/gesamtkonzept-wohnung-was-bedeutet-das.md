@@ -81,7 +81,7 @@ Infine gli acquisti. Chi progetta insieme cucina, armadi, lampade e imbottiti ra
 
 Un progetto complessivo segue un percorso chiaro. La durata delle singole fasi dipende dalle dimensioni dell'appartamento e dall'entità dei lavori, ma la sequenza resta la stessa.
 
-1. **Primo colloquio:** una conversazione di 30 minuti, per telefono o in video. Ascoltiamo, facciamo domande e verifichiamo se siamo adatti l'uno all'altro.
+1. **Primo colloquio:** una conversazione di 30 minuti, in videochiamata o di persona. Ascoltiamo, facciamo domande e verifichiamo se siamo adatti l'uno all'altro.
 2. **Scheda di progetto:** ci invia foto, planimetria e lista dei desideri. Da qui nasce una prima valutazione di portata dei lavori e budget di massima.
 3. **Sopralluogo e rilievo:** misure, verifica di impianti e struttura, se necessario con strutturista o impresa edile.
 4. **Concept:** planimetria, zone, idea di luce e tavolozza dei materiali. È qui che si risponde alla domanda su come desidera vivere.
@@ -135,6 +135,6 @@ Una consulenza d'arredo sceglie per lo più mobili e colori per ambienti esisten
 
 ## Come si prosegue
 
-Sono le sei e quaranta, le chiavi sono dove le mani le cercano e il caffè profuma già in cucina: è la mattina che una casa pensata d'un fiato Le restituisce, giorno dopo giorno. Il primo passo è una telefonata. Ci chiami oppure prenoti il primo colloquio: 30 minuti senza impegno, per telefono o in video. Ascoltiamo come desidera vivere e Le diamo una prima valutazione onesta, anche quando la risposta è che un progetto complessivo non Le serve. Se vuole proseguire, ci invia foto e planimetria e ne ricaviamo la scheda di progetto con una prima idea di lavori e budget. Poi un solo interlocutore, dal primo tratto di matita alla consegna. Lasci che sia la casa a seguire la Sua vita, e non il contrario.
+Sono le sei e quaranta, le chiavi sono dove le mani le cercano e il caffè profuma già in cucina: è la mattina che una casa pensata d'un fiato Le restituisce, giorno dopo giorno. Il primo passo è una telefonata. Ci chiami oppure prenoti il primo colloquio: 30 minuti, in videochiamata o di persona. Ascoltiamo come desidera vivere e Le diamo una prima valutazione onesta, anche quando la risposta è che un progetto complessivo non Le serve. Se vuole proseguire, ci invia foto e planimetria e ne ricaviamo la scheda di progetto con una prima idea di lavori e budget. Poi un solo interlocutore, dal primo tratto di matita alla consegna. Lasci che sia la casa a seguire la Sua vita, e non il contrario.
 
 **Da leggere:** [Progetto di vita invece di arredamento](/magazin/lebenskonzept-statt-einrichtung/) · [Il progetto dei materiali come filo conduttore](/magazin/materialkonzept-roter-faden-durch-alle-raeume/) · [Lavorare con un architetto d'interni](/magazin/innenarchitekt-ablauf-zusammenarbeit/) · [Preparare il primo colloquio](/magazin/erstgespraech-vorbereiten-fragen/)

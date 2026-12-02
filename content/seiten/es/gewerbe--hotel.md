@@ -69,4 +69,4 @@ A menudo, incluso con ganancia. Puertas, suelos, muebles o arte antiguos dan car
 
 ### ¿Qué debería traer a la primera conversación?
 
-Sobre todo una imagen de sus huéspedes: quiénes son, por qué vienen, qué echan hoy en falta. Los planos y las fotos de la casa también ayudan. La [primera conversación](/gesamtkonzept/ablauf/erstgespraech/), sin compromiso, dura 30 minutos, por teléfono o por videollamada.
+Sobre todo una imagen de sus huéspedes: quiénes son, por qué vienen, qué echan hoy en falta. Los planos y las fotos de la casa también ayudan. La [primera conversación](/gesamtkonzept/ablauf/erstgespraech/) dura 30 minutos, por videollamada o en persona.

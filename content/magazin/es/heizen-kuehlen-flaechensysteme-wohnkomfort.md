@@ -110,7 +110,7 @@ En casa del matrimonio L., el nuevo techo está en funcionamiento desde el veran
 Sí, si el sistema y la fuente de calor están dimensionados para ello, por ejemplo con una bomba de calor reversible. La potencia frigorífica a través del suelo es, sin embargo, limitada, porque los suelos demasiado fríos resultan desagradables. Para una refrigeración más intensa son más adecuados el techo o la pared. Lo calculamos para su caso con una planificación previa.
 
 ### ¿Es posible una refrigeración por techo en un Altbau?
-A menudo sí, si el techo puede descolgarse. En techos de escayola dignos de conservar no tiene sentido; entonces se recurre a paredes o zonas parciales. La construcción y la altura de la estancia las comprobamos antes en obra. Lo comprobamos en su casa, sin compromiso.
+A menudo sí, si el techo puede descolgarse. En techos de escayola dignos de conservar no tiene sentido; entonces se recurre a paredes o zonas parciales. La construcción y la altura de la estancia las comprobamos antes en obra. Lo comprobamos en su casa.
 
 ### ¿Sustituye una refrigeración por superficies a un aire acondicionado?
 No del todo. Baja la temperatura percibida unos grados, de forma silenciosa y sin corriente de aire, pero no deshumidifica. Combinada con protección solar exterior, en muchas viviendas basta para tener veranos agradables. Combinada con protección solar exterior, esa es la combinación que recomendamos.
@@ -128,6 +128,6 @@ Sí, si se sabe dónde están los tubos. Por eso planificamos las superficies ra
 
 Retroceda a la noche de julio, a las dos de la madrugada. Esta vez el dormitorio está agradable, no se oye nada y el sofá queda para leer. Eso se planifica con antelación, antes de abrir una sola pared.
 
-Cuéntenos cómo vive usted en verano e invierno: llámenos o reserve la primera consulta, 30 minutos sin compromiso, por teléfono o videollamada. Le damos una valoración honesta con sus fotos y su plano y, después, una ficha de proyecto. Cómo se combinan los sistemas por superficies con los baños y los empotrados lo muestran las páginas de [reforma de baños](/badrenovierung/) y de [armarios empotrados](/einbauschraenke/).
+Cuéntenos cómo vive usted en verano e invierno: llámenos o reserve la primera consulta, 30 minutos, por videollamada o en persona. Le damos una valoración honesta con sus fotos y su plano y, después, una ficha de proyecto. Cómo se combinan los sistemas por superficies con los baños y los empotrados lo muestran las páginas de [reforma de baños](/badrenovierung/) y de [armarios empotrados](/einbauschraenke/).
 
 **Lea también:** [Amueblar un penthouse](/magazin/penthouse-einrichten-gesamtkonzept/) · [Planificación eléctrica: pensar antes](/magazin/elektroplanung-steckdosen-vorher-denken/) · [Planificación de la iluminación de la vivienda](/magazin/lichtplanung-wohnung-grundlagen/) · [Sostenible significa duradero](/magazin/nachhaltige-materialien-langlebigkeit/)

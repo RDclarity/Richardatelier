@@ -1,7 +1,7 @@
 ---
 title: Das Erstgespräch: 30 Minuten, in denen wir vor allem zuhören
-description: Das Erstgespräch bei Richard Atelier: 30 Minuten am Telefon oder per Video, unverbindlich. Worum es geht, was Sie mitbringen können und was danach passiert.
-lede: **Am Anfang steht kein Plan, sondern ein Gespräch.** In 30 Minuten, am Telefon oder per Video, erzählen Sie, wie Sie leben und was Sie sich wünschen. Wir hören zu, fragen nach und sagen Ihnen ehrlich, wie ein gemeinsamer Weg aussehen könnte. Unverbindlich.
+description: Das Erstgespräch bei Richard Atelier: 30 Minuten per Video oder persönlich. Worum es geht, was Sie mitbringen können und was danach passiert.
+lede: **Am Anfang steht kein Plan, sondern ein Gespräch.** In 30 Minuten, per Video oder persönlich, erzählen Sie, wie Sie leben und was Sie sich wünschen. Wir hören zu, fragen nach und sagen Ihnen ehrlich, wie ein gemeinsamer Weg aussehen könnte.
 hero: kueche-haltung.jpg
 hero_alt: Ruhiger Küchenraum mit Tisch und Tageslicht, bereit für ein Gespräch
 magazin: erstgespraech-vorbereiten-fragen, innenarchitekt-ablauf-zusammenarbeit, vom-erstgespraech-zum-fertigen-zuhause-geschichte
@@ -17,7 +17,7 @@ Das hat einen einfachen Grund. Ein Gesamtkonzept entsteht aus der Frage [Wie mö
 
 ## Wie das Gespräch abläuft
 
-Das Erstgespräch dauert 30 Minuten und findet am Telefon oder per Video statt. Sie können den Termin bequem [online buchen](/termin/) und wählen selbst, wann es Ihnen passt. Es ist unverbindlich. Niemand erwartet am Ende eine Entscheidung von Ihnen.
+Das Erstgespräch dauert 30 Minuten und findet per Video oder persönlich statt. Sie können den Termin bequem [online buchen](/termin/) und wählen selbst, wann es Ihnen passt. Niemand erwartet am Ende eine Entscheidung von Ihnen.
 
 Richard führt dieses Gespräch persönlich. Er ist auch derjenige, der Sie später begleiten wird, falls Sie sich für eine Zusammenarbeit entscheiden. So lernen Sie von Anfang an den Menschen kennen, mit dem Sie den ganzen Weg gehen würden, und nicht eine Vertriebsstimme, die danach wieder verschwindet.
 
@@ -35,11 +35,11 @@ Sie müssen nichts vorbereiten. Viele Menschen kommen mit einer vagen Idee und g
 
 Einen Grundriss oder einfach ein paar Fotos der Räume. Bilder, die Ihnen gefallen, auch wenn Sie nicht genau sagen können, warum. Eine kurze Liste mit dem, was heute nicht funktioniert. Und, wenn Sie zu zweit entscheiden, am besten beide Stimmen im Gespräch. Weitere Anregungen finden Sie im Magazinbeitrag zur [Vorbereitung auf das Erstgespräch](/magazin/erstgespraech-vorbereiten-fragen/).
 
-## Warum am Telefon oder per Video
+## Warum per Video oder persönlich
 
-Ein erstes Gespräch auf Distanz hat Vorteile. Sie müssen nirgendwohin fahren, und Sie sitzen in Ihrer gewohnten Umgebung. Viele Menschen erzählen am eigenen Küchentisch freier als in einem Studio. Per Video können Sie uns außerdem kurz durch Ihre Räume führen, wenn Sie das möchten. Ein schneller Blick in den Vorraum oder auf die Küche sagt oft mehr als jede Beschreibung.
+Ein erstes Gespräch per Video hat Vorteile. Sie müssen nirgendwohin fahren, und Sie sitzen in Ihrer gewohnten Umgebung. Viele Menschen erzählen am eigenen Küchentisch freier als in einem Studio. Per Video können Sie uns außerdem kurz durch Ihre Räume führen, wenn Sie das möchten. Ein schneller Blick in den Vorraum oder auf die Küche sagt oft mehr als jede Beschreibung.
 
-Und weil Richard Atelier in Wien und New York arbeitet, ist das Gespräch auf Distanz für viele der natürliche Anfang, ganz gleich, wo sie gerade wohnen.
+Und weil Richard Atelier in Wien und New York arbeitet, ist das Gespräch per Video für viele der natürliche Anfang, ganz gleich, wo sie gerade wohnen. Wer sich lieber gegenübersitzt, führt das Erstgespräch persönlich.
 
 ## Was wir in diesem Gespräch nicht tun
 
@@ -61,9 +61,9 @@ Wenn Sie zunächst den ganzen Weg im Überblick sehen möchten, finden Sie alle 
 
 ## Häufige Fragen
 
-### Verpflichte ich mich mit dem Erstgespräch zu etwas?
+### Was kostet das Erstgespräch?
 
-Nein. Das Erstgespräch ist unverbindlich und dient dem gegenseitigen Kennenlernen. Ob und wie es danach weitergeht, entscheiden Sie in Ruhe, ohne Druck und ohne Frist.
+Das Erstgespräch ist ein kostenpflichtiges Beratungsgespräch und dient dem gegenseitigen Kennenlernen. Den Preis sehen Sie bei der Terminbuchung, sobald Sie einen Termin gewählt haben. Ob und wie es danach weitergeht, entscheiden Sie in Ruhe, ohne Druck und ohne Frist.
 
 ### Kann das Gespräch auch auf Englisch stattfinden?
 

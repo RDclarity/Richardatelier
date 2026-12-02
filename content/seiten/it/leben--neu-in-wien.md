@@ -70,7 +70,7 @@ Solo quando serve. Molto si chiarisce in videochiamata, con piante e campioni di
 
 ### Non sono ancora a Vienna. Come cominciamo?
 
-Con un [primo colloquio](/gesamtkonzept/ablauf/erstgespraech/) senza impegno di 30 minuti in videochiamata. Dopo saprà come potrebbe svolgersi un accompagnamento a distanza per il Suo progetto.
+Con un [primo colloquio](/gesamtkonzept/ablauf/erstgespraech/) di 30 minuti in videochiamata. Dopo saprà come potrebbe svolgersi un accompagnamento a distanza per il Suo progetto.
 
 ### Potete aiutare nella scelta dell'appartamento?
 

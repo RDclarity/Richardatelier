@@ -123,7 +123,7 @@ Quien reordena toda la vivienda no debería considerar el armario de forma aisla
 
 ### ¿Un armario empotrado a medida es siempre más caro que uno modular?
 
-En la mayoría de los casos sí, porque el proyecto, la fabricación y el ajuste son individuales. Sin embargo, los sistemas de diseño de alta gama pueden situarse en un orden de magnitud similar. Lo decisivo son el material, la altura, los frentes y el equipamiento interior, no solo el modo de construcción. Le damos una comparación real sobre su estancia, sin compromiso.
+En la mayoría de los casos sí, porque el proyecto, la fabricación y el ajuste son individuales. Sin embargo, los sistemas de diseño de alta gama pueden situarse en un orden de magnitud similar. Lo decisivo son el material, la altura, los frentes y el equipamiento interior, no solo el modo de construcción. Le damos una comparación real sobre su estancia.
 
 ### ¿Puede llevarse un armario empotrado en una mudanza?
 
@@ -147,6 +147,6 @@ Sí, es una solución frecuente y sensata. El sistema aporta el interior y unos 
 
 ## Cómo continuar
 
-La camisa que no encuentra, las cajas encima del armario, el polvo de tres años: ese lunes por la mañana puede ser historia. Una pared lisa hasta el techo, una luz suave al abrir y cada cosa en su sitio le esperan al otro lado de una decisión bien tomada. Llámenos o reserve su primera conversación: 30 minutos sin compromiso, por teléfono o por videollamada. Revisamos juntos las fotos y la planta y le decimos con franqueza qué solución nos parece sensata para su estancia, incluso si es un sistema. Luego recibirá una ficha de proyecto como base, y un único interlocutor del primer trazo a la entrega. Quien desee conocer al equipo que está detrás del proyecto y del taller lo encontrará en la página del [equipo](/team/).
+La camisa que no encuentra, las cajas encima del armario, el polvo de tres años: ese lunes por la mañana puede ser historia. Una pared lisa hasta el techo, una luz suave al abrir y cada cosa en su sitio le esperan al otro lado de una decisión bien tomada. Llámenos o reserve su primera conversación: 30 minutos, por videollamada o en persona. Revisamos juntos las fotos y la planta y le decimos con franqueza qué solución nos parece sensata para su estancia, incluso si es un sistema. Luego recibirá una ficha de proyecto como base, y un único interlocutor del primer trazo a la entrega. Quien desee conocer al equipo que está detrás del proyecto y del taller lo encontrará en la página del [equipo](/team/).
 
 **Lea también:** [Proyectar un vestidor](/magazin/begehbare-ankleide-planen-masse/) · [Concepto de almacenaje para toda la vivienda](/magazin/stauraumkonzept-ganze-wohnung/) · [El dormitorio como espacio de descanso](/magazin/schlafzimmer-ruhe-planen/) · [Madera natural en el interiorismo](/magazin/echtholz-im-innenausbau-eiche-nuss/)
