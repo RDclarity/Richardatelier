@@ -81,13 +81,17 @@
 
       <form class="questionnaire-form" novalidate data-lf-form>
         <div class="qrow">
+          <label for="lf-vorname">Dein Vorname</label>
+          <input id="lf-vorname" type="text" name="vorname" autocomplete="given-name" maxlength="60" required>
+        </div>
+        <div class="qrow">
           <label for="lf-email">Deine E-Mail-Adresse</label>
           <input id="lf-email" type="email" name="email" autocomplete="email" inputmode="email" required>
         </div>
 
         <label class="lf-check">
           <input type="checkbox" name="datenschutz" value="ja" required>
-          <span>Ich stimme zu, dass meine E-Mail-Adresse für die Zusendung des Leitfadens verarbeitet wird. Details in der <a href="../datenschutz/">Datenschutzerklärung</a>.</span>
+          <span>Ich stimme zu, dass mein Vorname und meine E-Mail-Adresse für die Zusendung des Leitfadens verarbeitet wird. Details in der <a href="../datenschutz/">Datenschutzerklärung</a>.</span>
         </label>
 
         <div class="qpage-submit">
@@ -136,6 +140,12 @@
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       fehler.textContent = '';
+      var vorname = form.vorname.value.trim();
+      if (!vorname) {
+        fehler.textContent = 'Bitte gib deinen Vornamen ein.';
+        form.vorname.focus();
+        return;
+      }
       var email = form.email.value.trim();
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
         fehler.textContent = 'Bitte gib eine gültige E-Mail-Adresse ein.';
@@ -152,7 +162,7 @@
       fetch(ENDPUNKT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: email, leitfaden: leitfaden, ig: ig, quelle: quelle })
+        body: JSON.stringify({ vorname: vorname, email: email, leitfaden: leitfaden, ig: ig, quelle: quelle })
       })
         .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
         .then(function (d) {
