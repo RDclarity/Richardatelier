@@ -7,6 +7,7 @@ Bewusst ohne Preise, Referenzen, Kundenstimmen und neue Fotos.
 - Texte: `de/_hub.md` und `de/<bereich>--<slug>.md` (Frontmatter: title, description, lede, hero, hero_alt, magazin, leistung, cta)
 - Bauen: `python3 tools/build_seiten.py` (prüfen ohne Schreiben: `--check`)
   Erzeugt HTML, Sitemap-Einträge, llms.txt-Abschnitt und den Menüpunkt „Gesamtkonzept“ auf allen deutschen Seiten.
+- Hub-Seite als Foliendeck (Stil der Startseite): `de/_hub.html` (Inhalt), `de/_hub.md` (nur Titel/Beschreibung), `assets/gesamtkonzept.css`. Bauen: `--hub`
 - Neue Seite: Eintrag in `sections.json` ergänzen, passende `.md` anlegen, bauen.
 
 | Bereich | URL | Seiten |

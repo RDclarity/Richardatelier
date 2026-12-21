@@ -1,0 +1,141 @@
+/* RICHARD ATELIER — /gesamtkonzept/ (Foliendeck). Baut auf styles.css auf,
+   hier stehen nur die Elemente, die es auf der Startseite nicht gibt. */
+
+.gk-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* 01 Hero: langes Wort, daher kleiner und enger gesperrt als „Richard“ */
+.gk-hero .px-group { margin-block: auto; }
+.gk-hero .hero-mark .mark-word { font-size: clamp(1.35rem, 5.4vw, 4.2rem); letter-spacing: 0.16em; }
+.gk-hero .hero-mark .mark-line { width: clamp(4.5rem, 12vw, 10rem); }
+.gk-hero .mark-sub { letter-spacing: 0.5em; }
+.gk-hero .hero-claim { font-size: clamp(1.1rem, 3vw, 1.6rem); line-height: 1.5; }
+.gk-hero .cta-button { margin-top: 0; }
+.gk-hero.slide--feature::before {
+  background: linear-gradient(100deg, rgba(21, 19, 16, 0.88), rgba(21, 19, 16, 0.62) 40%, rgba(21, 19, 16, 0.3) 70%, rgba(21, 19, 16, 0.3));
+}
+
+/* 03 Frage */
+.gk-question { background: var(--ink); }
+.gk-question .slide-video { object-position: 50% 28%; }
+.gk-question .display { font-size: clamp(2.4rem, 9vw, 6rem); }
+
+/* 04 Bausteine */
+.gk-list { list-style: none; margin-top: 0.6rem; max-width: 26rem; }
+.gk-list li { border-top: 1px solid rgba(33, 24, 16, 0.16); }
+.gk-list li:last-child { border-bottom: 1px solid rgba(33, 24, 16, 0.16); }
+.gk-list a {
+  display: flex;
+  justify-content: space-between;
+  padding: clamp(0.45rem, 1.3vh, 0.8rem) 0;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 1rem;
+  transition: padding-left 350ms var(--ease-out), color 250ms;
+}
+.gk-list a::after { content: "→"; color: var(--umber); }
+.gk-list a:hover { padding-left: 0.6rem; color: var(--umber-deep); }
+
+/* 05 Räume: Bildstreifen über die volle Fläche */
+.slide.gk-rooms { flex-direction: row; justify-content: stretch; gap: 2px; padding: 0; background: var(--ink); }
+.gk-room {
+  position: relative;
+  z-index: 6;
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--paper);
+  text-decoration: none;
+  transition: flex-grow 900ms var(--ease-out);
+}
+.gk-room img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.gk-room::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(21, 19, 16, 0.5), rgba(21, 19, 16, 0.12) 35%, rgba(21, 19, 16, 0.72));
+}
+.gk-room span {
+  position: absolute;
+  z-index: 1;
+  left: clamp(1.2rem, 2vw, 2rem);
+  bottom: clamp(4.5rem, 12vh, 7rem);
+  font-size: clamp(1.1rem, 1.9vw, 1.7rem);
+  font-weight: 300;
+}
+.gk-room:focus-visible { outline-offset: -6px; }
+@media (hover: hover) and (pointer: fine) {
+  .gk-room:hover { flex-grow: 2.2; }
+}
+
+/* 06 Der Weg: Linie mit Stationen */
+.gk-way .px-group { width: 100%; --g: 2rem; }
+.gk-line {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  width: 100%;
+  max-width: 68rem;
+  margin: clamp(1rem, 4vh, 3rem) 0;
+  list-style: none;
+}
+.gk-line li { position: relative; padding-top: 2.2rem; }
+.gk-line li::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 4px solid var(--dot);
+  filter: saturate(55%);
+}
+.gk-line li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 17px;
+  width: calc(100% - 17px);
+  height: 1px;
+  background: var(--umber);
+}
+.gk-line a { color: var(--ink); text-decoration: none; font-size: clamp(0.9rem, 1.4vw, 1.15rem); }
+.gk-line a:hover { color: var(--umber-deep); }
+.gk-more { display: flex; flex-wrap: wrap; gap: 0.7rem 1.5rem; font-size: 0.85rem; color: var(--umber-deep); }
+.gk-more a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid rgba(33, 24, 16, 0.25); padding-bottom: 0.15em; }
+.gk-more a:hover { color: var(--ink); border-color: currentColor; }
+
+/* 07 Kontakt */
+.contact-form label strong { font-weight: 500; }
+.gk-privacy { font-size: 0.72rem; line-height: 1.5; color: rgba(247, 244, 238, 0.6); max-width: 34rem; }
+.gk-privacy a { color: inherit; }
+
+@media (max-width: 720px) {
+  .gk-hero .hero-mark .mark-line { display: none; }
+  .gk-hero .hero-actions { gap: 1.3rem; }
+  .gk-hero .feature-media { object-position: 18% 50%; }
+  .ui-clocks { display: none; }
+  .slide--split { grid-template-rows: auto auto; }
+  .slide--split .figure { height: 42vh; }
+  .slide--split.split--imgright .figure { height: 27vh; }
+  .slide--contact { padding-top: 6.5rem; padding-bottom: 1.6rem; }
+  .slide--contact .contact-form { margin-bottom: 0; }
+  .contact-footer { position: relative; z-index: 6; right: auto; bottom: auto; margin-top: 1.6rem; text-align: left; letter-spacing: 0.2em; }
+  .contact-footer .footer-links { flex-direction: row; justify-content: flex-start; align-items: center; gap: 0.3rem 1rem; letter-spacing: 0.06em; }
+  .slide.gk-rooms { flex-direction: column; height: 100dvh; padding: 0; }
+  .gk-room span { left: clamp(2.4rem, 7vw, 4rem); bottom: 1.1rem; }
+  .gk-line { grid-template-columns: 1fr; margin: 0; }
+  .gk-line li { padding: 0 0 1.5rem 2.2rem; }
+  .gk-line li:last-child { padding-bottom: 0; }
+  .gk-line li:not(:last-child)::after { top: 17px; left: 8px; width: 1px; height: calc(100% - 17px); }
+  .gk-line a { font-size: 1.05rem; line-height: 17px; }
+}
+
+/* Niedrige Laptop-Displays: Formular bleibt unter der Kopfzeile */
+@media (max-height: 800px) and (min-width: 721px) {
+  .slide--contact .px-group { --g: 1.1rem; padding-top: 3rem; }
+  .slide--contact .contact-form { gap: 0.8rem; }
+  .slide--contact .contact-form label { font-size: 1.7rem; }
+}

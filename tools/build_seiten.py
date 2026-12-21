@@ -16,6 +16,7 @@ der Generator setzt sie je Sprache auf die passende Seite um.
 
 Aufruf:  python3 tools/build_seiten.py           (alles bauen)
          python3 tools/build_seiten.py --check   (nur prüfen)
+         python3 tools/build_seiten.py --hub     (nur die Hub-Seiten bauen)
 """
 import json, os, re, sys, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -394,7 +395,30 @@ def build_section(sec, lang, pages):
 """
     return url, wrap(lang, title, intro[:158], url, sec.get("hero") or DEFAULT_HERO, alternates, ld, main)
 
+DECK_V = "202612213"
+
+def build_hub_deck(lang, deck_html):
+    """Hub als Foliendeck im Stil der Startseite: Inhalt liegt fertig in content/seiten/<lang>/_hub.html."""
+    meta, Lx, url = HUBS[lang][0], L[lang], base_url(lang)
+    desc = meta.get("description", "")
+    alternates = [(l, base_url(l)) for l in LANGS if l in HUBS]
+    ld = [{"@context": "https://schema.org", "@type": "Service", "name": f"{Lx['concept']} — Human-Centered Living Design", "serviceType": "Interior Design",
+           "description": desc, "url": f"{SITE}{url}", "provider": PROVIDER, "areaServed": Lx["area"]},
+          crumbs_ld(lang, [(url, Lx["concept"])])]
+    page = wrap(lang, f"{meta.get('title', Lx['concept'])} — Richard Atelier", desc, url, meta.get("hero") or DEFAULT_HERO, alternates, ld, "@@DECK@@")
+    page = page[:page.index("@@DECK@@")] + "\n" + deck_html + f"""
+  <script src="/assets/script.js?v=202609253"></script>
+</body>
+</html>
+"""
+    page = re.sub(r'/assets/magazin\.css\?v=\d+', f"/assets/gesamtkonzept.css?v={DECK_V}", page)
+    page = page.replace('<body data-theme="light" class="static-page magazin has-sticky-cta">', '<body data-theme="dark">')
+    return url, page.replace('  <div class="mag-progress" aria-hidden="true"></div>\n', "")
+
 def build_hub(lang, pages):
+    deck = os.path.join(CONTENT, lang, "_hub.html")
+    if os.path.exists(deck):
+        return build_hub_deck(lang, bm.read(deck))
     meta, body = HUBS[lang]
     Lx = L[lang]
     lm = make_linkmap(lang, pages)
@@ -531,6 +555,11 @@ PAGES, HUBS, PROBLEMS = load()
 
 def main():
     pages = PAGES
+    if "--hub" in sys.argv:   # nur die Hub-Seiten, ohne Sitemap/Unterseiten
+        for lang in HUBS:
+            u, h = build_hub(lang, pages)
+            bm.write(os.path.join(ROOT, u.strip("/"), "index.html"), h)
+        print("Hub-Seiten gebaut"); return
     for lang in LANGS:
         n = len(pages[lang])
         if n or lang in HUBS:
