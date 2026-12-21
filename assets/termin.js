@@ -1,25 +1,27 @@
 /* ============================================================
    RICHARD ATELIER — Erstgespräch buchen (/termin/)
-   30-Minuten-Beratungsgespräch, per Video oder persönlich, rund um die Uhr buchbar.
+   30-Minuten-Beratungsgespräch, per Video oder persönlich, täglich 9 bis 20 Uhr, Beginn zur vollen Stunde.
    Preis (data-preis am <main>) wird erst nach Wahl einer Uhrzeit angezeigt.
    Drei Schritte: Gesprächsart + Tag + Uhrzeit → Daten → Bestätigung.
    Kein Kalender-Anschluss: freie Slots = feste Zeitfenster minus bereits
    gebuchte Termine (GET auf die Edge Function). Vanilla JS.
 
    ACHTUNG: Die Slot-Logik (Zeitfenster, Vorlauf, Takt) existiert zweimal,
-   inhaltlich identisch — hier und serverseitig in
-   HRD-Dashboard/supabase/functions/_shared/raTerminZeiten.ts. Bei einer
-   Änderung BEIDE anpassen.
+   hier und serverseitig in
+   HRD-Dashboard/supabase/functions/_shared/raTerminZeiten.ts. Der Server
+   nimmt derzeit noch alle Zeiten an, angeboten wird nur, was hier steht.
    ============================================================ */
 (function () {
   "use strict";
 
   var ENDPOINT = "https://nbnpeoiqiakwnnkorxim.supabase.co/functions/v1/richard-atelier-termin";
   var ZEITZONE = "Europe/Vienna";
-  var DAUER = 30;            /* Minuten je Gespräch = Raster der Startzeiten */
+  var DAUER = 30;            /* Minuten je Gespräch */
+  var TAKT = 60;             /* Abstand der Startzeiten in Minuten */
   var VORLAUF = 120;         /* frühestens so viele Minuten ab jetzt */
   var BUCHBAR_TAGE = 42;     /* so weit ist der Kalender offen */
-  var ZEITFENSTER = { 0: [["00:00", "24:00"]], 1: [["00:00", "24:00"]], 2: [["00:00", "24:00"]], 3: [["00:00", "24:00"]], 4: [["00:00", "24:00"]], 5: [["00:00", "24:00"]], 6: [["00:00", "24:00"]] };
+  var TAG = [["09:00", "20:30"]];   /* erster Beginn 9:00, letzter Beginn 20:00 */
+  var ZEITFENSTER = { 0: TAG, 1: TAG, 2: TAG, 3: TAG, 4: TAG, 5: TAG, 6: TAG };
   var MONATE = ["Jänner", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
   var WOCHENTAGE = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
 
@@ -56,7 +58,7 @@
     var slots = [];
     (ZEITFENSTER[wochentag(tag)] || []).forEach(function (f) {
       var ende = wienZuDate(tag, f[1]).getTime();
-      for (var t = wienZuDate(tag, f[0]).getTime(); t + DAUER * 60000 <= ende; t += DAUER * 60000) {
+      for (var t = wienZuDate(tag, f[0]).getTime(); t + DAUER * 60000 <= ende; t += TAKT * 60000) {
         if (t >= fruehestens) slots.push(new Date(t));
       }
     });
@@ -143,7 +145,7 @@
     var slots = freieSlots(gewaehlterTag);
     titel.textContent = WOCHENTAGE[(wochentag(gewaehlterTag) + 6) % 7] + ", " + gewaehlterTag.tag + ". " + MONATE[gewaehlterTag.monat - 1] + " — Uhrzeit wählen";
     if (!slots.length) { box.innerHTML = '<p class="section-note">An diesem Tag ist leider nichts mehr frei.</p>'; return; }
-    var gruppen = [["Nacht / früh", 0, 8], ["Vormittag", 8, 12], ["Nachmittag", 12, 17], ["Abend", 17, 24]];
+    var gruppen = [["Vormittag", 0, 12], ["Nachmittag", 12, 17], ["Abend", 17, 24]];
     gruppen.forEach(function (g) {
       var inGruppe = slots.filter(function (s) { var h = wienTeile(s).stunde; return h >= g[1] && h < g[2]; });
       if (!inGruppe.length) return;

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Erstgespräch buchen — Richard Atelier</title>
-  <meta name="description" content="30-Minuten-Erstgespräch mit Richard Atelier — per Video oder persönlich. Wunschtermin rund um die Uhr direkt online buchen.">
+  <meta name="description" content="30-Minuten-Erstgespräch mit Richard Atelier — per Video oder persönlich. Wunschtermin direkt online buchen.">
   <link rel="canonical" href="https://richardatelier.com/termin/">
   <link rel="icon" href="../assets/favicon-32.png?v=202609253" sizes="32x32">
   <link rel="icon" href="../assets/favicon-512.png?v=202609253" sizes="512x512">
@@ -56,6 +56,9 @@
     .termin-fertig .display { margin-bottom: 1rem; }
     .termin-fertig-box { padding: 1.2rem 1.4rem; border: 1px solid var(--ink-soft, #7a7268); border-radius: 12px; font-size: 1.05rem; margin: 1.4rem 0; }
     .termin-fertig .static-cta { margin-right: 1rem; }
+    .termin-weiter { background: var(--ink, #151310); color: var(--paper, #F7F4EE); border: 0; border-radius: 999px; padding: 1rem 2.2rem; font: inherit; font-size: 0.7rem; letter-spacing: 0.32em; text-transform: uppercase; cursor: pointer; transition: background 250ms; }
+    .termin-weiter:hover:not(:disabled) { background: var(--umber-deep, #6E5C45); }
+    .termin-weiter:disabled { opacity: 0.35; cursor: default; }
     .termin-sekundaer { background: transparent; border: 0; padding: 0; color: var(--ink-soft, #7a7268); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; font: inherit; font-size: 0.86rem; }
   </style>
   <script src="../assets/analytics.js?v=202610081"></script>
@@ -65,7 +68,7 @@
     "@type": "Service",
     "name": "Erstgespräch — Richard Atelier",
     "serviceType": "Erstberatung Innenarchitektur",
-    "description": "30-Minuten-Erstgespräch, per Video oder persönlich, rund um die Uhr online buchbar.",
+    "description": "30-Minuten-Erstgespräch, per Video oder persönlich, online buchbar.",
     "url": "https://richardatelier.com/termin/",
     "areaServed": ["Wien", "Niederösterreich", "Österreich"],
     "isRelatedTo": "https://richardatelier.com/",
@@ -113,7 +116,7 @@
       <p class="lede">
         Erzählen Sie uns kurz von Ihrem Vorhaben — Wohnung, Haus, Bad, Küche oder ein
         gewerblicher Raum. Sie bekommen eine ehrliche erste Einschätzung und wir
-        besprechen die nächsten Schritte. Per Video oder persönlich, wann es Ihnen passt.
+        besprechen die nächsten Schritte. Per Video oder persönlich.
       </p>
     </div>
 
@@ -135,7 +138,7 @@
       </fieldset>
 
       <div class="section-title"><span class="section-num">01</span><h2>Tag wählen</h2></div>
-      <p class="termin-hinweis">Täglich rund um die Uhr, alle 30 Minuten. Alle Zeiten in österreichischer Zeit (Wien).</p>
+      <p class="termin-hinweis">Täglich von 9 bis 20 Uhr, Wiener Zeit.</p>
       <div class="termin-monat">
         <button type="button" data-monat-zurueck aria-label="Vorheriger Monat">‹</button>
         <b data-monat></b>
@@ -151,7 +154,7 @@
       </div>
 
       <div class="qpage-submit">
-        <button type="button" class="static-cta" data-weiter disabled>Weiter</button>
+        <button type="button" class="termin-weiter" data-weiter disabled>Weiter</button>
       </div>
     </section>
 
@@ -250,6 +253,6 @@
     </nav>
   </div>
 
-  <script src="../assets/termin.js?v=202612011"></script>
+  <script src="../assets/termin.js?v=202612211"></script>
 </body>
 </html>
