@@ -395,7 +395,7 @@ def build_section(sec, lang, pages):
 """
     return url, wrap(lang, title, intro[:158], url, sec.get("hero") or DEFAULT_HERO, alternates, ld, main)
 
-DECK_V = "202612213"
+DECK_V = "202612214"
 
 def build_hub_deck(lang, deck_html):
     """Hub als Foliendeck im Stil der Startseite: Inhalt liegt fertig in content/seiten/<lang>/_hub.html."""
