@@ -11,6 +11,17 @@
 (function () {
   "use strict";
 
+  // E-Mail-Adressen gehören nicht in Adresszeile, Statistik oder Meta Pixel:
+  // ?email=… (z. B. aus älteren Links in Mails) für das Formular merken und sofort entfernen.
+  try {
+    var _u = new URL(location.href);
+    if (_u.searchParams.has("email")) {
+      try { sessionStorage.setItem("ra-prefill-email", _u.searchParams.get("email") || ""); } catch (e) {}
+      _u.searchParams.delete("email");
+      history.replaceState(history.state, "", _u.pathname + (_u.searchParams.toString() ? "?" + _u.searchParams.toString() : "") + _u.hash);
+    }
+  } catch (e) {}
+
   // Die eigentlichen IDs (GA4/Google Ads/Meta Pixel) liegen NICHT hier im
   // Code, sondern als Supabase-Secrets (GA4_MEASUREMENT_ID, GOOGLE_ADS_ID,
   // GOOGLE_ADS_CONVERSION_LABEL, META_PIXEL_ID) und werden zur Laufzeit von

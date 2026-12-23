@@ -56,6 +56,7 @@
      Danke-Seite / Bestätigungsmail mitgegeben */
   var params = new URLSearchParams(window.location.search);
   var emailParam = params.get("email");
+  if (!emailParam) { try { emailParam = sessionStorage.getItem("ra-prefill-email"); } catch (e) {} }
   if (emailParam) {
     var emailInput = document.getElementById("qemail");
     if (emailInput) emailInput.value = emailParam;
@@ -125,7 +126,7 @@
                weitergeben, damit die CTA zum tiefergehenden Bewerbungs-
                formular beides vorausfüllen kann. */
             if (successType === "job-contact") {
-              if (emailInput && emailInput.value) q.set("email", emailInput.value);
+              if (emailInput && emailInput.value) { try { sessionStorage.setItem("ra-prefill-email", emailInput.value); } catch (e) {} }
               var positionField = form.querySelector("[name='position']");
               if (positionField && positionField.value) q.set("position", positionField.value);
             }

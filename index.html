@@ -42,6 +42,7 @@
         try { sessionStorage.setItem("ra-ref", document.referrer || ""); } catch (e) {}
         location.replace(dir + "/" + location.search + location.hash);
       }
+      if (/bot|crawl|spider|slurp|google|bing|lighthouse/i.test(navigator.userAgent)) return;   /* Suchmaschinen sehen die deutsche Seite */
       var pref = null;
       try { pref = localStorage.getItem("ra-lang-pref"); } catch (e) {}
       if (pref === "de") return;

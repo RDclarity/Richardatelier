@@ -404,7 +404,7 @@
           if (res && res.success) {
             var q = new URLSearchParams();
             if (leadInput && leadInput.value) q.set("lead", leadInput.value);
-            q.set("email", emailInput.value);
+            try { sessionStorage.setItem("ra-prefill-email", emailInput.value); } catch (e) {}   /* E-Mail nie in die URL (Tracking/Datenschutz) */
             if (interesseInput && interesseInput.value) q.set("interesse", interesseInput.value);
             window.location.href = successUrl + "?" + q.toString();
           } else {

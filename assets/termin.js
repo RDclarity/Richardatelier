@@ -268,7 +268,7 @@
             + (PREIS ? " Die Rechnung über " + PREIS + " schicken wir Ihnen per E-Mail." : "");
           var pb = $("[data-projektblatt]");
           if (pb) {
-            var pbq = new URLSearchParams(); pbq.set("lead", leadId); pbq.set("email", v("email"));
+            var pbq = new URLSearchParams(); pbq.set("lead", leadId); try { sessionStorage.setItem("ra-prefill-email", v("email")); } catch (e) {}
             pb.href = (interesse === "gastronomie" ? "../projektblatt-gastronomie/" : "../projektblatt-privatbereich/") + "?" + pbq.toString();
           }
           var ics = $("[data-ics]");

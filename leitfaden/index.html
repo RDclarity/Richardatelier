@@ -108,7 +108,7 @@
       <a class="lf-download" data-lf-link href="#" target="_blank" rel="noopener">Leitfaden öffnen (PDF)</a>
       <p class="lf-hinweis">Wir haben dir den Link auch per E-Mail geschickt.</p>
       <div class="lf-weiter">
-        <p class="lf-hinweis">Lust, über dein Zuhause zu sprechen? Das Erstgespräch ist kostenlos — telefonisch oder per Video.</p>
+        <p class="lf-hinweis">Lust, über dein Zuhause zu sprechen? 30 Minuten Erstgespräch, per Video oder persönlich.</p>
         <a class="static-cta" href="../termin/">Erstgespräch buchen</a>
       </div>
     </section>
@@ -173,7 +173,7 @@
             document.querySelector('[data-lf-formular]').hidden = true;
             document.querySelector('[data-lf-fertig]').hidden = false;
             window.scrollTo(0, 0);
-            if (window.gtag) { try { window.gtag('event', 'generate_lead', { method: 'leitfaden', leitfaden: leitfaden }); } catch (_) {} }
+            if (typeof window.raTrackConversion === 'function') { try { window.raTrackConversion('leitfaden'); } catch (_) {} }
           } else {
             fehler.textContent = (d && d.fehler) || 'Das hat leider nicht geklappt. Bitte versuch es noch einmal.';
             button.disabled = false;

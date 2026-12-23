@@ -144,7 +144,7 @@
           <span>Ich habe die <a href="../datenschutz/" target="_blank" rel="noopener">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Daten zu. *</span>
         </label>
 
-        <button type="submit">Jetzt unverbindlich anfragen</button>
+        <button type="submit">Jetzt Erstberatung anfragen</button>
         <p class="form-note" aria-live="polite"></p>
       </form>
 
@@ -439,7 +439,7 @@
         <span>Ich habe die <a href="../datenschutz/" target="_blank" rel="noopener">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Daten zu. *</span>
       </label>
 
-      <button type="submit">Jetzt unverbindlich anfragen</button>
+      <button type="submit">Jetzt Erstberatung anfragen</button>
       <p class="form-note" aria-live="polite"></p>
     </form>
 
@@ -531,7 +531,7 @@
               if (res && res.success) {
                 var q = new URLSearchParams();
                 if (leadInput && leadInput.value) q.set("lead", leadInput.value);
-                q.set("email", emailInput.value);
+                try { sessionStorage.setItem("ra-prefill-email", emailInput.value); } catch (e) {}
                 q.set("interesse", "wohnraum");
                 window.location.href = successUrl + "?" + q.toString();
               } else {

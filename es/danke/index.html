@@ -81,8 +81,13 @@
       var params = new URLSearchParams(location.search);
       var interesse = params.get("interesse");
 
-      if (typeof window.raTrackConversion === "function") {
-        window.raTrackConversion(params.get("type") || "contact");
+      /* Als Anfrage (Lead) zählen nur echte Erstanfragen – keine Projektblätter, Bewerbungen,
+         Lieferanten – und jede Anfrage nur einmal (Neuladen zählt nicht doppelt). */
+      var typ = params.get("type") || "contact", leadKey = "ra-lead-gezaehlt-" + (params.get("lead") || "");
+      var schonGezaehlt = false;
+      try { schonGezaehlt = !!sessionStorage.getItem(leadKey); sessionStorage.setItem(leadKey, "1"); } catch (e) {}
+      if (typ === "contact" && !schonGezaehlt && typeof window.raTrackConversion === "function") {
+        window.raTrackConversion("contact");
       }
 
       var cta = document.getElementById("projektblatt-cta");
@@ -93,7 +98,6 @@
         }
         var fwd = new URLSearchParams();
         if (params.get("lead")) fwd.set("lead", params.get("lead"));
-        if (params.get("email")) fwd.set("email", params.get("email"));
         var qs = fwd.toString();
         if (qs) cta.href = cta.getAttribute("href") + "?" + qs;
       }
@@ -126,7 +130,6 @@
         if (cta) {
           var jobFwd = new URLSearchParams();
           if (params.get("lead")) jobFwd.set("lead", params.get("lead"));
-          if (params.get("email")) jobFwd.set("email", params.get("email"));
           if (params.get("position")) jobFwd.set("position", params.get("position"));
           var jobQs = jobFwd.toString();
           cta.href = "../carrera/solicitud/" + (jobQs ? "?" + jobQs : "");
