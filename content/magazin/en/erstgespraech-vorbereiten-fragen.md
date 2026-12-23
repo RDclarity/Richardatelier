@@ -115,7 +115,7 @@ If a house like the H. family's is to be rethought after the children have moved
 
 ### How long does the initial consultation take and what does it cost?
 
-At Richard Atelier the initial consultation lasts 30 minutes and takes place by video or in person. It is a paid consultation; you will see the price when you book your appointment, once you have chosen a time. Afterwards, on the basis of your photos and the floor plan, you receive a project sheet with the starting point and next steps.
+At Richard Atelier the initial consultation lasts 30 minutes and takes place by video or in person. Afterwards, on the basis of your photos and the floor plan, you receive a project sheet with the starting point and next steps.
 
 ### Do I have to know exactly what I want?
 

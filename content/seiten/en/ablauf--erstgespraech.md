@@ -19,7 +19,7 @@ There is a simple reason for this. A whole-home concept grows out of the questio
 
 ## How the consultation works
 
-The initial consultation lasts 30 minutes and takes place by video or in person. You can easily [book it online](/termin/) and choose a time that suits you; you will see the price of the consultation when you book. Nobody expects a decision from you at the end.
+The initial consultation lasts 30 minutes and takes place by video or in person. You can easily [book it online](/termin/) and choose a time that suits you. Nobody expects a decision from you at the end.
 
 Richard holds this conversation personally. He is also the one who will accompany you later, should you decide to work together. So from the outset you get to know the person with whom you would walk the whole path, not a sales voice that disappears afterwards.
 

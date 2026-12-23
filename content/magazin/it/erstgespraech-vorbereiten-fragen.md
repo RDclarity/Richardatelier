@@ -113,7 +113,7 @@ Se una casa come quella della famiglia H. deve essere ripensata dopo che i figli
 
 ### Quanto dura il primo colloquio e quanto costa?
 
-Da Richard Atelier il primo colloquio dura 30 minuti ed è un colloquio di consulenza a pagamento: il prezzo lo vede al momento della prenotazione, dopo aver scelto l'appuntamento. I costi del progetto dipendono da superficie, dotazione, materiali e profondità dell'intervento, e una stima affidabile arriva proprio nel primo colloquio. Si svolge in videochiamata o di persona. In seguito, sulla base delle Sue fotografie e della planimetria, riceve una scheda di progetto con situazione di partenza e prossimi passi. È un primo passo sincero.
+Da Richard Atelier il primo colloquio dura 30 minuti e si svolge in videochiamata o di persona. I costi del progetto dipendono da superficie, dotazione, materiali e profondità dell'intervento, e una stima affidabile arriva proprio nel primo colloquio. Si svolge in videochiamata o di persona. In seguito, sulla base delle Sue fotografie e della planimetria, riceve una scheda di progetto con situazione di partenza e prossimi passi. È un primo passo sincero.
 
 ### Devo già sapere esattamente che cosa voglio?
 

@@ -115,7 +115,7 @@ Si una casa como la de la familia H. debe repensarse tras la marcha de los hijos
 
 ### ¿Cuánto dura la primera conversación y cuánto cuesta?
 
-En Richard Atelier, la primera conversación dura 30 minutos. Se realiza por videollamada o en persona. Es un asesoramiento de pago: el precio lo verá al reservar, una vez elegida la cita. Después recibirá, a partir de sus fotos y del plano, una ficha de proyecto con la situación de partida y los siguientes pasos.
+En Richard Atelier, la primera conversación dura 30 minutos. Se realiza por videollamada o en persona. Después recibirá, a partir de sus fotos y del plano, una ficha de proyecto con la situación de partida y los siguientes pasos.
 
 ### ¿Tengo que saber ya con exactitud lo que quiero?
 

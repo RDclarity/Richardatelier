@@ -61,9 +61,9 @@ Wenn Sie zunächst den ganzen Weg im Überblick sehen möchten, finden Sie alle 
 
 ## Häufige Fragen
 
-### Was kostet das Erstgespräch?
+### Verpflichtet mich das Erstgespräch zu etwas?
 
-Das Erstgespräch ist ein kostenpflichtiges Beratungsgespräch und dient dem gegenseitigen Kennenlernen. Den Preis sehen Sie bei der Terminbuchung, sobald Sie einen Termin gewählt haben. Ob und wie es danach weitergeht, entscheiden Sie in Ruhe, ohne Druck und ohne Frist.
+Nein. Das Erstgespräch dient dem gegenseitigen Kennenlernen. Ob und wie es danach weitergeht, entscheiden Sie in Ruhe, ohne Druck und ohne Frist.
 
 ### Kann das Gespräch auch auf Englisch stattfinden?
 

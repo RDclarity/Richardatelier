@@ -19,7 +19,7 @@ Il motivo è semplice. Un progetto completo nasce dalla domanda [Come desidera v
 
 ## Come si svolge il colloquio
 
-Il primo colloquio dura 30 minuti e si svolge in videochiamata o di persona. Può [prenotare l'appuntamento online](/termin/) con comodità e scegliere Lei quando Le è più comodo. È un colloquio di consulenza a pagamento: il prezzo lo vede al momento della prenotazione, dopo aver scelto l'appuntamento. Nessuno si aspetta da Lei una decisione alla fine.
+Il primo colloquio dura 30 minuti e si svolge in videochiamata o di persona. Può [prenotare l'appuntamento online](/termin/) con comodità e scegliere Lei quando Le è più comodo. Nessuno si aspetta da Lei una decisione alla fine.
 
 Richard conduce personalmente questo colloquio. È anche colui che La accompagnerà in seguito, se decide di collaborare con noi. Così conosce fin dall'inizio la persona con cui percorrerebbe tutto il cammino, e non una voce commerciale che poi scompare.
 

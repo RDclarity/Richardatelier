@@ -114,7 +114,7 @@ Soll ein Haus nach dem Auszug der Kinder neu gedacht werden, lohnt sich vorab au
 
 ### Wie lange dauert das Erstgespräch und was kostet es?
 
-Bei Richard Atelier dauert das Erstgespräch 30 Minuten und findet per Video oder persönlich statt. Es ist ein kostenpflichtiges Beratungsgespräch, den Preis sehen Sie bei der Terminbuchung. Danach erhalten Sie auf Basis Ihrer Fotos und des Grundrisses ein Projektblatt mit Ausgangslage und nächsten Schritten.
+Bei Richard Atelier dauert das Erstgespräch 30 Minuten und findet per Video oder persönlich statt. Danach erhalten Sie auf Basis Ihrer Fotos und des Grundrisses ein Projektblatt mit Ausgangslage und nächsten Schritten.
 
 ### Muss ich schon genau wissen, was ich will?
 

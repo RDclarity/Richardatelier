@@ -19,7 +19,7 @@ La razón es sencilla. Un proyecto integral nace de la pregunta [¿Cómo quiere 
 
 ## Cómo transcurre la conversación
 
-La primera conversación dura 30 minutos y tiene lugar por videollamada o en persona. Puede [reservar la cita en línea](/termin/) con toda comodidad y elegir cuándo le viene bien. Es un asesoramiento de pago: el precio lo verá al reservar, una vez elegida la cita. Nadie espera de usted una decisión al final.
+La primera conversación dura 30 minutos y tiene lugar por videollamada o en persona. Puede [reservar la cita en línea](/termin/) con toda comodidad y elegir cuándo le viene bien. Nadie espera de usted una decisión al final.
 
 Richard lleva esta conversación personalmente. Él es también quien le acompañará después, si decide colaborar con nosotros. Así conoce desde el principio a la persona con la que recorrería todo el camino, y no a una voz comercial que luego desaparece.
 
@@ -65,7 +65,7 @@ Si prefiere ver antes todo el camino de un vistazo, encontrará las seis etapas 
 
 ### ¿Me comprometo a algo con la primera conversación?
 
-No. La primera conversación es un asesoramiento de pago, cuyo precio verá al reservar la cita, y sirve para conocernos mutuamente. Si sigue adelante y cómo, lo decide usted con calma, sin presión y sin plazos.
+No. La primera conversación sirve para conocernos mutuamente. Si sigue adelante y cómo, lo decide usted con calma, sin presión y sin plazos.
 
 ### ¿Puede la conversación tener lugar en inglés?
 
