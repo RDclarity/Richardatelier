@@ -395,7 +395,7 @@ def build_section(sec, lang, pages):
 """
     return url, wrap(lang, title, intro[:158], url, sec.get("hero") or DEFAULT_HERO, alternates, ld, main)
 
-DECK_V = "202612214"
+DECK_V = "202612232"
 
 def build_hub_deck(lang, deck_html):
     """Hub als Foliendeck im Stil der Startseite: Inhalt liegt fertig in content/seiten/<lang>/_hub.html."""
@@ -408,11 +408,28 @@ def build_hub_deck(lang, deck_html):
     page = wrap(lang, f"{meta.get('title', Lx['concept'])} — Richard Atelier", desc, url, meta.get("hero") or DEFAULT_HERO, alternates, ld, "@@DECK@@")
     page = page[:page.index("@@DECK@@")] + "\n" + deck_html + f"""
   <script src="/assets/script.js?v=202609253"></script>
+  <script>
+  /* Schnellkontakt-Leiste (Handy): ausblenden, solange Hero oder Kontaktformular sichtbar sind */
+  (function () {{
+    var bar = document.querySelector(".gk-sticky"), deck = document.querySelector(".deck");
+    if (!bar || !deck || !("IntersectionObserver" in window)) return;
+    var seen = {{}};
+    var io = new IntersectionObserver(function (es) {{
+      es.forEach(function (e) {{ seen[e.target.id || "hero"] = e.isIntersecting; }});
+      bar.classList.toggle("is-on", !seen.hero && !seen.kontakt);
+    }}, {{ root: deck, threshold: 0.15 }});
+    io.observe(document.querySelector(".gk-hero")); io.observe(document.getElementById("kontakt"));
+  }})();
+  </script>
 </body>
 </html>
 """
     page = re.sub(r'/assets/magazin\.css\?v=\d+', f"/assets/gesamtkonzept.css?v={DECK_V}", page)
     page = page.replace('<body data-theme="light" class="static-page magazin has-sticky-cta">', '<body data-theme="dark">')
+    if lang != "de":   # oben rechts: gleiche Beschriftung wie der Haupt-Button, Ziel ist das Formular auf der Seite
+        label = re.search(r'<a class="cta-button" href="#kontakt">([^<]+)</a>', deck_html)
+        page = re.sub(r'<a class="ui-termin" href="#anfrage">[^<]*</a>',
+                      f'<a class="ui-termin" href="#kontakt">{label.group(1) if label else Lx["concept"]}</a>', page)
     return url, page.replace('  <div class="mag-progress" aria-hidden="true"></div>\n', "")
 
 def build_hub(lang, pages):
