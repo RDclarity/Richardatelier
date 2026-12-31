@@ -2324,3 +2324,7 @@ body.static-page {
   .ra-sticky .call { color: var(--paper); border: 1px solid rgba(247, 244, 238, 0.4); }
   .ra-sticky .go { background: var(--sand); color: var(--ink); }
 }
+/* Parallax am Handy aus: verschob Bildunterschriften über Überschriften (31.12.2026) */
+@media (max-width: 720px) {
+  [data-px] { transform: none !important; }
+}
