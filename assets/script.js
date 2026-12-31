@@ -746,5 +746,30 @@
     }, { passive: true });
   }
 
+
+  /* Schnellkontakt-Leiste (Handy, 31.12.2026): erst nach der ersten Folie zeigen,
+     ausblenden, solange ein Formular oder die Kontakt-Folie sichtbar ist */
+  (function () {
+    var bar = document.querySelector(".ra-sticky"), deck = document.querySelector(".deck");
+    if (!bar || !deck || !("IntersectionObserver" in window)) return;
+    var slides = deck.querySelectorAll(".slide"); if (!slides.length) return;
+    var state = new Map();
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { state.set(e.target, e.isIntersecting); });
+      var heroSichtbar = state.get(slides[0]);
+      var formSichtbar = false;
+      state.forEach(function (sicht, el) { if (sicht && el !== slides[0] && (el.querySelector("form") || el.id === "kontakt" || el.classList.contains("slide--contact"))) formSichtbar = true; });
+      bar.classList.toggle("is-on", !heroSichtbar && !formSichtbar);
+    }, { root: deck, threshold: 0.2 });
+    slides.forEach(function (s) { io.observe(s); });
+  })();
+
+  /* Bilder nach dem ersten Aufbau im Hintergrund vorladen (31.12.2026):
+     im Folien-Scroller lädt "lazy" am Handy oft zu spät → leere Bildflächen */
+  window.addEventListener("load", function () {
+    setTimeout(function () {
+      document.querySelectorAll('img[loading="lazy"]').forEach(function (i) { i.loading = "eager"; });
+    }, 300);
+  });
   runIntro();
 })();

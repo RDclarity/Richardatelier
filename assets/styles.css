@@ -2294,3 +2294,33 @@ body.static-page {
 
 /* Roter Faden entfernt (31.12.2026) */
 .thread-layer { display: none !important; }
+
+/* ------------------------------------------------------------
+   Handy-Feinschliff (31.12.2026, Vorgabe Richard: keine Überschneidungen,
+   auf Anfragen optimiert):
+   - Uhren und Folienpunkte liegen am Handy über dem Text → aus
+   - Kopfzeile bekommt einen Hintergrund, damit Text beim Scrollen
+     nicht unter Logo/Menü durchläuft
+   - Schnellkontakt-Leiste „Anrufen / Erstgespräch buchen“ auf allen Menüseiten
+   ------------------------------------------------------------ */
+.ra-sticky { display: none; }
+@media (max-width: 720px) {
+  .ui-clocks, .ui-dots { display: none !important; }
+  body::before {
+    content: ""; position: fixed; top: 0; left: 0; right: 0; height: 5.9rem; z-index: 45; pointer-events: none;
+    background: linear-gradient(to bottom, var(--paper) 0%, var(--paper) 78%, rgba(247, 244, 238, 0));
+    transition: background 500ms;
+  }
+  body[data-theme="dark"]::before { background: linear-gradient(to bottom, rgba(33, 24, 16, 0.94) 0%, rgba(33, 24, 16, 0.94) 72%, rgba(33, 24, 16, 0)); }
+  body[data-theme="sand"]::before { background: linear-gradient(to bottom, rgba(181, 156, 122, 0.97) 0%, rgba(181, 156, 122, 0.97) 76%, rgba(181, 156, 122, 0)); }
+  .ra-sticky {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; gap: 0.6rem;
+    padding: 0.7rem 0.9rem calc(0.7rem + env(safe-area-inset-bottom, 0px));
+    background: var(--ink); box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.25);
+    transform: translateY(110%); transition: transform 350ms var(--ease-out, ease);
+  }
+  .ra-sticky.is-on { transform: none; }
+  .ra-sticky a { flex: 1 1 0; display: flex; align-items: center; justify-content: center; padding: 0.8em 0.6em; border-radius: 999px; font-size: 0.8rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
+  .ra-sticky .call { color: var(--paper); border: 1px solid rgba(247, 244, 238, 0.4); }
+  .ra-sticky .go { background: var(--sand); color: var(--ink); }
+}

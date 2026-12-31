@@ -205,9 +205,6 @@ def build(lang):
   </nav>
 
   <main class="deck">
-    <div class="thread-layer" aria-hidden="true">
-      <svg width="100%" height="100%" preserveAspectRatio="none"><path class="thread-path" d=""></path></svg>
-    </div>
 
     <!-- 01 · Hero -->
     <section class="slide slide--hero slide--feature gk-hero" data-theme="dark" aria-label="{t["dots"][0]}">

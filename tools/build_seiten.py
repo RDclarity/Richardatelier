@@ -407,7 +407,7 @@ def build_hub_deck(lang, deck_html):
           crumbs_ld(lang, [(url, Lx["concept"])])]
     page = wrap(lang, f"{meta.get('title', Lx['concept'])} — Richard Atelier", desc, url, meta.get("hero") or DEFAULT_HERO, alternates, ld, "@@DECK@@")
     page = page[:page.index("@@DECK@@")] + "\n" + deck_html + f"""
-  <script src="/assets/script.js?v=202609253"></script>
+  <script src="/assets/script.js?v=202612312"></script>
   <script>
   /* Schnellkontakt-Leiste (Handy): ausblenden, solange Hero oder Kontaktformular sichtbar sind */
   (function () {{

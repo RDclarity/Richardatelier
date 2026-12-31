@@ -442,7 +442,7 @@ def head_block(lang, title, desc, url, image, alternates, extra_ld, og_type="web
   <meta name="twitter:description" content="{esc(desc)}">
   <meta name="twitter:image" content="{SITE}/assets/img/{image}">
   <link rel="preload" as="image" href="/assets/img/{image}">
-  <link rel="stylesheet" href="/assets/styles.css?v=202609253">
+  <link rel="stylesheet" href="/assets/styles.css?v=202612312">
   <link rel="stylesheet" href="/assets/magazin.css?v={CSS_V}">
   <script src="/assets/analytics.js?v=202610081"></script>
 {ld}
