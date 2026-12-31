@@ -2291,3 +2291,6 @@ body.static-page {
 .hero-contact.reveal,
 .hero-contact .reveal,
 .hero-actions.reveal { transition-delay: 150ms; }
+
+/* Roter Faden entfernt (31.12.2026) */
+.thread-layer { display: none !important; }

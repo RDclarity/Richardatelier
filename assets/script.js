@@ -486,9 +486,12 @@
      gekoppelt, monoton). Unterwegs: Kurven + Schleifen, in
      Folie 3 ein "?" (umkreist seinen Punkt), am Ende ein Kuvert.
      ---------------------------------------------------------- */
-  var threadLayer = document.querySelector(".thread-layer");
-  var threadSvg = threadLayer ? threadLayer.querySelector("svg") : null;
-  var threadPath = document.querySelector(".thread-path");
+  /* Roter Faden entfernt (Vorgabe Richard 31.12.2026): Ebene löschen, alle Funktionen laufen ins Leere */
+  var alterFaden = document.querySelector(".thread-layer");
+  if (alterFaden) alterFaden.remove();
+  var threadLayer = null;
+  var threadSvg = null;
+  var threadPath = null;
 
   function f(n) { return Math.round(n * 10) / 10; }
 
